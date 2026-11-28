@@ -1,903 +1,199 @@
 [
   {
-    "id": "simple-voice-chat",
-    "modSlug": "simple-voice-chat",
-    "title": "Simple Voice Chat",
-    "iconUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
-    "summary": "Nähe-Sprachchat im Spiel, Gruppen-Audio und Audio-Einstellungen",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "svc-chap-0",
-        "title": "1. Einführung & Was macht Simple Voice Chat?",
-        "content": "## Was ist Simple Voice Chat?\n\n**Simple Voice Chat** bringt einen vollwertigen, dreidimensionalen Sprachchat (Proximity Chat) direkt in Minecraft. Anstatt externe Programme wie Discord nutzen zu müssen, kannst du dich direkt im Spiel ganz natürlich mit Mitspielern unterhalten.\n\n### Warum das genial ist:\n- **Räumlicher Klang (3D Audio):** Du hörst genau, aus welcher Himmelsrichtung ein Mitspieler spricht. Steht jemand links hinter dir, hörst du ihn auf deinem linken Kopfhörer.\n- **Entfernungsabhängige Lautstärke:** Je näher du einem Spieler kommst, desto lauter wird er; entfernst du dich, wird seine Stimme leiser, bis sie schließlich ganz verhallt.\n- **Immersive Atmosphäre:** In Kombination mit unserer Akustik-Mod verhallt deine Stimme in tiefen Höhlen realistisch und wird durch dicke Burgmauern abgedämpft.\n- **Keine Server-Einladungslinks nötig:** Du bist sofort mit jedem im Gespräch, der dir in der Spielwelt über den Weg läuft!\n",
-        "images": []
-      },
-      {
-        "id": "svc-chap-1",
-        "title": "2. Einrichtung & Tastenkürzel",
-        "content": "## Audio-Setup & Wichtige Tasten\n\nSobald du auf dem Server bist, solltest du kurz dein Mikrofon überprüfen:\n\n### Deine Tastenbelegung:\n- **`V`** – **Hauptmenü öffnen:** Hier gelangst du zu allen Einstellungen, Lautstärkereglern und Gruppen.\n- **`M`** – **Mikrofon stummschalten (Mute):** Schaltet dein Mikrofon sofort stumm oder wieder frei.\n- **Sprachaktivierung:** Ist standardmäßig aktiv. Sobald du sprichst, überträgt das Spiel deine Stimme automatisch.\n\n> **Tipp:** Drücke **`V`** und wähle **Einstellungen**, um dein gewünschtes Headset/Mikrofon einzustellen, die Empfindlichkeit der Spracherkennung zu kalibrieren und dich mit dem Mikrofontest selbst probezuhören. Wer lieber eine Sprechtaste nutzt, kann dort auch auf Push-to-Talk umstellen.\n",
-        "images": []
-      },
-      {
-        "id": "svc-chap-2",
-        "title": "3. Gruppen-Chats über Distanz",
-        "content": "## Gruppen für gemeinsame Abenteuer\n\nMöchtest du mit deinen Freunden in normaler Lautstärke sprechen, egal wie viele tausend Blöcke ihr voneinander entfernt seid oder ob jemand im Nether und der andere in der Oberwelt baut? Dafür gibt es Gruppen!\n\n### So erstellst du eine Gruppe:\n1. Drücke die Taste **`V`** und klicke auf **Gruppe erstellen**.\n2. Vergib einen Namen und optional ein Passwort.\n3. Wähle den Gruppentyp:\n   - **Isoliert:** Ihr hört euch nur gegenseitig in der Gruppe.\n   - **Offen:** Ihr hört eure Gruppenfreunde und gleichzeitig Mitspieler, die in der Spielwelt an euch vorbeilaufen.\n\nFreunde können deiner Gruppe einfach über das Menü (`V`) beitreten.\n",
-        "images": []
-      },
-      {
-        "id": "svc-chap-3",
-        "title": "4. Raumklang & Akustik",
-        "content": "## Realistische Schallphysik (Sound Physics Remastered)\n\nAuf unserem Server arbeitet Simple Voice Chat Hand in Hand mit *Sound Physics Remastered*:\n- **Hall in Höhlen:** Sprichst du in einer riesigen Tropfsteinhöhle, erzeugt deine Stimme einen beeindruckenden Hall.\n- **Dämpfung:** Dicke Steinwände, Holztüren und Erdreich dämpfen Geräusche realistisch ab.\n- **Unter Wasser:** Tauchst du unter, klingt alles dumpf und verzerrt.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "automobility-unofficial-port",
-    "modSlug": "automobility-unofficial-port",
-    "title": "Automobility & Fahrphysik",
-    "iconUrl": "https://cdn.modrinth.com/data/B6d5S1wQ/e72024bf3b9eea32b52a8181362b165e936752e0_96.webp",
-    "summary": "Fahrzeuge bauen, Motoren, Beleuchtung, Tempomat und Driften",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "auto-chap-0",
-        "title": "1. Einführung & Was ist Automobility?",
-        "content": "## Was macht Automobility?\n\n**Automobility** bringt echte, voll funktionsfähige Kraftfahrzeuge in deine Minecraft-Welt! Vergiss langsame Pferde oder starre Lorenstrecken: Mit dieser Mod baust du deine eigenen Autos, Karts, Traktoren und Transporter komplett modular zusammen.\n\n### Was dir die Mod bietet:\n- **Modularer Fahrzeugbau:** Du kombinierst Rahmen, Motoren und Reifen völlig frei nach deinen Wünschen.\n- **Echte Fahrphysik:** Federung, Gewichtsverteilung, Reifengrip auf verschiedenen Untergründen und eine rasante Drift-Mechanik.\n- **Nützlicher Alltagseinsatz:** Du kannst Kisten auf die Ladefläche montieren, um wertvolle Beute von Minenausflügen nach Hause zu transportieren.\n- **Vollausstattung:** Scheinwerfer, Fernlicht, Blinker, Warnblinkanlage und sogar ein Tempomat für lange Autobahnfahrten!\n",
-        "images": []
-      },
-      {
-        "id": "auto-chap-1",
-        "title": "2. Der Auto-Mechaniker-Tisch",
-        "content": "## Das Auto zusammenbauen\n\nUm ein Auto zu bauen, benötigst du den **Auto-Mechaniker-Tisch (Auto Mechanic Table)**.\n\n### Die drei Pflichtteile für jedes Fahrzeug:\n1. **Rahmen (Frame):** Bestimmt die Karosserie, die Sitzplätze und die Optik (z. B. Standard-Auto, Flitzer, Geländewagen, Traktor).\n2. **Räder (Wheels):** 4 Räder. Du kannst zwischen Standardreifen, geländegängigen Offroad-Reifen oder schnellen Rennreifen wählen.\n3. **Motor (Engine):** Die Kraftquelle deines Autos (von einfachen Eisenmotoren bis hin zu Hochleistungsmotoren).\n\nÖffne den Mechaniker-Tisch, lege Rahmen, Räder und Motor hinein und nimm dein fahrbereites Auto heraus!\n",
-        "images": []
-      },
-      {
-        "id": "auto-chap-2",
-        "title": "3. Steuerung & Tastaturbelegung",
-        "content": "## Exakte Tastenbelegung im Fahrzeug\n\nPlatziere dein Auto auf dem Boden und steige mit **Rechtsklick** ein:\n\n### Fahren & Lenken:\n- **`W`** – Gas geben (vorwärts beschleunigen).\n- **`S`** – Bremsen und Rückwärtsgang.\n- **`A` / `D`** – Lenken.\n- **`Leertaste`** – Handbremse & **Driften** (in Kurven gedrückt halten, um in den Drift zu gehen und anschließend einen Geschwindigkeitsboost zu erhalten).\n- **`Shift` (Schleichen)** – Aussteigen.\n\n### Cockpit, Beleuchtung & Tempomat:\n- **`R`** – Motor starten / ausschalten.\n- **`H`** – Scheinwerfer (Abblendlicht) an/aus.\n- **`K`** – Fernlicht an/aus.\n- **`Pfeil Links` / `Pfeil Rechts`** – Blinker links / rechts.\n- **`Pfeil Runter`** – Warnblinkanlage.\n- **`C`** – **Tempomat (Cruise Control)** aktivieren oder deaktivieren.\n- **`Bild Auf` / `Bild Ab`** – Tempomat-Zielgeschwindigkeit in 5 km/h-Schritten anpassen.\n- **`U`** – Fahrzeug-Einstellungen & Cockpit-Menü öffnen.\n- **`X`** – Klappscheinwerfer zwinkern lassen (beim MX5-Modell).\n",
-        "images": []
-      },
-      {
-        "id": "auto-chap-3",
-        "title": "4. Ladefläche, Wartung & Straßen",
-        "content": "## Kisten montieren & Auto einpacken\n\n- **Kofferraum nachrüsten:** Klicke mit einer normalen Truhe in der Hand per Rechtsklick auf das Heck deines Autos, um Stauraum für Items anzubringen.\n- **Auto wieder einstecken:** Schlage mit einer **Brechstange (Crowbar)** auf das Fahrzeug, um es unbeschadet wieder als Item in dein Inventar aufzunehmen.\n- **Straßen-Bonus:** Auf den Straßen und Asphaltblöcken aus *Saro's Road Blocks* fahren Autos mit maximaler Höchstgeschwindigkeit und bestem Grip!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "better-archeology",
-    "modSlug": "better-archeology",
-    "title": "Better Archeology",
-    "iconUrl": "https://cdn.modrinth.com/data/zCh7omyG/6e077f9529b6789aed7696655d8fd84758e1b54e_96.webp",
-    "summary": "Pinsel-Geschwindigkeiten, Totem-Kräfte und Monster-Schutz durch Fossilien",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "ba-chap-0",
-        "title": "1. Einführung & Was ist Better Archeology?",
-        "content": "## Was macht Better Archeology?\n\nDas offizielle Archäologie-System von Minecraft bietet zwar Pinsel und Tonscherben, lässt aber viele Möglichkeiten ungenutzt.\n\n**Better Archeology** baut das Ausgrabungs-Gameplay zu einem echten Abenteuer aus!\n\n### Die neuen Highlights:\n- **Neue Ausgrabungsstätten:** Katakomben, antike Gruften, Tempelruinen und versunkene Monumente voller Geheimnisse.\n- **Stärkere Werkzeuge:** Schnellere Pinsel aus Eisen, Diamant und Netherite.\n- **Fossilien restaurieren:** Setze versteinerte Knochenreste am Restaurierungstisch zu vollständigen Skeletten zusammen, die als Trophäen deine Basis vor Monstern schützen!\n- **Magische Totems:** Entdecke uralte Totems mit mächtigen Fähigkeiten wie Dash-Sprüngen oder beschleunigtem Pflanzenwachstum.\n",
-        "images": []
-      },
-      {
-        "id": "ba-chap-1",
-        "title": "2. Pinsel-Geschwindigkeiten & Ausgrabungen",
-        "content": "## Bürsten im Vergleich\n\nBürste verdächtigen Sand, Kies oder Schlamm vorsichtig mit Rechtsklick ab:\n\n### Pinsel-Geschwindigkeiten (Server-Konfiguration):\n- **Kupferpinsel (Vanilla):** Standard-Geschwindigkeit (10 Ticks).\n- **Eisenpinsel:** ~30 % schneller (7 Ticks) und deutlich haltbarer.\n- **Diamantpinsel:** Doppelt so schnell wie Vanilla (5 Ticks).\n- **Netheritepinsel:** Mehr als dreimal so schnell (3 Ticks) für rasanteste Ausgrabungen!\n",
-        "images": []
-      },
-      {
-        "id": "ba-chap-2",
-        "title": "3. Magische Totems & Artefakte",
-        "content": "## Uralte Totems nutzen\n\nAusgrabungen bringen mächtige Totems zutage:\n- **Radiance Totem:** Fügt feindlichen Monstern im Umkreis von 10 Blöcken periodisch Schaden zu.\n- **Torrent Totem:** Verleiht dir einen gewaltigen Dash-Sprungschub in Blickrichtung (auch steil nach oben)!\n- **Growth Totem:** Lässt umliegende Feldfrüchte im Umkreis von 5 Blöcken automatisch und viel schneller heranreifen.\n",
-        "images": []
-      },
-      {
-        "id": "ba-chap-3",
-        "title": "4. Urzeit-Fossilien & Monster-Abwehr",
-        "content": "## Skelette als Wächter deiner Basis\n\n1. Grabe Fossilienfragmente aus und setze sie am **Restaurierungstisch (Archeology Table)** zu vollständigen Skeletten zusammen.\n2. **Schutzeffekt:** Aufgestellte Fossilien (Wolf, Ozelot, Guardian) verscheuchen feindliche Monster in einem Umkreis von **20 Blöcken** dauerhaft von deinem Grundstück!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "bluemap-sign-markers",
-    "modSlug": "bluemap-sign-markers",
-    "title": "BlueMap & Webkarten-Marker",
-    "iconUrl": "https://cdn.modrinth.com/data/i5ZtmNIW/ef68e9ff2a3813a04541a96011f6b7004fb8f496_96.webp",
-    "summary": "3D-Webkarte im Browser und eigene Schilder-Marker mit [map] oder [mark]",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "bm-chap-0",
-        "title": "1. Einführung & Was ist BlueMap?",
-        "content": "## Was macht BlueMap?\n\nMöchtest du deine Bauwerke, Städte oder die gesamte Spielwelt außerhalb von Minecraft in voller Pracht betrachten?\n\n**BlueMap** rendert die Spielwelt als interaktives, hochdetailliertes **3D-Modell direkt in deinem Webbrowser**!\n\n### Was die Webkarte kann:\n- **Echte 3D-Ansicht:** Du kannst die Kamera frei um Berge und Gebäude drehen, hineinzoomen und sogar ins Innere von Häusern schauen.\n- **Live-Positionen:** Sieh in Echtzeit, wo sich deine Mitspieler gerade aufhalten.\n- **Eigene Marker:** Mit *BlueMap Sign Markers* kannst du deine eigene Basis mit einem einfachen Schild als Marker auf der Webkarte verewigen!\n",
-        "images": []
-      },
-      {
-        "id": "bm-chap-1",
-        "title": "2. Navigation auf der 3D-Karte",
-        "content": "## Funktionen im Browser\n\n- Öffne die BlueMap-Adresse unseres Servers im Browser.\n- Steuere mit der linken Maustaste die Drehung und mit der rechten Maustaste das Verschieben der Kamera.\n- Mit dem Mausrad zoomst du stufenlos heran.\n- Über das Seitenmenü kannst du zwischen Tag- und Nachtansicht sowie zwischen Overworld, Nether und End umschalten.\n",
-        "images": []
-      },
-      {
-        "id": "bm-chap-2",
-        "title": "3. Eigene Schilder-Marker anlegen",
-        "content": "## Punkte auf der Webkarte eintragen\n\n1. Platziere ein normales Holzschild an deinem Wunschort.\n2. Schreibe in die erste Zeile: **`[map]`** oder **`[mark]`**.\n3. Schreibe in die zweite und dritte Zeile den Namen (z. B. \"Hauptbasis\" oder \"Pascal's Schmiede\").\n4. Sobald du das Schild schließt, erscheint an dieser Stelle ein klickbarer Marker auf der BlueMap-Webkarte für alle Spieler!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "gameplay-anpassungen",
-    "modSlug": "gameplay-anpassungen",
-    "title": "Gameplay Anpassungen",
+    "id": "custom-automobility",
+    "modSlug": "custom-automobility",
+    "title": "dPAutomobility",
     "iconUrl": "",
-    "summary": "Alle nützlichen Quality-of-Life-Tweaks und Spielmechanik-Anpassungen unseres Servers",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
+    "summary": "Autos bauen, tunen und fahren: Teile, Garage, Licht, Steuerung und Straßenblöcke",
+    "createdAt": 1795880080066,
+    "updatedAt": 1795881074218,
     "chapters": [
       {
-        "id": "chap-gp-0",
-        "title": "1. Einführung & Was sind die Gameplay-Anpassungen?",
-        "content": "## Was machen die Gameplay-Anpassungen?\n\nDieses Kapitel fasst alle kleinen, feinen Quality-of-Life-Verbesserungen unseres Modpacks zusammen. Sie verändern keine riesigen Systeme wie eine Technik- oder Magie-Mod, machen den Minecraft-Alltag aber um ein Vielfaches angenehmer, logischer und intuitiver!\n\n### Die Idee dahinter:\n- **Weniger Frust:** Keine zerstörten Ackerböden mehr durch Trampeln, keine verlorenen Gegenstände im Void und sichere Grabsteine mit EP-Schutz beim Tod.\n- **Mehr Komfort:** Doppeltüren öffnen synchron, Ernten mit einem einzigen Rechtsklick, Ambosse mit Eisenbarren reparieren und XP in Glasflaschen abfüllen.\n- **Stimmungsvolle Details:** Heilung an brennenden Lagerfeuern, Bilder per Klick durchwechseln und Mobs mit Schneebällen einfrieren.\n\nBlättere einfach durch die folgenden Abschnitte, um jeden einzelnen Tweak im Detail kennenzulernen!\n",
+        "id": "chap-1795880080066-0",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPAutomobility!\n\nMit dPAutomobility baust du dir ein eigenes **Auto** aus **Karosserie**, **Rädern** und **Motor**, setzt dich hinein und fährst durch die Welt. Dazu gibt es Scheinwerfer mit Fernlicht, Blinker, Anbauten wie Truhe oder Werkbank, eine Garage zum Umbauen und viele Straßenblöcke.\n\n### Das Wichtigste in Kürze\n\n1. Stelle am **Automechaniker-Tisch** die Teile her.\n2. Setze sie in der **Montagestation** zu einem Auto zusammen.\n3. Platziere das Auto, steige ein und fahre los.\n4. Mit der **Garagenwerkbank** tauschst du später Motor und Räder aus.",
         "images": []
       },
       {
-        "id": "chap-gp-1",
-        "title": "Anvil Restoration",
-        "content": "## Ambosse per Rechtsklick reparieren\n\nEin beschädigter oder rissiger Amboss muss nicht mehr entsorgt werden!\n\n- Nimm einfach einen normalen **Eisenbarren** in die Haupthand.\n- Rechtsklicke auf den beschädigten Amboss.\n- Der Amboss repariert sich schrittweise um eine Stufe, bis er wieder wie neu glänzt.\n",
-        "images": [],
-        "modSlug": "anvil-restoration",
-        "modName": "Anvil Restoration",
-        "modIconUrl": "https://cdn.modrinth.com/data/bd8nwTGy/e070e35165d96e19ba0d491db5850546618fce2c.gif"
-      },
-      {
-        "id": "chap-gp-2",
-        "title": "Bottle Your Xp",
-        "content": "## Erfahrungspunkte in Flaschen abfüllen\n\nSchütze deine wertvollen Level vor dem nächsten gefährlichen Ausflug!\n\n- Nimm eine leere **Glasflasche** in die Hand.\n- Halte **`Shift` (Schleichen)** gedrückt und mache einen **Rechtsklick**.\n- Deine aktuellen EP werden in eine **Erfahrungsflasche (Bottle o' Enchanting)** gefüllt, die du in Kisten lagern oder später wieder werfen kannst.\n",
-        "images": [],
-        "modSlug": "bottle-your-xp",
-        "modName": "Bottle Your Xp",
-        "modIconUrl": "https://cdn.modrinth.com/data/bG2afBot/2d76f4be03173eb4b3761e2da4c0e6456d8ad239_96.webp"
-      },
-      {
-        "id": "chap-gp-3",
-        "title": "Crying Portals",
-        "content": "## Portale mit Weinendem Obsidian\n\nNormalerweise kann Weinender Obsidian (Crying Obsidian) nicht für Portale verwendet werden. Mit dieser Mod ist das anders!\n\n- Du kannst **Weinenden Obsidian** frei mit normalem Obsidian im Rahmen deines Nether-Portals mischen.\n- So entstehen optisch spektakuläre Portale mit lila Partikeleffekten!\n",
-        "images": [],
-        "modSlug": "crying-portals",
-        "modName": "Crying Portals",
-        "modIconUrl": "https://cdn.modrinth.com/data/3RkVNglH/6978d30c5b0ea1360ed49263a44fb83af8a89a82_96.webp"
-      },
-      {
-        "id": "chap-gp-4",
-        "title": "Cycle Paintings",
-        "content": "## Bilder per Klick durchwechseln\n\nNie wieder zwanzigmal ein Gemälde abreißen und neu platzieren, bis das Wunschmotiv erscheint!\n\n- Rechtsklicke einfach mit **leerer Hand** auf ein bereits platziertes Gemälde.\n- Das Motiv wechselt sofort zum nächsten Bild der gleichen Größe durch.\n",
-        "images": [],
-        "modSlug": "cycle-paintings",
-        "modName": "Cycle Paintings",
-        "modIconUrl": "https://cdn.modrinth.com/data/c85whkNB/419e8bc32e8ab5b7b63a7388c1319106365f99e1.gif"
-      },
-      {
-        "id": "chap-gp-5",
-        "title": "Dismount Entity",
-        "content": "## Mobs bequem aus Booten entlassen\n\nSitzt ein Dorfbewohner, ein Creeper oder ein Pferd in deinem Boot oder deiner Lore fest?\n\n- Halte **`Shift` (Schleichen)** gedrückt und **rechtsklicke** das Tier oder Monster.\n- Die Kreatur steigt sofort friedlich aus dem Fahrzeug aus!\n",
-        "images": [],
-        "modSlug": "dismount-entity",
-        "modName": "Dismount Entity",
-        "modIconUrl": "https://cdn.modrinth.com/data/H7N61Wcl/6c57013ab20342502a79713c341d2acc8dbb954a_96.webp"
-      },
-      {
-        "id": "chap-gp-6",
-        "title": "Double Doors",
-        "content": "## Synchrone Doppeltüren & Tore\n\nTüren, Falltüren und Zauntore, die nebeneinander platziert sind, öffnen und schließen sich immer automatisch **als Paar**, wenn du eine davon anklickst – ganz ohne komplizierte Redstone-Verdrahtung!\n",
-        "images": [],
-        "modSlug": "double-doors",
-        "modName": "Double Doors",
-        "modIconUrl": "https://cdn.modrinth.com/data/JrvR9OHr/bf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp"
-      },
-      {
-        "id": "chap-gp-7",
-        "title": "Easy Elytra Takeoff",
-        "content": "## Elytra-Start vom flachen Boden\n\nKein umständliches Hüpfen und Timing mehr nötig:\n- Trage deine Elytra und halte eine Feuerwerksrakete in der Hand.\n- Drücke einfach die **Sprungtaste (`Leertaste`) doppelt** auf flachem Boden, um sofort abzuheben und loszufliegen!\n",
-        "images": [],
-        "modSlug": "easy-elytra-takeoff",
-        "modName": "Easy Elytra Takeoff",
-        "modIconUrl": "https://cdn.modrinth.com/data/3hqwGCUB/fbcd6cd4822316ee5530687729ec8969dca409e0_96.webp"
-      },
-      {
-        "id": "chap-gp-8",
-        "title": "Forgiving Void",
-        "content": "## Schutz vor dem Sturz ins Nichts\n\nWenn du im End oder durch ein Loch im Grundgestein in die Leere (das Void) stürzt, verlierst du nicht dein gesamtes Inventar:\n- Du wirst rechtzeitig nach oben über die Inseln teleportiert.\n- Du erleidest moderaten Fallschaden, behältst aber dein Leben und deine mühsam erfarmte Ausrüstung!\n",
-        "images": [],
-        "modSlug": "forgiving-void",
-        "modName": "Forgiving Void",
-        "modIconUrl": "https://cdn.modrinth.com/data/1vkzEZjE/88c61d4ff202fafa3de8feeee7ea2dcf9c8b521a_96.webp"
-      },
-      {
-        "id": "chap-gp-9",
-        "title": "Grass Seeds",
-        "content": "## Gras aus Weizensamen pflanzen\n\nKeine Behutsamkeits-Schaufel (Silk Touch) zur Hand?\n- Klicke mit normalen **Weizensamen** per Rechtsklick auf einen Erdblock.\n- Der Erdblock verwandelt sich sofort in einen echten, grünen **Grasblock**!\n",
-        "images": [],
-        "modSlug": "grass-seeds",
-        "modName": "Grass Seeds",
-        "modIconUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/2adca83ef0059dd8d0a0267404cc329f809f13db_96.webp"
-      },
-      {
-        "id": "chap-gp-10",
-        "title": "Gravestones",
-        "content": "## Sicherer Grabstein mit EP-Schutz\n\n- **Exklusiver Zugriff:** Nur du selbst kannst deinen eigenen Grabstein öffnen (`owner_only: true`).\n- **Erfahrungspunkte gesichert:** Der Grabstein bewahrt neben all deinen Gegenständen auch deine gesammelten **Erfahrungspunkte** auf!\n- Die genauen Koordinaten deines Todes werden dir im Chat angezeigt.\n",
-        "images": [],
-        "modSlug": "pneumono_gravestones",
-        "modName": "Gravestones",
-        "modIconUrl": "https://cdn.modrinth.com/data/Heh3BbSv/e10b4d60fb1d7eb24044b8c40f0eec4346e5894a_96.webp"
-      },
-      {
-        "id": "chap-gp-11",
-        "title": "Healing Campfire",
-        "content": "## Gemütliche Heilung am Lagerfeuer\n\nLagerfeuer sind nicht nur Zierde:\n- Brennende Lagerfeuer und Seelenlagerfeuer verleihen Spielern im Umkreis von ca. 4-5 Blöcken den **Regenerations-Effekt**.\n- Ideal für die erste Nacht oder als Rastplatz nach anstrengenden Höhlentouren!\n",
-        "images": [],
-        "modSlug": "healing-campfire",
-        "modName": "Healing Campfire",
-        "modIconUrl": "https://cdn.modrinth.com/data/kOuPUitF/b85e2aa910202cffc6a5b9569dbd578480decad8_96.webp"
-      },
-      {
-        "id": "chap-gp-12",
-        "title": "Just Mob Heads",
-        "content": "## Trophäen von Monstern & Tieren\n\nFast jedes getötete Lebewesen (Zombies, Skelette, Creeper, Tiere und Bosse) hat eine kleine Chance, seinen **Kopf als Trophäe** zu hinterlassen.\n",
-        "images": [],
-        "modSlug": "just-mob-heads",
-        "modName": "Just Mob Heads",
-        "modIconUrl": "https://cdn.modrinth.com/data/jzTUm9hE/cb957412f605d0f74f10bd263c17198760fc2919_96.webp"
-      },
-      {
-        "id": "chap-gp-13",
-        "title": "Just Player Heads",
-        "content": "## Köpfe gefallener Spieler\n\nWird ein Spieler im PvP besiegt oder stirbt durch ein Missgeschick, hinterlässt er seinen eigenen Spielerkopf mit seinem Skin als Erinnerungsstück.\n",
-        "images": [],
-        "modSlug": "just-player-heads",
-        "modName": "Just Player Heads",
-        "modIconUrl": "https://cdn.modrinth.com/data/YdVBZMNR/a73dd2c85fe93e1f4bdfbb5ef08249299784031e_96.webp"
-      },
-      {
-        "id": "chap-gp-14",
-        "title": "Keep My Soil Tilled",
-        "content": "## Schutz vor Feldtrampeln\n\nGepflügte Ackerböden (Farmland) werden nicht mehr zerstört, wenn du oder Mobs darauf herumspringen. Deine Saaten bleiben stets sicher im Boden!\n",
-        "images": [],
-        "modSlug": "keep-my-soil-tilled",
-        "modName": "Keep My Soil Tilled",
-        "modIconUrl": "https://cdn.modrinth.com/data/OC5Zubbe/3267eb5c895aba79777b5719fc26d50cd3547def.gif"
-      },
-      {
-        "id": "chap-gp-15",
-        "title": "Let Me Despawn",
-        "content": "## Performance & Mob-Cap Optimierung\n\nIn normalem Minecraft despawnen Monster niemals, wenn sie zufällig herumliegende Items aufgehoben haben. *Let Me Despawn* behebt diesen Bug: Monster despawnen nach einiger Zeit ordnungsgemäß, um die Serverleistung zu schonen.\n",
-        "images": [],
-        "modSlug": "lmd",
-        "modName": "Let Me Despawn",
-        "modIconUrl": "https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png"
-      },
-      {
-        "id": "chap-gp-16",
-        "title": "Move Boats",
-        "content": "## Boote an Land bewegen\n\nBoote bleiben an Land nicht mehr hängen. Du kannst Boote auf Sand, Erde und Eis durch Gegenlaufen oder Schieben bequem weitertransportieren!\n",
-        "images": [],
-        "modSlug": "move-boats",
-        "modName": "Move Boats",
-        "modIconUrl": "https://cdn.modrinth.com/data/7qPEjpyt/3566e5cd23163fc4ebdc383b0f81730f58827418_96.webp"
-      },
-      {
-        "id": "chap-gp-17",
-        "title": "Move Minecarts",
-        "content": "## Loren per Hand schieben\n\nLoren lassen sich durch einfaches Gegenlaufen oder Schieben in Bewegung setzen, selbst wenn keine Antriebsschienen darunterliegen.\n",
-        "images": [],
-        "modSlug": "move-minecarts",
-        "modName": "Move Minecarts",
-        "modIconUrl": "https://cdn.modrinth.com/data/JpVB2WA8/179ca42fec002f42eaeec5357fce558de42cb14b_96.webp"
-      },
-      {
-        "id": "chap-gp-18",
-        "title": "Nether Portal Spread",
-        "content": "## Atmosphärische Netherportale\n\nEin geöffnetes Tor zum Nether strahlt Hitze aus: Rund um aktive Portale verwandeln sich Steinblöcke langsam in Netherrack, Magmablöcke und Seelensand.\n",
-        "images": [],
-        "modSlug": "nether-portal-spread",
-        "modName": "Nether Portal Spread",
-        "modIconUrl": "https://cdn.modrinth.com/data/z7UX4SHt/2be900e78b2d93430a76e635485b7b31a349f50c_96.webp"
-      },
-      {
-        "id": "chap-gp-19",
-        "title": "RightClickHarvest",
-        "content": "## Ernte per Rechtsklick\n\nRechtsklicke einfach auf ausgewachsenen Weizen, Karotten, Kartoffeln oder Früchte aus *Farmer's Delight*. Die Frucht wird sofort geerntet und automatisch neu gepflanzt!\n",
-        "images": [],
-        "modSlug": "rightclickharvest",
-        "modName": "RightClickHarvest",
-        "modIconUrl": "https://cdn.modrinth.com/data/Cnejf5xM/b6e535989217836c2adc49b06f4b3c8f429afda3_96.webp"
-      },
-      {
-        "id": "chap-gp-20",
-        "title": "Scaffolding Drops Nearby",
-        "content": "## Sauberes Gerüst-Abbauen\n\nBaust du den untersten Block eines hohen Gerüsts ab, landen alle herabfallenden Gerüstblöcke gesammelt direkt vor deinen Füßen statt in alle Richtungen verstreut.\n",
-        "images": [],
-        "modSlug": "scaffolding-drops-nearby",
-        "modName": "Scaffolding Drops Nearby",
-        "modIconUrl": "https://cdn.modrinth.com/data/uO522mgw/2faf4d3942f0edda2d88515b5cc1fb716b0dd3f1_96.webp"
-      },
-      {
-        "id": "chap-gp-21",
-        "title": "Skeleton Horse Spawn",
-        "content": "## Natürliche Skelettpferde\n\nSkelettpferde spawnen gelegentlich nachts als seltene und friedliche Geschöpfe in der Wildnis und können gezähmt und geritten werden.\n",
-        "images": [],
-        "modSlug": "skeleton-horse-spawn",
-        "modName": "Skeleton Horse Spawn",
-        "modIconUrl": "https://cdn.modrinth.com/data/ZcqNoW8j/d9a8c687ac9a02f2655e61ab73bfdef0573ba2b8_96.webp"
-      },
-      {
-        "id": "chap-gp-22",
-        "title": "Sleep Sooner",
-        "content": "## Früher zu Bett gehen\n\nDu musst nicht mehr bis zur tiefen Nacht warten: Bereits in der Dämmerung oder bei aufziehendem Unwetter kannst du dich ins Bett legen!\n",
-        "images": [],
-        "modSlug": "sleep-sooner",
-        "modName": "Sleep Sooner",
-        "modIconUrl": "https://cdn.modrinth.com/data/NHjSAFFN/84c50520332a68af16219348099e5f5f9bc28faa_96.webp"
-      },
-      {
-        "id": "chap-gp-23",
-        "title": "Snowballs Freeze Mobs",
-        "content": "## Schneebälle mit Kälteschaden\n\nSchneebälle frieren getroffene Mobs kurzzeitig ein und verlangsamen sie stark. Extrem wirkungsvoll gegen feurige Monster wie Lohen und Magmaschleime!\n",
-        "images": [],
-        "modSlug": "snowballs-freeze-mobs",
-        "modName": "Snowballs Freeze Mobs",
-        "modIconUrl": "https://cdn.modrinth.com/data/ETKe9DNz/2bd8b13e3f8da2ff17f531ca7a9516c750f6c75b_96.webp"
-      },
-      {
-        "id": "chap-gp-24",
-        "title": "Wool Tweaks",
-        "content": "## Wolle entfärben & Teppiche recyclen\n\n- Klicke mit farbiger Wolle auf einen mit Wasser gefüllten Kessel, um die Farbe auszuwaschen.\n- Teppiche lassen sich im Crafting-Feld wieder zu vollen Wollblöcken zurückverwandeln.\n",
-        "images": [],
-        "modSlug": "wool-tweaks",
-        "modName": "Wool Tweaks",
-        "modIconUrl": "https://cdn.modrinth.com/data/lqQsKUma/0f45c713121b7ae655977ec2566f954d7e570dbd_96.webp"
-      },
-      {
-        "id": "chap-gp-25",
-        "title": "Zombie Horse Spawn",
-        "content": "## Seltene Zombiepferde\n\nZombiepferde können nachts selten in der Welt angetroffen werden. Sie sind immun gegen Verrottung und können gezähmt und geritten werden.\n",
-        "images": [],
-        "modSlug": "zombie-horse-spawn",
-        "modName": "Zombie Horse Spawn",
-        "modIconUrl": "https://cdn.modrinth.com/data/owDBGfRd/d78c8cbacb6bde5cfac9d65431b459216ead5071_96.webp"
-      },
-      {
-        "id": "chap-gp-26",
-        "title": "Better Spawner Control",
-        "content": "## Monster-Spawner bändigen\n\nSpawner in Dungeons können durch vollständiges Ausleuchten mit Fackeln dauerhaft deaktiviert werden.\n",
-        "images": [],
-        "modSlug": "better-spawner-control",
-        "modName": "Better Spawner Control",
-        "modIconUrl": ""
-      },
-      {
-        "id": "chap-gp-27",
-        "title": "Friends & Foes",
-        "content": "## Die Kreaturen der Mob-Votes\n\nFriends & Foes ergänzt verlorene Kreaturen:\n- **Kupfergolem:** Crafte ihn aus Kupferblöcken; er drückt gerne Knöpfe und oxidiert mit der Zeit (kann mit einer Axt entwachst werden).\n- **Glare:** Fliegt zu dunklen Orten, an denen Monster spawnen können.\n- **Moobloom:** Eine goldene Blumenkuh, die Bienen anlockt.\n",
-        "images": [],
-        "modSlug": "friends-and-foes",
-        "modName": "Friends & Foes",
-        "modIconUrl": ""
-      },
-      {
-        "id": "chap-gp-28",
-        "title": "Armor Statues",
-        "content": "## Individuelle Rüstungsständer\n\nRüstungsständer können mit Armen ausgestattet, in jede beliebige Pose gebracht und ohne Sockel aufgestellt werden.\n",
-        "images": [],
-        "modSlug": "armor-statues",
-        "modName": "Armor Statues",
-        "modIconUrl": ""
-      },
-      {
-        "id": "chap-gp-29",
-        "title": "Music Disc Maker",
-        "content": "## Eigene Musik-Schallplatten\n\nErmöglicht das Brennen eigener Lieblingsmusik auf leere Schallplatten, um sie im Plattenspieler mit Freunden anzuhören.\n",
-        "images": [],
-        "modSlug": "music-disc-maker",
-        "modName": "Music Disc Maker",
-        "modIconUrl": ""
-      },
-      {
-        "id": "chap-gp-30",
-        "title": "Shogi (Japanisches Schach)",
-        "content": "## Brettspielpausen im Spiel\n\nDu kannst Shogi-Bretter und Spielsteine herstellen und direkt in Minecraft eine Partie traditionelles japanisches Schach spielen.\n",
-        "images": [],
-        "modSlug": "shogi",
-        "modName": "Shogi",
-        "modIconUrl": ""
-      }
-    ]
-  },
-  {
-    "id": "end-remastered",
-    "modSlug": "end-remastered",
-    "title": "End Remastered (Das Tor zum End)",
-    "iconUrl": "https://i.imgur.com/2ROuTJe.png",
-    "summary": "Die Suche nach den antiken Augen – Wie du das End-Portal aktivierst",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "er-chap-0",
-        "title": "1. Einführung & Was verändert End Remastered?",
-        "content": "## Was macht End Remastered?\n\n**End Remastered** überarbeitet das Erreichen der End-Dimension von Grund auf und verwandelt den Weg zum Enderdrachen in ein echtes, episches Rollenspiel-Abenteuer!\n\n### Warum diese Mod das Spiel verändert:\n- **Kein monotones Grinden mehr:** Im Vanilla-Spiel reicht es, ein paar Lohen und Endermen zu farmen, um ein Dutzend Enderaugen zu craften und das Portal zu öffnen.\n- **Eine echte Weltenreise:** End Remastered ersetzt die Standard-Enderaugen durch **viele verschiedene, antike Augen**, die über die gesamte Welt in Tempeln, Festungen, Schiffswracks und bei mächtigen Bossen verstreut sind.\n- **Das antike Schloss:** Das Portal befindet sich nicht mehr in einer gewöhnlichen Festung (Stronghold), sondern in einem riesigen, spektakulären **End Castle** mit Verließen und Türmen.\n\n> **WICHTIGER HINWEIS:** Herkömmliche Enderaugen sind für das Portal auf unserem Server **vollständig deaktiviert**! Du musst zwingend die antiken Augen sammeln.\n",
+        "id": "chap-1795880080066-1",
+        "title": "2. Ein Auto bauen",
+        "content": "## Die drei Grundteile\n\nJedes Automobil besteht aus drei Teilen. Alle drei brauchst du, sonst meldet das Spiel *„Unvollständiges Automobil!“*.\n\n- **Karosserie (Rahmen)**: bestimmt Aussehen und Gewicht\n- **Räder**: bestimmen Größe und Bodenhaftung\n- **Motor**: bestimmt Drehmoment und Geschwindigkeit\n\n### Werkstationen herstellen\n\n- **Automechaniker-Tisch**: 2 Kupferbarren oben, darunter 2 beliebige Steinmaterialien (zum Beispiel Bruchstein).\n- **Automobil-Montagestation**: 3 Kupferbarren oben, in der Mitte 1 Stein, unten 3 Steinblöcke.\n\nAm Automechaniker-Tisch stellst du Karosserien, Räder, Motoren und Anbauten her. In der Montagestation setzt du die drei Teile zum fertigen Automobil zusammen.\n\n### Karosserien\n\nEs gibt viele Karosserien, zum Beispiel:\n\n- **Motorwagen** aus Holz, Kupfer, Stahl, Gold und Juwelen\n- **Standard** in allen 16 Farben\n- **Rikschas** aus Amethyst, Quarz, Prismarin und Echo\n- **Traktoren** in Rot, Gelb, Grün und Blau\n- Einkaufswagen und Ananas\n\n### Motoren\n\nDie Motoren gibt es aus **Stein, Kupfer, Eisen, Gold und Diamant**. Je besser das Material, desto mehr Drehmoment und Tempo.\n\n### Räder\n\nStandard, Kutsche, Plattiert, Straße, Vergoldet, Juwelenbesetzt, Offroad, Traktor, Stahl und Kabrio. Offroad- und Traktorräder kommen besser mit Gelände zurecht, Straßenräder haben auf Asphalt mehr Grip.\n\n> Tipp: Halte beim Anschauen eines Teils oder Autos **Umschalt** gedrückt. Dann zeigt der Tooltip die Werte (Beschleunigung, Reisegeschwindigkeit, Handhabung, Bodenhaftung).",
         "images": []
       },
       {
-        "id": "er-chap-1",
-        "title": "2. Wichtige Portal-Regeln",
-        "content": "## Die Spielregeln des antiken Tores\n\n1. **Enderaugen:** Normale Enderaugen können weder geworfen werden, noch passen sie in die neuen Portalrahmen.\n2. **Die antiken Augen werfen:** Wenn du ein antikes Auge in die Hand nimmst und rechtsklickst, weist es dir wie gewohnt den Weg zum geheimen **End Castle** (Bruchwahrscheinlichkeit: 10 %).\n3. **Augen wieder herausnehmen:** Hast du ein Auge versehentlich in den falschen Rahmen gesetzt, kannst du es auf unserem Server mit einem Rechtsklick einfach wieder sicher herausnehmen!\n",
+        "id": "chap-1795880080066-2",
+        "title": "3. Fahren & Steuerung",
+        "content": "## Einsteigen und losfahren\n\nRechtsklicke das Auto, um dich auf den Fahrersitz zu setzen. Mit einem **Beifahrersitz** als Anbau können weitere Spieler mitfahren.\n\n### Steuerung\n\n- **W**: Gas geben (der Motor startet beim Gasgeben)\n- **S**: Bremsen und Rückwärtsfahren\n- **A / D**: Lenken\n- **Leertaste**: Driften\n- **Hupe** und **Kamera wechseln** haben eigene Tasten\n\nAlle Tasten findest du in den Minecraft-Einstellungen unter **Steuerung** in den Kategorien *Automobility* und *Automobility: Fahrzeug*. Dort kannst du sie ändern.\n\n### Tasten für Licht und Blinker\n\n- **J**: Scheinwerfer durchschalten (Standlicht, Abblendlicht, Fernlicht, Automatik)\n- **Pfeil links** / **Pfeil rechts**: Blinker\n- **U**: Warnblinker\n- *Scheinwerfer ein/aus* ist nicht belegt. Lege dir bei Bedarf selbst eine Taste fest.\n\n### Controller\n\nMit einem Gamepad (über den Mod Controlify) stehen Gas, Bremse, Driften, Lenken, Hupe, Licht, Blinker und Kamera ebenfalls bereit.\n\n### Anzeige\n\nBeim Fahren zeigt eine kleine Anzeige den Zustand von Licht und Blinkern sowie das Tempo in km/h.",
         "images": []
       },
       {
-        "id": "er-chap-2",
-        "title": "3. Die Fundorte der antiken Augen",
-        "content": "## Wo finde ich die Augen?\n\nDu benötigst 12 verschiedene Augen, um das Portal zu vervollständigen:\n\n1. **Old Eye (Altes Auge):** Zu finden in Wüstentempeln.\n2. **Nether Eye (Nether-Auge):** Gecraftet aus Lohenruten, Magmacreme und Nether-Rohstoffen.\n3. **Black Eye (Schwarzes Auge):** In Truhen versunkener Schiffswracks auf dem Meeresgrund.\n4. **Cold Eye (Kaltes Auge):** In versteckten Iglu-Kellern im ewigen Eis.\n5. **Corrupted Eye (Verdorbenes Auge):** In Beutetruhen von Pillager-Außenposten.\n6. **Lost Eye (Verlorenes Auge):** In Schatztruhen verlassener Minenschächte (Mineshafts).\n7. **Rogue Eye (Schurken-Auge):** Tief im Dschungeltempel verborgen.\n8. **Cursed Eye (Verfluchtes Auge):** Wird von Evokern in Waldanwesen (Woodland Mansions) gedroppt.\n9. **Evil Eye (Böses Auge):** Kann bei Meisterschmieden oder Priestern in Dörfern ertauscht werden.\n10. **Guardian Eye (Wächter-Auge):** Belohnung für den Sieg über den Elder Guardian im Ozeanmonument.\n11. **Magical Eye (Magisches Auge):** Seltene Beute von Hexen.\n12. **Wither Eye (Wither-Auge):** Gecraftet mit einem Netherstern nach dem Sieg über den Wither.\n13. **Cryptic Eye (Kryptisches Auge):** Erhältlich durch Ausgrabungen in antiken Ruinen.\n",
+        "id": "chap-1795880080066-3",
+        "title": "4. Fahrzeug-Einstellungen & Licht",
+        "content": "## Licht\n\nDie Scheinwerfer haben mehrere Stufen:\n\n- **Aus**: Scheinwerfer sind abgeschaltet\n- **Standlicht**: weißes Licht vorn, rote Rückleuchten, keine Lichtstrahlen\n- **Abblendlicht**: breiter, kürzerer Strahl für normales Fahren\n- **Fernlicht**: langer Strahl für dunkle, leere Straßen\n- **Automatik**: das Abblendlicht folgt der Dunkelheit der Umgebung, Fernlicht schaltest du selbst ein\n\nMit der Taste **J** gehst du die Stufen der Reihe nach durch. Aus *Aus* startest du beim Standlicht. Das Licht wirft auch ohne Shader einen Lichtkegel auf die Straße.\n\n## Blinker\n\n- Pfeil links und rechts schalten die Blinker, **U** den Warnblinker.\n- Der Blinker klickt hörbar (Untertitel *Blinker klickt*).\n\n## Motor\n\nDer Motor startet, sobald du nach dem Einsteigen Gas gibst. Je nach Einstellung des Autos kann er auch nur manuell gestartet werden. Wenn niemand mehr im Auto sitzt, läuft er nach einer Weile aus und das Licht kann sich mit ausschalten.\n\n## Haube\n\nDie Haube öffnest du von außen: **schleichen** und mit **leerer Hand** vorn am Auto rechtsklicken. Sie lässt sich nur öffnen, wenn das Auto steht und der Motor aus ist.",
         "images": []
       },
       {
-        "id": "er-chap-3",
-        "title": "4. Das Tor zum End aktivieren",
-        "content": "## Das Schloss öffnen\n\n1. Folge den geworfenen Augen, bis du das gewaltige **End Castle** entdeckst.\n2. Kämpfe dich zum zentralen Portalraum durch.\n3. Setze 12 verschiedene antike Augen in die Portalrahmen ein.\n4. Sobald alle Rahmen befüllt sind, öffnet sich das Tor zum End und der Kampf gegen den Enderdrachen kann beginnen!\n",
+        "id": "chap-1795880080066-4",
+        "title": "5. Garage & Tuning",
+        "content": "## Teile ersetzen mit der Garagenwerkbank\n\nAn der **Garagenwerkbank** baust du Motor und Räder eines bestehenden Autos aus und tauschst sie gegen bessere. Die Karosserie lässt sich **nicht** ändern.\n\n### So geht's\n\n1. Parke **ein** Auto direkt neben der Garagenwerkbank. Stehen mehrere Autos in der Nähe, meldet die Werkbank das.\n2. Alle Insassen müssen **aussteigen**, das Auto muss stehen.\n3. Öffne die Werkbank und wähle **Motor** oder **Räder**.\n4. Lege das neue Teil in das Feld *Neuteil*. Bei Rädern brauchst du einen **vollständigen Radsatz** (es wird angezeigt, wie viele gleiche Teile nötig sind).\n5. Der Vergleich zeigt *Jetzt* und *Danach* für Beschleunigung, Grundtempo, Handhabung und Bodenhaftung.\n6. Bestätige. Das alte Teil erscheint im Feld *Altteil*, nimm es heraus.\n\n> Die gezeigten Werte sind **Schätzungen**. Gelände und Beladung beeinflussen das echte Fahrverhalten.\n\n### Teile von Hand ausbauen\n\nMit der **Brechstange** (1 Kupferbarren + 1 Eisenbarren, formlos) baust du Teile an einem Automobil ab oder nimmst das ganze Auto auf.\n\n### Anbauten\n\nAutos können vorn und hinten **Anbauten** tragen:\n\n- Hinten: Beifahrersitz, Werkbank, Webstuhl, Kartentisch, Schmiedetisch, Schleifstein, Steinsäge, Automechaniker-Tisch, Truhe, Ender-Truhe, Sattelfass, Bannerpfahl, Bagger, Pflasterer\n- Vorn: Kreaturen-Steuerung, Autopilot, Erntemaschine, Rasenmäher\n\nAnbauten stellst du am Automechaniker-Tisch her.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-5",
+        "title": "6. Straßen & Spezialblöcke",
+        "content": "## Blöcke für die Strecke\n\n- **Offroad-Pisten** (Gras, Erde, Sand, Schnee): Untergründe, auf denen Autos mit Offroad-Rädern gut vorankommen.\n- **Beschleunigungsfeld**: gibt beim Überfahren einen Schub. Es gibt auch **geneigte** und **stark geneigte** Varianten für Steigungen. Rezept: Eisenbarren, Leuchttintenbeutel, Redstone und Lohenpulver (ergibt 2 Stück).\n- **Katapultgel**: schleudert Autos in die Luft. 2 Schleimbälle mit 1 Quarz dazwischen ergeben 3 Stück.\n- **Rampen**: normal, steil, flach (3 Blöcke) und sehr flach (4 Blöcke), um Höhenunterschiede zu überwinden.\n- **Autopilot-Schild**: weist Autos mit Autopilot-Anbau den Weg. Rezept: Eisenbarren, Smaragd, Redstone und Eisenstäbe (ergibt 6 Stück).\n- **Automobil-Druckplatte**: löst Redstone aus, wenn ein Auto darüberfährt.\n- **Erlaubnis-Block**: erlaubt Spielern im Abenteuermodus, mit dem Auto zu ernten und zu pflügen.\n\n### Hilfe bei Problemen\n\n- **Auto bewegt sich nicht**: Prüfe, ob Karosserie, Räder und Motor verbaut sind.\n- **Haube lässt sich nicht öffnen**: Das Auto muss stehen und der Motor aus sein.\n- **Garage meldet „Das Auto hat sich geändert“**: Garage schließen und neu öffnen.",
         "images": []
       }
     ]
   },
   {
-    "id": "farmers-delight",
-    "modSlug": "farmers-delight",
-    "title": "Farmer's & Chef's Delight",
-    "iconUrl": "https://cdn.modrinth.com/data/7vxePowz/images/31865e0e2f25a45332b924de79746c30ae080cf7_350.webp",
-    "summary": "Messer, Schneidebretter, Kochtöpfe, stapelbare Suppen und Dorfbewohner-Köche",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
+    "id": "custom-dp_shops",
+    "modSlug": "custom-dp_shops",
+    "title": "dreamPay",
+    "iconUrl": "",
+    "summary": "Wirtschaft für den Server: Konto, Shops, Automaten, Markt, Post und Computer",
+    "createdAt": 1795880080066,
+    "updatedAt": 1795881074218,
     "chapters": [
       {
-        "id": "fd-chap-0",
-        "title": "1. Einführung & Was ist Farmer's Delight?",
-        "content": "## Was macht Farmer's Delight?\n\n**Farmer's Delight** verwandelt die Landwirtschaft und das Zubereiten von Nahrung von einer lästigen Pflichtaufgabe in ein tiefgehendes, lohnendes Handwerk!\n\n### Was die Mod verändert:\n- **Vielfältige Ernten:** Neue Gemüsesorten wie Tomaten, Zwiebeln, Kohl und Reis bringen Abwechslung auf deine Felder.\n- **Echtes Kochen:** Statt Fleisch einfach in den Ofen zu werfen, schneidest du Zutaten auf Schneidebrettern und kochst reichhaltige Eintöpfe, Nudeln und Pfannengerichte in Kochtöpfen und Pfannen.\n- **Mächtige Nahrungs-Buffs:** Gute Gerichte sättigen nicht nur viel länger, sondern verleihen dir Effekte, die deine Ausdauer beim Rennen schonen und dich im Kampf heilen.\n- **Gourmet-Dörfler:** Mit *Chef's Delight* gibt es spezialisierte Dorfbewohner-Köche, die mit deinen Ernten handeln!\n",
+        "id": "chap-1795880080066-6",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dreamPay!\n\ndreamPay bringt eine komplette **Wirtschaft** auf den Server: ein Konto für jeden Spieler, Shops, Verkaufsautomaten, einen Spielermarkt, Post und einen eigenen Computer mit Apps.\n\n### Das Prinzip\n\n- Jeder Spieler hat ein **Konto** mit Guthaben. Neue Konten starten mit einem Startbetrag.\n- Geld gibt es als **Scheine** (Geldscheine als Items) und als **Kontostand**. Am **Geldautomaten** wechselst du zwischen beidem.\n- Mit Geld kaufst du in **Shops** und im **Markt**, bezahlst Porto und überweist an andere Spieler.\n- Die Währung ist auf dem Server festgelegt (meist €).\n\n\n### Die wichtigsten Blöcke im Überblick\n\n- **Shops** (Eichen-Shop, Eisen-Shop und viele mehr) zum Verkaufen\n- **Verkaufsautomaten** aus Kupfer, Eisen, Gold und Diamant\n- **Geldautomat** zum Ein- und Auszahlen\n- **Computer** mit Bank, Markt, Lager und mehr\n- **Schwerlastregal** als großes Lager\n- **Briefkasten**, **Postschalter**, **Drucker**\n- **Schwarzes Brett** für Notizen und Quests\n- **Spendenblock** und **Freischalt-Shops**\n\n### Wie fange ich an?\n\n1. Besorge dir Geldscheine (über Spieler oder Admin).\n2. Baue einen **Geldautomaten** und zahle sie ein.\n3. Stelle dir einen **Shop** auf und lege Ware hinein.\n4. Später: **Computer** für den Markt, **Briefkasten** für Post.",
         "images": []
       },
       {
-        "id": "fd-chap-1",
-        "title": "2. Messer & Schneidebrett",
-        "content": "## Vorbereitung in der Küche\n\n- **Messer (Knives):** Gecraftet aus Feuerstein, Eisen, Gold oder Diamant. Wenn du Tiere mit dem Messer erlegst, erhältst du mehr Fleisch, Leder und Knochen. Beim Zerstören von Gras gewinnst du **Stroh** für Strohballen und Seile.\n- **Schneidebrett (Cutting Board):** Platziere Fleisch, Fisch oder Gemüse per Rechtsklick darauf und schneide es mit dem Messer in Scheiben und Filets.\n- **Glücks-Bonus:** Schneidest du mit einem Messer, das mit *Glück* (Fortune) verzaubert ist, erhältst du am Schneidebrett zusätzliche Zutaten!\n",
+        "id": "chap-1795880080066-7",
+        "title": "2. Geld, Konto & Geldautomat",
+        "content": "## Dein Konto\n\nDein Kontostand gehört dir und bleibt auch erhalten, wenn du offline bist. Du siehst ihn am Geldautomaten, am Computer und beim Kaufen in Shops.\n\n### Der Geldautomat\n\nRezept: Eisenbarren, Glasscheiben, 1 Goldbarren und Redstone.\n\nAm Automaten gibt es vier Seiten:\n\n- **Guthaben**: zeigt deinen Kontostand\n- **Einzahlen**: Geldscheine in die Felder legen oder *Alle einzahlen*\n- **Auszahlen**: Betrag eingeben, das Geld kommt als Scheine in dein Inventar\n- **Überweisen**: Empfänger wählen, Betrag eingeben, *Senden*\n\n> Bei einer Auszahlung gibt es ein Limit pro Vorgang. Reicht dein Guthaben nicht, zeigt der Automat eine Meldung.\n\n### Brieftaschen\n\nMit **Brieftaschen** trägst du Geldscheine gesammelt mit dir. Es gibt sie in Rot, Schwarz, Blau, Braun, Grün, Orange und Lila. Rezept (formlos): 2 Leder, 1 Ein-Euro-Schein und der passende Farbstoff.\n\n### Kontoauszug\n\nAlles, was du bekommst oder ausgibst, steht im **Kontoauszug** am Computer (App *dreamPay*): Überweisungen, Einkäufe, Verkäufe, Markt, Automat und Gehalt.\n\n### Gehalt und Tod\n\nDer Server kann ein regelmäßiges **Gehalt** zahlen (solange du online bist) und beim **Tod** einen Teil deines Kontostands abziehen. Ob das aktiv ist, erfährst du bei deinen Admins.",
         "images": []
       },
       {
-        "id": "fd-chap-2",
-        "title": "3. Kochtopf, Herd & Suppen",
-        "content": "## Kochen auf offenem Feuer\n\n### Der Kochtopf (Cooking Pot):\n1. Platziere eine **Hitzequelle** auf den Boden (Lagerfeuer, Seelenlagerfeuer oder einen Herd/Stove).\n2. Setze den **Kochtopf** direkt darüber.\n3. Lege deine Zutaten hinein und stelle leere Schüsseln in den Servierslot.\n4. Sobald das Gericht gekocht ist, füllt es sich automatisch in deine Schüsseln.\n\n> **Server-Feature:** In unserem Modpack sind Suppen und Eintöpfe (Pilzsuppe, Rote-Bete-Suppe, Kanincheneintopf) **im Inventar stapelbar**!\n",
+        "id": "chap-1795880080066-8",
+        "title": "3. Shops einrichten",
+        "content": "## Deinen eigenen Shop betreiben\n\nEin Shop ist ein Schaukasten mit mehreren **Plätzen**. Jeder Platz bietet eine Sorte Ware zu einem eigenen Preis an.\n\n### Shop herstellen\n\nEs gibt Shops in vielen Materialien (Eichen-Shop, Fichten-Shop, Eisen-Shop, Gold-Shop, Diamant-Shop, Quarz-Shop und viele weitere). Rezept: **1 Fünf-Euro-Schein plus 3 Bretter** der Holzart (formlos). Andere Materialien haben ähnliche Rezepte mit dem passenden Block.\n\n### Befüllen und Preise setzen\n\n- Du bist der **Besitzer**. Nur du kannst Ware nachfüllen und Preise ändern.\n- Gib dem Shop einen **Titel**, damit er in deiner Liste und im Markt gut erkennbar ist.\n- Je Platz legst du die Ware ein und setzt einen **Preis pro Stück**. Die Preisobergrenze legt der Server fest.\n- Ein Platz fasst standardmäßig **64 Items** einer Sorte.\n\n### Kaufen\n\n- **Klick**: 1 Stück kaufen\n- **Umschalt + Klick**: 16 Stück kaufen\n- In deinem **eigenen** Shop kannst du nicht kaufen.\n- Ist etwas ausverkauft, siehst du *Ausverkauft* (Besitzer: *Bitte nachfüllen!*).\n\n### Plätze reservieren\n\nMit dem **Schloss** am Platz bleibt das Angebot auch bei Ausverkauf sichtbar (ausgegraut) und wird aus deinen Regalen **nachgefüllt**.\n\n### Verkaufsautomaten\n\nAutomaten funktionieren wie Shops, fassen aber mehr: Kupfer 64, Eisen 128, Gold 256, Diamant 512 Items pro Platz (Standardwerte). Rezept des Eisen-Automaten: 8 Eisenblöcke um 1 Fünf-Euro-Schein.\n\n### Verwaltungskasse\n\nDie **Verwaltungskasse** (Rezept: 1 Fünf-Euro-Schein, 2 Eisenbarren, 3 Goldbarren) zeigt dir **alle deine Shops** auf einen Blick, inklusive leerer Plätze, die nachgefüllt werden müssen. Rot markierte Plätze sind leer.",
         "images": []
       },
       {
-        "id": "fd-chap-3",
-        "title": "4. Buffs, Tomatenseile & Köche",
-        "content": "## Besondere Features\n\n- **Genährt (Nourished):** Verhindert, dass deine Hungerleiste beim Sprinten oder Springen absinkt.\n- **Komfort (Comfort):** Regeneriert kontinuierlich Leben, selbst wenn deine Hungerkeulen nicht voll sind.\n- **Tomatenseile:** Tomatenpflanzen können an senkrechten Seilen (**Ropes**) nach oben klettern und liefern so auf kleinem Raum riesige Erträge!\n- **Chef's Delight:** Platziere einen Kochtopf oder Herd neben einem arbeitslosen Dorfbewohner, damit er zum **Koch** wird und Delikatessen verkauft.\n",
+        "id": "chap-1795880080066-9",
+        "title": "4. Lager: Schwerlastregal",
+        "content": "## Das Schwerlastregal\n\nDas **Schwerlastregal** ist dein großes Lager. Rezept: 2 Fässer in der Mitte, umgeben von Eisenbarren.\n\n### Regalwand\n\nMehrere Regale nebeneinander und übereinander bilden eine **Regalwand**. Sie darf höchstens eine bestimmte Breite und Höhe haben (der Server nennt die Grenze in der Meldung). Neben Regalen anderer Spieler muss mindestens **ein Block Abstand** bleiben.\n\n### Bedienung\n\n- **Klick auf eine Ware**: einen Stack aufnehmen\n- **Rechtsklick**: halben Stack aufnehmen\n- **Umschalt + Klick**: so viel nehmen, wie ins Inventar passt\n- **Einlagern**: Item in der Hand anklicken. **Rechtsklick** lagert eins ein, **Umschalt + Klick** alles\n- Oben kannst du **suchen** und sortieren (Name A-Z, meiste zuerst, wenigste zuerst)\n\nRegale sind **privat**. Nur der Besitzer kommt heran.\n\n### Warum ein Lager?\n\nDein Lager hat zwei Aufgaben:\n\n1. Deine Shops mit **reservierten Plätzen** werden daraus automatisch nachgefüllt.\n2. Der **Markt** zählt dein Lager mit. Was im Regal liegt, kannst du im Markt anbieten.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-10",
+        "title": "5. Computer & Apps",
+        "content": "## Der Computer\n\nDer **Computer** ist deine Schaltzentrale. Rezept: 3 Glasscheiben oben, in der Mitte 1 Fünfzig-Euro-Schein zwischen Eisenbarren, unten Redstone zwischen Eisenbarren.\n\nEr startet wie ein kleines Betriebssystem mit Hintergrundbild und Apps. Du kannst eigene **Hintergrundbilder** und ein **Design** einstellen. Mit *Ausschalten* beendest du die Sitzung.\n\n### Die Apps\n\n- **dreamPay (Bank)**: Kontostand, **Geld senden** (Spieler suchen, Betrag eingeben) und Kontoauszug.\n- **dreamShop (Markt)**: Angebote aller Spieler durchsuchen, nach Name oder Preis sortieren, filtern (*Alle* oder *Meine*) und **kaufen** mit Mengenwahl.\n- **Lager**: zeigt alles, was in deinen Regalen und angebundenen Shops liegt. Wähle eine Sorte und biete sie im Markt an: **Marktpreis pro Stück** eingeben, *Im Markt anbieten*.\n- **Meine Shops**: verwalte jeden deiner Shops. Plätze auffüllen (*Einlagern*), Ware entnehmen, Shop-Preis ändern und den Shop **an den Markt anbinden**.\n- **Store**: hier installierst du Zusatz-Apps wie *Lama Run* oder die *Rewards*.\n- **Hilfe**: eingebaute Hilfe im Computer.\n\n### Spielermarkt\n\nDer Markt zählt deine Ware **sorten-weise** über alle Regale und angebundenen Shops zusammen. Ein Marktpreis gilt für die ganze Sorte, die Shop-Preise spielen dort keine Rolle. Gekaufte Ware kommt per **Post** in deinen Briefkasten.\n\n### Lama Run und Rewards\n\n- **Lama Run**: ein kleines Spiel. Du bist ein Lama und springst (Leertaste, W oder Pfeil hoch) über Hindernisse durch Wiese, Wüste, Tundra und Tafelberge. Es gibt eine **Bestenliste**.\n- **Rewards**: zeigt deine **Daily-Serie** und die Quests des Tages.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-11",
+        "title": "6. Post, Briefe & Pakete",
+        "content": "## Briefkasten und Postschalter\n\n### Briefkasten\n\nJeder Spieler darf **einen** Briefkasten besitzen. Rezept: Eisenbarren und Bretter, darunter ein Zaun.\n\nEr hat drei Reiter:\n\n- **Empfangen**: eingehende Briefe und Pakete (*Nehmen*, *Lesen*, *Behalten*, *Wegwerfen*). Auch Marktkäufe kommen hier an.\n- **Verschicken**: Empfänger wählen, **Paket** (Stack) beilegen und/oder einen **Brief** schreiben, Lieferzeit wählen, *Abschicken*.\n- **Unterwegs**: Sendungen, die noch nicht zugestellt sind. Du kannst sie **ändern** oder **zurücknehmen**.\n\nIst der Briefkasten voll, kommt nichts mehr an. Leere ihn also regelmäßig.\n\n### Lieferung und Porto\n\n- **Normal**: die Zustellung dauert einige Tage (in Minecraft-Tagen oder echten Tagen, je nach Server).\n- **Festes Datum**: du wählst einen Tag in der Zukunft (höchstens 10 Jahre), zum Beispiel für Geburtstage.\n- Das **Porto** wird von deinem Konto abgebucht. Du kannst dir selbst nichts schicken.\n\n### Briefe und Postkarten\n\n- **Brief**: 2 Papier und 1 Feder (formlos). Du schreibst ihn im Spiel.\n- **Postkarte**: mit dem **Drucker** (Rezept: Papier, rote, grüne und blaue Farbe, Eisenbarren, Redstone) druckst du Bilder auf Karten.\n- **Postschalter**: Rezept mit Brief, Eisenbarren und Brettern. Er dient als zentrale Annahme.\n- **Kartenständer**: stellt Postkarten aus.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-12",
+        "title": "7. Schwarzes Brett & Quests",
+        "content": "## Notizen und Quests\n\nDas **Schwarze Brett** gibt es in vier Größen (1x2, 2x2, 2x3, 2x4). Rezept der kleinsten Variante: Papier, entrindeter Stamm und Zäune.\n\n### Was du aufhängen kannst\n\n- **Notizen**: Nachrichten an alle Spieler.\n- **Quests**: Aufträge mit **Belohnung**. Du zahlst die Belohnung beim Aufhängen im Voraus. Erfüllt jemand die Quest, wird sie ausgezahlt. Zieht du die Quest zurück, bekommst du dein Geld zurück.\n\n### Quest erfüllen\n\nDie Items für eine Quest legst du am Brett ab. Der Auftraggeber bekommt eine Nachricht, wählt aus, wer sie erledigt hat, und die Belohnung geht an diese Person. Deine eigene Quest kannst du nicht selbst erfüllen. Die Belohnung ist auf höchstens 1.000.000 begrenzt.\n\n### Tagesquests und Daily-Serie\n\nDas Brett kann **Tagesquests** anzeigen. Wer sie erledigt, baut eine **Daily-Serie** auf. In der App *Rewards* siehst du Serie und Fortschritt.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-13",
+        "title": "8. Spenden & Freischalt-Shops",
+        "content": "## Freischalten durch Spenden\n\nManche Server nutzen ein System, bei dem du Items erst **freischalten** musst.\n\n### Freischalt-Shops\n\nEin **Freischalt-Shop** verkauft Ware, die für dich erst **gesperrt** ist. Gesperrte Waren sind mit einem Schloss markiert. Du kannst sie nicht kaufen, bevor du sie freigeschaltet hast.\n\n### Spendenblock\n\n1. Nimm das gesperrte Item in die **Hand**.\n2. Klicke den **Spendenblock** an.\n3. Bestätige die Spende. Das Item verschwindet.\n4. Danach ist es **für dich** in allen Freischalt-Shops kaufbar.\n\n> Vorsicht bei verzauberten, umbenannten oder beschädigten Items. Das Spiel warnt dich vor der Spende.\n\n### Freischaltungen anschauen\n\nDie Übersicht *Freischaltungen* zeigt, wie viele Items du freigeschaltet hast, mit Suche und Filtern (*Alle*, *Gesperrt*, *Freigeschaltet*, *Nicht verfügbar*) sowie dem Hinweis, wo ein Item zu finden ist.",
         "images": []
       }
     ]
   },
   {
-    "id": "toms-storage",
-    "modSlug": "toms-storage",
-    "title": "Tom's Simple Storage Mod",
-    "iconUrl": "https://cdn.modrinth.com/data/XZNI4Cpy/icon.png",
-    "summary": "Zentraler Kistenzugriff, Terminal-Schnelltaste 'G' und Reichweiten",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
+    "id": "custom-dpsync",
+    "modSlug": "custom-dpsync",
+    "title": "dPSync",
+    "iconUrl": "",
+    "summary": "Jahreszeit, Tageszeit und Wetter folgen dem echten Leben",
+    "createdAt": 1795880080066,
+    "updatedAt": 1795881074218,
     "chapters": [
       {
-        "id": "ts-chap-0",
-        "title": "1. Einführung & Was ist Tom's Simple Storage?",
-        "content": "## Was macht Tom's Simple Storage?\n\nJeder Minecraft-Spieler kennt das Problem: Nach ein paar Tagen Spielzeit steht man vor einer riesigen Wand aus 50 Kisten und sucht minutenlang nach einem bestimmten Item.\n\n**Tom's Simple Storage Mod** löst dieses Problem komplett – und zwar auf genial einfache Art und Weise!\n\n### Die Vorteile auf einen Blick:\n- **Ein einziges Terminal für alle Kisten:** Die Mod verbindet all deine normalen Truhen, Fässer und Kisten zu einem riesigen virtuellen Lager.\n- **Suchleiste & Sortierung:** Du öffnest ein einziges Fenster, tippst \"Diamant\" in die Suchleiste und hast sofort Zugriff darauf.\n- **Integriertes Crafting:** Mit dem Crafting-Terminal kannst du direkt aus dem Lager heraus Werkzeuge und Blöcke bauen.\n- **Drahtloser Zugriff:** Mit einem Funkterminal kannst du überall in deiner Basis per Tastendruck auf deine Kisten zugreifen!\n",
+        "id": "chap-1795880080066-14",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPSync!\n\ndPSync verbindet die Minecraft-Welt mit dem **echten Leben**. Du merkst davon einfach beim Spielen:\n\n- **Tageszeit**: Morgen, Mittag und Abend in Minecraft passen zur echten Uhrzeit. Je nach Einstellung richtet sich der Tag nach dem echten **Sonnenauf- und -untergang**, im Sommer sind die Tage also länger als im Winter.\n- **Jahreszeit**: Frühling, Sommer, Herbst und Winter folgen dem echten Datum.\n- **Wetter**: Regen, Schnee, Gewitter und Sonne richten sich nach dem echten Wetter am Ort des Servers.\n\n> Wie weit das auf deinem Server aktiv ist, entscheiden die Admins. Nicht jede Welt nutzt alle drei Funktionen.\n\n### Wo siehst du es?\n\n- Am Himmel: Sonne und Mond, Dämmerung, Regen und Schnee.\n- In der Natur: Die Jahreszeit verändert Laub, Pflanzen und Schneefall.\n- In **dPExtras**: Die Uhr, der Kalender, die Wetter-Tafel und die Jahreszeit-Tafel zeigen die Daten an. Die Sync-Module geben dazu Redstone-Signale.",
         "images": []
       },
       {
-        "id": "ts-chap-1",
-        "title": "2. Zentraler Kistenzugriff & Taste 'G'",
-        "content": "## Der Grundaufbau des Lagers\n\n1. Stelle deine normalen Kisten oder Fässer nebeneinander auf.\n2. Platziere einen **Storage Connector (Inventar-Anschluss)** an einer der Kisten. Alle Kisten, die sich berühren, gehören nun automatisch zum Lagernetzwerk.\n3. Platziere ein **Storage Terminal** oder ein **Crafting Terminal** direkt an den Connector oder verbinde es per Kabel.\n\n### Deine Schnelltaste:\n- **`G`** – **Drahtloses Terminal öffnen!** Wenn du ein Funkterminal (Wireless Terminal) in deinem Inventar trägst, kannst du mit `G` jederzeit von unterwegs direkt in dein Lager schauen!\n",
-        "images": []
-      },
-      {
-        "id": "ts-chap-2",
-        "title": "3. Exakte Funk-Reichweiten",
-        "content": "## Reichweiten des Funksystems\n\nJe nach Ausbaustufe reicht das Signal deines Funkterminals unterschiedlich weit:\n- **Standard Wireless Terminal:** Bis zu **16 Blöcke** Reichweite.\n- **Advanced Wireless Terminal:** Bis zu **64 Blöcke** Reichweite.\n- **Mit Leuchtfeuer (Beacon):**\n  - Steht ein Leuchtfeuer (Stufe 1) an deiner Basis, ist der Funkzugriff in der gesamten Dimension unbegrenzt!\n  - Mit einem Beacon der Stufe 4 funktioniert der Zugriff sogar **dimensionsübergreifend** (z. B. aus dem Nether in die Overworld)!\n",
-        "images": []
-      },
-      {
-        "id": "ts-chap-3",
-        "title": "4. Kabel & Leitungs-Tarnung",
-        "content": "## Kabel verlegen & verstecken\n\n- **Inventory Cable:** Verbindet getrennte Kistengruppen über weite Strecken mit dem Hauptanschluss (unterstützt bis zu 2.048 Kabelblöcke).\n- **Framed Inventory Cable:** Kann in der Werkbank mit jedem Baublock kombiniert werden. So sieht das Kabel exakt wie deine Steinwand oder dein Holzfußboden aus!\n",
+        "id": "chap-1795880080066-15",
+        "title": "2. Was du davon hast",
+        "content": "## Ideen für den Alltag\n\n- **Schlafen und Nachtschicht**: Es ist Nacht, wenn es draußen wirklich Nacht ist. Das lässt sich gut für Rollenspiel und Events nutzen.\n- **Jahreszeiten-Events**: Weihnachtsmarkt im Dezember, Erntefest im Herbst. Mit den dPExtras-Sync-Modulen schaltest du dazu Beleuchtung und Dekoration automatisch.\n- **Wetter beachten**: Bei echtem Regen regnet es auch im Spiel. Plane Farmen und Dächer entsprechend.\n- **Uhr im Haus**: Mit der Uhr aus dPExtras siehst du die echte Zeit, ohne das Spiel zu verlassen.\n\n### Häufige Fragen\n\n- **Warum ist es nachts hell?** Dein Server nutzt vielleicht die Zeitfunktion nicht oder die Tageszeit weicht durch die Zeitzone ab.\n- **Warum regnet es, obwohl es draußen trocken ist?** Das Wetter wird nur alle paar Minuten abgefragt und gilt für den Ort des Servers, nicht deinen eigenen.\n- **Warum gibt es keine Jahreszeiten?** Dazu muss der Server die Jahreszeiten-Funktion aktiviert haben.",
         "images": []
       }
     ]
   },
   {
-    "id": "extended-drawers",
-    "modSlug": "extended-drawers",
-    "title": "Extended Drawers",
-    "iconUrl": "https://avatars.githubusercontent.com/u/61198884?v=4",
-    "summary": "Schubladen mit bis zu 16.384 Items pro Fach und sicherem Umzug",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
+    "id": "custom-dpextras",
+    "modSlug": "custom-dpextras",
+    "title": "dPExtras",
+    "iconUrl": "",
+    "summary": "Wandtafeln für Uhr, Kalender, Wetter und Jahreszeit plus Redstone-Sync-Module",
+    "createdAt": 1795880080066,
+    "updatedAt": 1795881074218,
     "chapters": [
       {
-        "id": "ed-chap-0",
-        "title": "1. Einführung & Was sind Extended Drawers?",
-        "content": "## Was machen Extended Drawers?\n\nWenn du Minen gräbst oder große Burgen baust, hast du oft zehntausende Blöcke von derselben Sorte (Bruchstein, Erde, Kies, Erze), die normale Kisten in Minuten verstopfen.\n\n**Extended Drawers** bietet dafür die perfekte Lösung: **Lagerschubladen**!\n\n### Das Konzept:\n- Jede Schublade zeigt das gelagerte Item und die genaue Stückzahl direkt als 3D-Symbol auf der Frontseite an.\n- Ein einzelnes Fach fasst nicht nur einen Stack, sondern tausende Blöcke auf einmal.\n- Keine Menüs nötig: Items werden blitzschnell mit einem einzigen Rechtsklick eingelagert und mit Linksklick entnommen!\n",
+        "id": "chap-1795880080066-16",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPExtras!\n\ndPExtras bringt **Dekoration und Redstone-Zusätze** in dein Spiel. Aktuell sind das:\n\n- **Uhr**: zeigt Echtzeit oder Spielzeit, in jeder Holzart\n- **Kalender**: zeigt das Datum\n- **Wetter-Tafel**: zeigt das Wetter\n- **Jahreszeit-Tafel**: zeigt die Jahreszeit\n- **Sync-Module** (Zeit, Datum, Wetter, Jahreszeit): geben je nach echtem Zustand ein **Redstone-Signal**\n\n> Das **echte Wetter** und die **echte Jahreszeit** liefert dPSync. Die **Spiel-Jahreszeit** gibt es nur, wenn der Server den Mod Serene Seasons nutzt.\n\nAlles findest du im Kreativ-Tab **dPExtras** (die Sync-Module im Redstone-Tab).\n\n### Rezepte freischalten\n\nDie Rezepte schalten sich automatisch frei, sobald du die nötigen Zutaten besitzt. Sie erscheinen dann im Rezeptbuch.",
         "images": []
       },
       {
-        "id": "ed-chap-1",
-        "title": "2. Bedienung & Kapazitäten",
-        "content": "## Schubladen-Typen & Klicksteuerung\n\n### Schubladen-Größen:\n- **1x1 Drawer:** 1 großes Fach für Massenware.\n- **1x2 Drawer:** 2 getrennte Fächer.\n- **2x2 Drawer:** 4 getrennte Fächer auf einem Block.\n\n### Klicksteuerung:\n- **Rechtsklick:** Legt das gehaltene Item hinein.\n- **Doppel-Rechtsklick:** Sortiert alle Items dieser Sorte aus deinem Inventar ein.\n- **Linksklick:** Entnimmt 1 Item.\n- **Shift + Linksklick:** Entnimmt einen vollen Stack (64 Stück).\n\n### Kapazitäten:\n- **Basis:** 1.024 Items pro Fach.\n- **Tier 1 bis 4 Upgrades:** Erweitern die Kapazität auf 2.048, 4.096, 8.192 bis hin zu **16.384 Items pro Fach**!\n",
+        "id": "chap-1795880080066-17",
+        "title": "2. Die Wandtafeln",
+        "content": "## Uhr, Kalender, Wetter, Jahreszeit\n\nAlle Tafeln hängst du an eine Wand. Die Zahlen, Zeiger und Symbole werden live im Spiel gezeichnet.\n\n### Uhr\n\nRezept: 8 Stämme um 1 Uhr. Für **jede Holzart** gibt es eine eigene Uhr, auch für Holzarten aus anderen Mods. Du nimmst jeweils den Stamm der Holzart (die Eichen-Uhr also Eichenstämme, eine Birken-Uhr Birkenstämme).\n\n- **Rechtsklick** wechselt zwischen **Echtzeit** und **Spielzeit**. Eine Meldung über der Hotbar zeigt den Zustand.\n- Die Zeiger laufen sanft.\n\n### Kalender\n\nRezept: 3 rote Farbstoffe oben, in der Mitte Papier, Uhr, Papier, unten 3 Papier.\n\nZeigt den aktuellen **Monat** als Raster aus 6 Wochen mit je 7 Tagen (Montag bis Sonntag). Der heutige Tag ist markiert, Tage des Vor- und Folgemonats sind hellgrau. Der Kalender hat keine Rechtsklick-Funktion, er zeigt immer das echte Datum.\n\n### Wetter-Tafel\n\nRezept: 3 Glasscheiben oben, in der Mitte Papier, Uhr, Papier, unten Papier, Redstone, Papier.\n\nZeigt Symbole für **Klar, Bewölkt, Regen, Schnee und Gewitter**.\n\n- **Rechtsklick** wechselt zwischen **echtem Wetter** und **Spielwetter**.\n- Für das echte Wetter muss der Server die Wetter-Funktion nutzen. Ohne Daten steht *keine Daten* auf der Tafel.\n\n### Jahreszeit-Tafel\n\nRezept: 3 Weizensamen oben, in der Mitte Papier, Uhr, Papier, unten 3 Papier.\n\nZeigt **Frühling, Sommer, Herbst oder Winter**.\n\n- **Rechtsklick** wechselt zwischen **echter** Jahreszeit und der Jahreszeit von **Serene Seasons**.",
         "images": []
       },
       {
-        "id": "ed-chap-2",
-        "title": "3. Sicherer Transport & Schloss",
-        "content": "## Umziehen ohne Item-Chaos\n\n> **Wichtiges Feature:** Auf unserem Server behalten Schubladen ihren Inhalt beim Abbauen (`drawersDropContentsOnBreak: false`)!\n\n- Wenn du eine volle Schublade abbaust, fällt sie als kompaktes Item mit allen gespeicherten Rohstoffen ins Inventar. Du kannst dein ganzes Lager ohne Kisten-Chaos umstellen!\n- **Schloss (Lock):** Klicke mit einem Schloss auf die Schublade, um den Filter festzuhalten. Selbst wenn der Vorrat auf 0 fällt, bleibt das Fach reserviert.\n",
+        "id": "chap-1795880080066-18",
+        "title": "3. Sync-Module (Redstone)",
+        "content": "## Redstone mit echter Zeit, echtem Datum und Wetter\n\nEin **Sync-Modul** gibt ein Redstone-Signal, wenn eine Bedingung zutrifft. Damit schaltest du Lampen, Türen oder Farmen automatisch.\n\n### Vier Module\n\n- **Zeit-Modul**: Rezept mit einer **Uhr** in der Mitte\n- **Datum-Modul**: mit einem **Kalender** in der Mitte\n- **Wetter-Modul**: mit einer **Wetter-Tafel** in der Mitte\n- **Jahreszeit-Modul**: mit einer **Jahreszeit-Tafel** in der Mitte\n\nRezept jeweils: Stein, Quarz, die Tafel in der Mitte und Redstone unten:\n\n```\nStein   Quarz   Stein\nQuarz   Tafel   Quarz\nStein   Redstone Stein\n```\n\n### Bedienung\n\n**Rechtsklick** auf das Modul öffnet das Einstellungsfenster *Sync-Modul*. Dort stellst du ein und drückst **Speichern**.\n\n#### Quelle\n\nWähle, wonach sich das Modul richtet:\n\n- Echtzeit (Uhrzeit)\n- Spielzeit (Uhrzeit)\n- Echtes Datum\n- Echte Jahreszeit\n- Spiel-Jahreszeit\n- Echtes Wetter\n- Spielwetter\n\n#### Signal\n\n- **Dauersignal**: Redstone ist an, solange die Bedingung zutrifft.\n- **Impuls**: kurzer Impuls, wenn die Bedingung beginnt.\n\n#### Bedingungen je nach Quelle\n\n- **Uhrzeit**: Start- und Endzeit (Stunde und Minute). Beispiel: 8 bis 20 Uhr für den Tag.\n- **Datum**: Start- und Enddatum (Monat und Tag), optional nur in einem bestimmten **Jahr**. Beispiel: 1. bis 24. Dezember für Adventslichter.\n- **Jahreszeit**: ein oder mehrere Häkchen bei Frühling, Sommer, Herbst, Winter.\n- **Wetter**: Häkchen bei Klar, Bewölkt, Regen, Schnee, Gewitter.\n\n> Das Fenster warnt dich, wenn etwas fehlt: *Serene Seasons ist nicht installiert* (kein Signal bei Spiel-Jahreszeit) oder *dPSync hat keinen API-Key* (echtes Wetter unbekannt). Dann musst du den Admin fragen.",
         "images": []
       },
       {
-        "id": "ed-chap-3",
-        "title": "4. Der Drawer Controller",
-        "content": "## Zentraler Einwurf für die ganze Wand\n\n- Platziere einen **Drawer Controller** an deine Wand aus Schubladen.\n- Nach einer langen Höhlentour musst du nur noch **doppelt mit Rechtsklick** auf den Controller klicken: Alle passenden Erze, Steine und Baustoffe aus deinem gesamten Inventar werden automatisch in die richtigen Schubladen einsortiert!\n",
+        "id": "chap-1795880080066-19",
+        "title": "4. Ideen & Tipps",
+        "content": "## Beispiele\n\n- **Straßenlaternen**: Zeit-Modul, Quelle *Echtzeit*, Dauersignal von 20 Uhr bis 6 Uhr, verbunden mit Redstone-Lampen.\n- **Weihnachtsbeleuchtung**: Datum-Modul, Dauersignal vom 1. bis 31. Dezember.\n- **Regenmelder**: Wetter-Modul, Quelle *Echtes Wetter*, Haken bei *Regen*. Schließt zum Beispiel das Dach.\n- **Wintermodus**: Jahreszeit-Modul mit Haken bei *Winter*, schaltet Heizungen oder Schneedeko ein.\n- **Glocke zur vollen Stunde**: Zeit-Modul mit *Impuls*.\n\n## Holz-Uhren\n\nWelche Uhren es gibt, hängt von den Mods auf dem Server ab: pro Holzart eine Uhr, auch bei fremden Mods. Modelle, Texturen und Rezepte werden beim Start automatisch erzeugt, die Rezepte schalten sich frei, sobald du den passenden Stamm und eine Uhr hast.\n\n## Häufige Fragen\n\n- **Meine Tafel zeigt „keine Daten“.** Der Server hat das echte Wetter nicht eingerichtet. Frag deinen Admin.\n- **Das Jahreszeit-Modul gibt nie ein Signal.** Bei der Quelle *Spiel-Jahreszeit* muss der Server Serene Seasons nutzen.\n- **Die Uhr geht falsch.** Zeitzone in dPSync prüfen (`/dpsync timezone`).",
         "images": []
       }
     ]
   },
   {
-    "id": "waystones",
-    "modSlug": "waystones",
-    "title": "Waystones (Wegsteine)",
-    "iconUrl": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
-    "summary": "Schnellreise-Netzwerk, Karten-Integration, EP-Kosten und Leinen-Mitnahme",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
+    "id": "custom-dpdecorations",
+    "modSlug": "custom-dpdecorations",
+    "title": "dPDecorations",
+    "iconUrl": "",
+    "summary": "Seile und Ketten zwischen zwei Punkten spannen, mit hängenden Laternen und Seiltisch",
+    "createdAt": 1795880080066,
+    "updatedAt": 1795881074218,
     "chapters": [
       {
-        "id": "ws-chap-0",
-        "title": "1. Einführung & Was sind Waystones?",
-        "content": "## Was machen Waystones?\n\nDie Welt von Minecraft ist gigantisch. Wenn deine Freunde tausende Blöcke entfernt siedeln oder du zwischen deiner Hauptbasis, einer Wüstenstadt und einer Bergbaumine pendeln möchtest, verbringst du oft Stunden nur mit Laufen.\n\n**Waystones** (Wegsteine) bieten ein atmosphärisches, faires Schnellreise-System aus alten Steinmonolithen, die dich blitzschnell über jede Distanz transportieren.\n\n### Kern-Features:\n- **Natürlich generiert & craftbar:** Wegsteine stehen in vielen Dörfern und können auch selbst hergestellt werden.\n- **Persönliches Verzeichnis:** Einmal aktiviert, kannst du jederzeit von jedem Wegstein aus zu all deinen anderen Wegsteinen reisen.\n- **Karten-Integration:** Jeder freigeschaltete Wegstein wird automatisch mit Namen auf der BlueMap-Webkarte und in JourneyMap markiert!\n",
+        "id": "chap-1795880080066-20",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPDecorations!\n\nMit dPDecorations spannst du **Ketten und Seile** frei zwischen zwei Blöcken, wie Girlanden, Wäscheleinen oder Lichterketten. Dazwischen hängen auf Wunsch **Laternen**.\n\n### Das brauchst du\n\n- Einen **Seiltisch**: dort stellst du Seilrollen her.\n- Eine **Seilrolle**: sie enthält deine Einstellungen und wird zum Spannen benutzt.\n- Zwei Blöcke als **Anker**: dort entstehen Haken, zwischen denen das Seil hängt.\n\n### Der Seiltisch\n\nRezept:\n\n```\nEisenkette  Eisenkette\nBrett       Brett\n```\n\n(2 Eisenketten oben, 2 beliebige Bretter unten.)\n\nAlles Einstellbare (Stil, Dekoration, Dichte, Durchhängung, Kollision) legst du **nur am Seiltisch** fest, nie am Haken.\n\n> Die Länge eines Seils ist begrenzt (meist 32 Blöcke). Wie lang es sein darf, legt der Server fest.",
         "images": []
       },
       {
-        "id": "ws-chap-1",
-        "title": "2. Wegsteine nutzen & Leinen-Mitnahme",
-        "content": "## Aktivierung & Tier-Mitnahme\n\n1. **Aktivieren:** Rechtsklicke einen neu entdeckten Wegstein. Er fängt an zu leuchten und wird deiner Reiseliste hinzugefügt.\n2. **Benennen:** Du kannst den Namen des Wegsteins anpassen (z. B. \"Pascal's Schmiede\").\n3. **Reisen:** Rechtsklicke auf den Wegstein, wähle dein Ziel aus der Liste und du wirst sofort teleportiert.\n\n> **Tiere an der Leine:** Führst du Pferde, Kühe oder andere Tiere an einer **Leine**, werden sie beim Teleportieren **automatisch mitgenommen**!\n",
+        "id": "chap-1795880080066-21",
+        "title": "2. Seilrolle herstellen",
+        "content": "## Am Seiltisch\n\nRechtsklick auf den **Seiltisch** öffnet einen Assistenten mit Schritten.\n\n### Schritt: Neu oder bearbeiten\n\n- **Neu**: erstellt eine frische Seilrolle.\n- **Bearbeiten**: ändert eine bestehende Seilrolle. Lege sie in das Feld **Rolle** ein (*Eine Seilrolle hier einlegen, um sie zu ändern*). Bleibt das Feld leer, stellst du eine neue her.\n\n### Schritt: Seilstil\n\nWähle das Material: **Ketten** oder das einfache **Seil**. Unten steht, was dir noch fehlt (*Dir fehlt: 3× …*).\n\n### Schritt: Dekoration\n\nSoll etwas am Seil hängen? Wähle **Keine** oder eine **hängende Laterne**. Auch Laternen aus anderen Mods stehen zur Wahl, gewachste Varianten zählen gleich. Mit dem Mausrad blätterst du durch längere Listen (*Mausrad: weitere anzeigen*).\n\n### Schritt: Dichte\n\nWie dicht sollen die Dekorationen hängen?\n\n- **Dicht**\n- **Normal**\n- **Locker**\n\n### Schritt: Durchhängung\n\nWie stark hängt das Seil durch?\n\n- **Gerade**: ohne Durchhang\n- **Straff**\n- **Normal**\n- **Stark**\n\n### Schritt: Kollision\n\n- **Durchlässig**: man läuft hindurch.\n- **Fest**: das Seil ist ein Hindernis.\n\n### Schritt: Zusammenfassung\n\nHier prüfst du deine Auswahl und siehst die **Kosten** (oder *kostenlos* / *keine Änderung*, wenn du nur änderst). Mit **Herstellen** entsteht die Rolle. Mit **Zurück** und **Weiter** wechselst du die Schritte, mit **Ändern** springst du zu einer Einstellung zurück. Du kannst auch mehrere Rollen auf einmal machen oder eine **kopieren**.",
         "images": []
       },
       {
-        "id": "ws-chap-2",
-        "title": "3. Reisekosten, Schriftrollen & Platten",
-        "content": "## Kosten & Tragbare Teleporter\n\n- **EP-Kosten:** Das Teleportieren verbraucht eine kleine Menge EP (0.01 Punkte pro Block, maximal 27 Punkte – auch dimensionsübergreifend).\n- **Warp Scroll:** Tragbare Schriftrolle, mit der du dich von überall aus zu einem beliebigen bekannten Wegstein beamen kannst.\n- **Bound Scroll:** Kann fest an einen einzigen Wegstein gebunden werden (perfekt als Notfall-Rückkehr zur Basis).\n- **Warp Plate:** Zwei verbundene Druckplatten auf dem Boden teleportieren jeden, der darauf tritt, sofort zur Partnerplatte!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "betterend-betternether",
-    "modSlug": "betterend",
-    "title": "BetterEnd & BetterNether",
-    "iconUrl": "https://cdn.modrinth.com/data/gc8OEnCC/images/d903ddf62542142b8d09ad13349ca61aa2013994.jpeg",
-    "summary": "Cincinnasit, Aeternium, schwebende Inseln und Infusions-Rituale",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "ben-chap-0",
-        "title": "1. Einführung & Was bieten BetterEnd und BetterNether?",
-        "content": "## Was machen BetterEnd & BetterNether?\n\nIm normalen Minecraft wirken der Nether und insbesondere das End oft eintönig und leer.\n\n**BetterNether** und **BetterEnd** überarbeiten diese beiden Dimensionen komplett und machen sie zu den visuell spektakulärsten Orten des gesamten Spiels!\n\n### Was dich erwartet:\n- **Dutzende neue Biome:** Glühende Pilzwälder und Nether-Städte in der Unterwelt; schimmernde Kristallberge, Schattengras-Wälder und leuchtende Nebelsümpfe im End.\n- **Neue Materialien & Metalle:** Baue *Cincinnasit* im Nether ab und schmiede mit *Aeternium* die stärkste Rüstung des gesamten Spiels.\n- **Magische Rituale:** Erschaffe mächtige Werkzeuge über das Infusions-Podest.\n",
+        "id": "chap-1795880080066-22",
+        "title": "3. Seil spannen",
+        "content": "## Mit der Seilrolle\n\n1. Nimm die **Seilrolle** in die Hand.\n2. **Rechtsklick** auf den ersten Block: Der erste Anker ist gesetzt.\n3. **Rechtsklick** auf den zweiten Block: Das Seil wird gespannt (*Seil gespannt.*).\n\nAn beiden Punkten erscheint ein **Haken**. Das Seil hängt dazwischen und zeigt Ketten oder Seil und deine Laternen.\n\n### Abbrechen\n\n**Umschalt + Rechtsklick** bricht den Vorgang ab, solange nur der erste Anker gesetzt ist.\n\n### Grenzen\n\n- Ist die Strecke zu kurz oder länger als erlaubt, bekommst du die Meldung *Zu kurz oder länger als N Blöcke.*\n- Entfernst du dich zu weit vom ersten Anker, wird er zurückgesetzt.\n\n### Weiteres Seil an denselben Haken\n\nRechtsklick mit einer Seilrolle **auf einen vorhandenen Haken** hängt ein weiteres Seil daran. So baust du Verzweigungen und Girlanden mit mehreren Seilen.\n\n### Entfernen\n\nEinen Haken entfernst du, indem du ihn **schlägst**. Das Seil verschwindet mit ihm.\n\n> Dekoration, Dichte, Durchhang und Kollision änderst du später nicht am Haken, sondern über eine neue Rolle oder indem du die Rolle am Seiltisch bearbeitest.",
         "images": []
       },
       {
-        "id": "ben-chap-1",
-        "title": "2. Der überarbeitete Nether (BetterNether)",
-        "content": "## Schätze der Unterwelt\n\n- **Cincinnasit:** Ein gold-metallisch glänzendes Erz im Nether für edle Rüstungen, Werkzeuge und Architekturblöcke.\n- **Nether-Rubine:** Edelsteine für besonders schlagkräftige Klingen.\n- **Nether-Städte:** Riesige Kathedralen und Festungen voller Schätze und gefährlicher Wächter.\n",
-        "images": []
-      },
-      {
-        "id": "ben-chap-2",
-        "title": "3. Das lebendige End & Aeternium",
-        "content": "## Aeternium – Stärker als Netherite\n\nDas End besteht aus dichten Schattengras-Wäldern, leuchtenden Kristallbergen und Choral-Canyons.\n- **Aeternium:** Das seltenste und härteste Metall des Spiels. Es übertrifft Netherite in Haltbarkeit, Abbaugeschwindigkeit und Schutz!\n- **Thallasium:** Ein bläuliches End-Metall für Werkzeuge mittlerer Stufe.\n",
-        "images": []
-      },
-      {
-        "id": "ben-chap-3",
-        "title": "4. Das Infusions-Ritual",
-        "content": "## Magische Veredelung\n\nUm Aeternium-Ausrüstung und Portalschlüssel herzustellen:\n1. Baue ein zentrales **Infusions-Podest (Infusion Pedestal)**.\n2. Platziere 8 kleine Sockel ringförmig im Abstand von 2 Blöcken drumherum.\n3. Lege den Grundgegenstand in die Mitte und die Katalysatoren auf die äußeren Sockel.\n4. Starte das Ritual, um die magische Energie des Ends in den Gegenstand zu leiten.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "moving-elevators",
-    "modSlug": "moving-elevators",
-    "title": "Moving Elevators (Fahrstühle)",
-    "iconUrl": "https://cdn.modrinth.com/data/9KZOe6HD/icon.png",
-    "summary": "Kabinen bis zu 11x11 Blöcke, Controller und Tastensteuerung",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "me-chap-0",
-        "title": "1. Einführung & Was ist Moving Elevators?",
-        "content": "## Was macht Moving Elevators?\n\nMöchtest du einen 50 Stockwerke hohen Wolkenkratzer bauen oder deine Minenschächte bis auf die Grundgesteinsebene verbinden, ohne jedes Mal endlose Leitern oder Treppen steigen zu müssen?\n\n**Moving Elevators** ermöglicht es dir, echte, stufenlos fahrende Personen- und Lastenaufzüge zu konstruieren – komplett ohne wackelige Redstone-Flugmaschinen!\n\n### Die Vorteile:\n- **Echte Plattformen:** Eine solide Kabine aus beliebigen Blöcken fährt sanft und ruckelfrei hoch und runter.\n- **Große Kabinen:** In unserer Server-Konfiguration werden Plattformen mit bis zu **11x11 Blöcken** Größe unterstützt!\n- **Moderne Bedienung:** Displays mit Pfeilanzeigen, Rufknöpfe pro Etage und direkte Zielstockwerkwahl in der Kabine.\n",
-        "images": []
-      },
-      {
-        "id": "me-chap-1",
-        "title": "2. Aufbau & Kabinengröße",
-        "content": "## Den Schacht vorbereiten\n\n1. Platziere einen **Elevator Controller (Aufzug-Controller)** auf der untersten Etage an die Schachtwand.\n2. Klicke mit Rechtsklick darauf, um die Plattformgröße festzulegen (bis zu 11x11 Blöcke).\n3. Baue deine Kabine aus beliebigen Bodenblöcken direkt vor dem Controller.\n4. Platziere auf allen weiteren Etagen genau senkrecht darüber weitere Controller.\n",
-        "images": []
-      },
-      {
-        "id": "me-chap-2",
-        "title": "3. Displays & Bedienung",
-        "content": "## Etagen ansteuern\n\n- **Elevator Display:** Platziere das Display über dem Controller für eine digitale Stockwerks- und Richtungsauswahl.\n- **Kabinenfahrt:** Klicke auf den Controller oder das Display in der Kabine, um dein Zielstockwerk auszuwählen.\n- **Fahrstuhl rufen:** Klicke einfach auf den Controller der Etage, auf der du wartest – die Plattform fährt sofort herbei.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "reliable-gliders",
-    "modSlug": "reliable-gliders",
-    "title": "Reliable Gliders (Hängegleiter)",
-    "iconUrl": "https://cdn.modrinth.com/data/pVIWsXir/5bd0978079f226fe04e6e6ed92daa3f8de503d62.png",
-    "summary": "Gleitflug, Thermik über Lagerfeuern und Lava, Sturzabsicherung",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "rg-chap-0",
-        "title": "1. Einführung & Was ist Reliable Gliders?",
-        "content": "## Was macht Reliable Gliders?\n\nDie Elytra ist eine fantastische Fortbewegungsmethode, aber man bekommt sie erst ganz am Ende des Spiels nach dem Sieg über den Enderdrachen.\n\n**Reliable Gliders** schließt diese Lücke und gibt dir schon zu Beginn deines Abenteuers einen **Hängegleiter** an die Hand!\n\n### Warum du den Gleiter lieben wirst:\n- **Sicher von Bergen segeln:** Du kannst dich gefahrlos von den höchsten Gipfeln stürzen und weite Strecken durch die Lüfte zurücklegen.\n- **Kein Sturzschaden:** Der Gleiter bremst deinen Fall zuverlässig ab.\n- **Echte Thermik-Physik:** Fliegst du über Hitzequellen wie Lagerfeuer oder Lava, trägt dich der aufsteigende Wind wieder in die Höhe!\n",
-        "images": []
-      },
-      {
-        "id": "rg-chap-1",
-        "title": "2. Der Hängegleiter & Flugmechanik",
-        "content": "## Bedienung & Steuerung\n\n1. Crafte den Gleiter aus Leder und Stöcken in der Werkbank.\n2. Halte den Gleiter in der Hand und springe von einer Klippe.\n3. Halte **Rechtsklick** gedrückt: Der Gleiter entfaltet sich und fängt deinen Sturz sanft ab.\n4. Richte deinen Blickwinkel aus, um Geschwindigkeit und Gleitwinkel zu kontrollieren.\n",
-        "images": []
-      },
-      {
-        "id": "rg-chap-2",
-        "title": "3. Aufwinde & Thermik",
-        "content": "## Thermik über Hitzequellen nutzen\n\n- **Aufwind-Effekt:** Fliegst du über ein **Lagerfeuer**, brennendes **Netherrack** oder einen **Lavasee**, erzeugt die Hitze starken Auftrieb!\n- Dein Gleiter steigt bis zu 15 Blöcke nach oben, sodass du ohne Raketen erneut an Höhe gewinnst und ewig in der Luft bleiben kannst.\n*(Hinweis: Im Nether sind Aufwinde deaktiviert).*\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "effortless-building",
-    "modSlug": "effortless-building",
-    "title": "Effortless Building (Bautools)",
-    "iconUrl": "https://cdn.modrinth.com/data/DYtfQEYj/b603078cd4d70db57569070826f466cd7540fd56_96.webp",
-    "summary": "Radialmenü mit '^', Symmetrie-Spiegel, Linien, Wände und Undo mit NumPad 7",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "eb-chap-0",
-        "title": "1. Einführung & Was ist Effortless Building?",
-        "content": "## Was macht Effortless Building?\n\nGroße Bauprojekte in Minecraft (wie Stadtmauern, Dächer, Festungstürme oder Fußböden) erfordern oft zehntausende Klicks, bei denen man Block für Block einzeln setzen muss.\n\n**Effortless Building** nimmt dir diese monotone Klickarbeit ab, ohne dabei zu cheaten: Alle Blöcke werden fair aus deinem normalen Inventar verbraucht!\n\n### Die genialen Möglichkeiten:\n- **Schnellbau-Modi:** Ziehe ganze Linien, ziehe Wände hoch, fülle Böden mit 2 Klicks oder baue perfekte Kreise und Rundtürme ohne mühsames Abzählen.\n- **Echtzeit-Symmetrie:** Setze eine Spiegelachse und jeder Block, den du auf der linken Seite baust, erscheint automatisch auch rechts!\n- **Undo-Funktion:** Ein Klick und ein versehentlich falsch platzierter Bauschritt wird sofort rückgängig gemacht.\n",
-        "images": []
-      },
-      {
-        "id": "eb-chap-1",
-        "title": "2. Tastenbelegung & Radialmenü ('^')",
-        "content": "## Exakte Tastenbelegung\n\n### Deine Bautasten:\n- **`^` (Zirkumflex, Taste links neben der 1)** – **Öffnet das Radialmenü für die Baumodi!**\n- **`]`** – Modifikatoren-Bildschirm öffnen.\n- **`NumPad 7`** – **Rückgängig (Undo):** Macht den letzten Bauschritt sofort rückgängig!\n- **`NumPad 8`** – **Wiederholen (Redo).**\n\n### Wählbare Modi im Radialmenü:\n- **Line:** Gerade Blockreihen mit 2 Klicks ziehen.\n- **Wall:** Senkrechte Wände mit beliebiger Höhe hochziehen.\n- **Floor:** Ganze Decken und Fußböden mit einem Klick füllen.\n- **Circle / Cylinder:** Perfekte Kreise und Rundtürme bauen.\n",
-        "images": []
-      },
-      {
-        "id": "eb-chap-2",
-        "title": "3. Symmetrie & Spiegeln",
-        "content": "## Perfekt gespiegelte Bauwerke\n\n- Aktiviere im Menü (`^`) den **Spiegel-Modus (Mirror)**.\n- Setze eine Spiegelachse in die Mitte deines Tors oder deiner Kathedrale.\n- Jeder Block, den du links platzierst oder abbaust, wird **in Echtzeit auf der rechten Seite gespiegelt**!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "heart-crystals",
-    "modSlug": "heart-crystals",
-    "title": "Heart Crystals (Extra-Herzen)",
-    "iconUrl": "https://cdn.modrinth.com/data/L49lo4m9/b8989241efc106ae51ba24dcc4bfd0fe9d3abda3.png",
-    "summary": "Finde Herzkristalle unter Tage und vergrößere dauerhaft deine Lebensleiste",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "hc-chap-0",
-        "title": "1. Einführung & Was sind Heart Crystals?",
-        "content": "## Was macht Heart Crystals?\n\nIn gefährlichen Dungeons und bei Bosskämpfen reichen die standardmäßigen 10 Herzen (20 Lebenspunkte) oft kaum aus, um heftigen Angriffen standzuhalten.\n\n**Heart Crystals** belohnt mutige Bergleute und Höhlenforscher damit, dass du deine maximale Lebensleiste **dauerhaft und permanent vergrößern** kannst!\n\n### So funktioniert das Prinzip:\n- Tief unter der Erde verbergen sich seltene, rötlich schimmernde Kristallerze.\n- Baust du sie ab und formst daraus einen Kristall, kannst du diesen verzehren.\n- Jeder Kristall fügt deiner Lebensleiste ein **echtes zusätzliches rotes Herz** hinzu!\n",
-        "images": []
-      },
-      {
-        "id": "hc-chap-1",
-        "title": "2. Kristalle finden, craften & essen",
-        "content": "## Vom Erz zum Extra-Herz\n\n1. Steige in die Tiefenschiefer-Schicht hinab (Deepslate, Y < 0) und halte Ausschau nach rot funkelnden **Heart Crystal Ores**.\n2. Baue das Erz mit mindestens einer Eisenspitzhacke ab, um Herzkristall-Scherben zu sammeln.\n3. Crafte aus 9 Scherben einen vollwertigen **Heart Crystal**.\n4. Nimm den Kristall in die Hand und halte **Rechtsklick** gedrückt, um ihn zu essen.\n5. **Ergebnis:** Du erhältst sofort ein permanentes Zusatzherz in deiner Leiste!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "rechiseled",
-    "modSlug": "rechiseled",
-    "title": "Rechiseled (Dekormeisel)",
-    "iconUrl": "https://cdn.modrinth.com/data/B0g2vT6l/b3d1c0f2ed2ec55eed1d6cd59c3ceb8f23b6eba3_96.webp",
-    "summary": "Verwandle einfache Baublöcke in hunderte kunstvolle Muster und Kacheln",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "rc-chap-0",
-        "title": "1. Einführung & Was ist Rechiseled?",
-        "content": "## Was macht Rechiseled?\n\nIn Vanilla-Minecraft gibt es für Stein, Holz oder Ziegel oft nur eine Handvoll Varianten (glatt, gemeißelt oder rissig). Für detailreiche Bauten fehlen oft feine Fliesen, Ornamente oder Ziersäulen.\n\n**Rechiseled** gibt Architekten und Dekorateuren ein mächtiges Werkzeug an die Hand: Den **Meißel (Chisel)**!\n\n### Was die Mod bietet:\n- **Hunderte Muster:** Verwandle Stein, Schiefer, Ziegel, Holz, Quarz und Glas in kunstvolle diagonale Fliesen, feine Kacheln, Säulenstrukturen und Flechtmuster.\n- **Kostenlose Umwandlung:** Das Ummeißeln verbraucht keine zusätzlichen Ressourcen – 1 Steinblock wird zu 1 gemeißelten Steinblock.\n- **Verbindende Texturen:** Viele Muster verbinden sich nahtlos über mehrere Blöcke hinweg zu beeindruckenden Boden- und Wandornamenten.\n",
-        "images": []
-      },
-      {
-        "id": "rc-chap-1",
-        "title": "2. Der Meißel & die Varianten",
-        "content": "## So benutzt du den Meißel\n\n1. Crafte einen **Chisel (Meißel)** aus Eisenbarren und Stöcken in der Werkbank.\n2. Halte den Meißel in der Hand und klicke mit **Rechtsklick in die Luft**, um das Chisel-Interface zu öffnen.\n3. Lege beliebige Blöcke (z. B. Steinziegel, Holzbretter, Quarz) in das linke Feld.\n4. Wähle aus Dutzenden Mustern: Säulen, diagonale Kacheln, Flechtmuster und Zierränder.\n5. Klicke das gewünschte Muster an, um die Blöcke sofort kostenlos umzuwandeln.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "macaws-collection",
-    "modSlug": "macaws-furniture",
-    "title": "Macaw's Möbel & Bauelemente",
-    "iconUrl": "https://cdn.modrinth.com/data/dtWC90iB/2d2fdc39e9ab4c1cc56c6ce2785b6d60343bb86d_96.webp",
-    "summary": "Brücken, Dächer, Schiebetüren, Fenster, Treppen, Zäune und Möbel",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "mc-chap-0",
-        "title": "1. Einführung & Was ist die Macaw-Kollektion?",
-        "content": "## Was macht die Macaw-Kollektion?\n\nVanilla-Gebäude wirken oft blockig: Dächer müssen mühsam aus Treppenstufen gezimmert werden, Fenster bestehen aus starren Glasscheiben und Möbel muss man aus Treppen und Schildern improvisieren.\n\nDie **Macaw's Mod-Kollektion** schließt diese Lücke mit spezialisierten architektonischen Bauelementen!\n\n### Die wichtigsten Kategorien:\n- **Dächer (Roofs):** Echte schräge Dachziegel, Giebel und Firste, die stufenlos abschließen.\n- **Brücken (Bridges):** Seil-Hängebrücken und Holzstege, die sich elegant über Schluchten spannen.\n- **Fenster & Türen:** Fensterflügel zum Öffnen, Schiebetore und moderne Glastüren.\n- **Möbel & Beleuchtung:** Echte Tische, Schreibtische, Kleiderschränke, Bänke zum Sitzen und stimmige Wand- und Stehlampen.\n",
-        "images": []
-      },
-      {
-        "id": "mc-chap-1",
-        "title": "2. Dächer & Hängebrücken",
-        "content": "## Schräge Dächer & Brückenkonstruktionen\n\n- **Roofs (Dächer):** Schräge Dachziegel, Giebel und Firste in allen Holz- und Steinarten. Sie fügen sich stufenlos ohne störende Blockkanten aneinander!\n- **Bridges (Brücken):** Seil-Hängebrücken, Holzstege und Steinbrücken mit passenden Geländern über Schluchten und Gewässer.\n",
-        "images": []
-      },
-      {
-        "id": "mc-chap-2",
-        "title": "3. Fenster, Türen & Möbel",
-        "content": "## Inneneinrichtung & Fassadengestaltung\n\n- **Windows & Doors:** Flügel- und Schiebefenster zum Öffnen, moderne Glastüren und Scheunentore.\n- **Furniture (Möbel):** Schreibtische, Kleiderschränke, Nachttische und Bänke, auf die du dich per Rechtsklick setzen kannst.\n- **Lights & Lamps:** Wandlaternen, moderne Stehlampen und Deckenstrahler.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "seasons-guide",
-    "modSlug": "serene-seasons",
-    "title": "Jahreszeiten (Seasons)",
-    "iconUrl": "https://cdn.modrinth.com/data/e0bNACJD/f8b292ea53e0a0ea908570defddc48673d16d7d6.png",
-    "summary": "24 Tage pro Jahreszeit, Temperatur, Laubfärbung und Winter-Schutz",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "sea-chap-0",
-        "title": "1. Einführung & Was bewirken Jahreszeiten?",
-        "content": "## Was machen die Jahreszeiten?\n\nIm normalen Minecraft herrscht ewiges Einheitswetter: Bäume sind immer gleich grün und Feldfrüchte wachsen das ganze Jahr über identisch schnell.\n\n**Serene Seasons** haucht deiner Spielwelt echtes Leben ein und bringt einen vollständigen **Jahreszeiten-Zyklus** in die Oberwelt!\n\n### Was sich durch die Jahreszeiten ändert:\n- **Visueller Wandel:** Im Herbst verfärbt sich das Laub der Bäume in prachtvolles Gold und Orange; im Winter legt sich Schnee über die Landschaft und Gewässer frieren zu.\n- **Saisonale Landwirtschaft:** Pflanzen wachsen am besten in ihrer jeweiligen Blütezeit – im tiefsten Winter stellen viele Feldfrüchte im Freien das Wachstum ein.\n- **Wetter-Intensität:** Sanfte Frühlingsschauer, warme Sommergewitter und eisige Winterstürme.\n",
-        "images": []
-      },
-      {
-        "id": "sea-chap-1",
-        "title": "2. Der 24-Tage-Zyklus",
-        "content": "## Die vier Jahreszeiten\n\nAuf unserem Server dauert jede Jahreszeit **24 Minecraft-Tage** (unterteilt in 3 Phasen à 8 Tage: Früh, Mitte, Spät):\n\n1. **Frühling:** Frisches Grün, schmelzender Schnee, Blumen sprießen.\n2. **Sommer:** Warme Tage, ideales Wachstum für Sonnenpflanzen.\n3. **Herbst:** Wunderbare Laubfärbung (Orange, Rot, Gelb). Haupterntezeit!\n4. **Winter:** Frost und Schnee in der gesamten Overworld, Wasserflächen frieren zu.\n",
-        "images": []
-      },
-      {
-        "id": "sea-chap-2",
-        "title": "3. Saisonale Landwirtschaft & Frostschutz",
-        "content": "## Erntezyklen & Gewächshäuser\n\n- **Fruchtbarkeit:** Achte im Tooltip von Samen auf die passenden Jahreszeiten. Außerhalb ihrer Saison wachsen Pflanzen extrem langsam oder gehen ein.\n- **Gewächshäuser:** Schütze deine Felder im Winter mit einem verglasten Dach. Unter Glas gefriert Wasser nicht und Pflanzen wachsen geschützt vor Frost!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "saros-roads-money",
-    "modSlug": "saros-road-blocks",
-    "title": "Saro's Straßen & Wirtschaft",
-    "iconUrl": "https://cdn.modrinth.com/data/vRkO4kGw/27d54e7dcb39a0161b75e5795d9c602ca9202927_96.webp",
-    "summary": "Asphalt mit Temposchub, Startgeld (100 Münzen) und kein Geldverlust beim Tod",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "srm-chap-0",
-        "title": "1. Einführung & Was bieten Saro's Mods?",
-        "content": "## Was machen Saro's Straßen & Geld?\n\nDiese beiden Mods bringen moderne Infrastruktur und ein funktionierendes Wirtschaftssystem auf unseren Server:\n\n1. **Saro's Road Blocks:** Ermöglicht den Bau echter Asphaltstraßen mit Fahrbahnmarkierungen, Zebrastreifen und Leitplanken. Wer auf diesen Straßen läuft oder mit dem Auto fährt, erhält einen **Geschwindigkeitsschub**!\n2. **Saro's Money:** Führt ein echtes Münzsystem ein, mit dem Spieler untereinander handeln oder Dienstleistungen und Rohstoffe bezahlen können.\n",
-        "images": []
-      },
-      {
-        "id": "srm-chap-1",
-        "title": "2. Straßenbau & Geschwindigkeitsboost",
-        "content": "## Schnellstraßen zwischen deinen Basen\n\n- **Asphalt & Straßenbeläge:** Spieler und Autos aus *Automobility* erhalten auf Straßenblöcken einen spürbaren **Geschwindigkeitsschub**!\n- **Markierungen:** Crafte weiße und gelbe Fahrbahnmarkierungen, Zebrastreifen und Leitplanken.\n",
-        "images": []
-      },
-      {
-        "id": "srm-chap-2",
-        "title": "3. Saro's Money (Münzen & Handel)",
-        "content": "## Das Geldsystem (Server-Regeln)\n\n- **Startguthaben:** Jeder Spieler startet mit **100 Münzen**!\n- **Kein Verlust beim Tod:** Stirbst du durch ein Missgeschick, verlierst du kein Geld (`moneyLossOnDeath: 0`).\n- **Dorfbewohner-Handel:** Dorfbewohner kaufen Rohstoffe (Eisen, Kupfer, Diamanten, Goldäpfel) gegen bare Münzen an.\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "veinminer-treeharvester",
-    "modSlug": "veinminer",
-    "title": "VeinMiner & Tree Harvester",
-    "iconUrl": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
-    "summary": "Die 'Veinminer'-Verzauberung für Adern und automatisches Baumfällen",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "vm-chap-0",
-        "title": "1. Einführung & Was machen VeinMiner & Tree Harvester?",
-        "content": "## Was machen VeinMiner & Tree Harvester?\n\nBeim Bergbau und Holzhacken verbringt man oft viel Zeit damit, jeden einzelnen Erzblock einer großen Ader oder jeden einzelnen Holzstamm eines riesigen Baumes mühsam abzuklopfen.\n\nDiese beiden Mods machen Rohstoffabbau schnell, befriedigend und flüssig!\n\n### Die Funktionsweise:\n- **VeinMiner:** Wenn dein Werkzeug mit der Verzauberung *Veinminer* verzaubert ist, genügt ein einziger Schlag auf einen Erzblock, und die gesamte zusammenhängende Ader zerbricht sofort!\n- **Tree Harvester:** Schlage einfach den untersten Holzblock eines Baumes ab – der gesamte Stamm stürzt ein und das Laub zerfällt augenblicklich!\n",
-        "images": []
-      },
-      {
-        "id": "vm-chap-1",
-        "title": "2. Die 'Veinminer'-Verzauberung",
-        "content": "## Erzadern mit einem Schlag abbauen\n\nIn diesem Modpack ist VeinMiner als **Verzauberung** integriert:\n- Verzaubere deine Spitzhacke, Axt oder Schaufel mit der Verzauberung **Veinminer** (über den Zaubertisch oder gefundene Verzauberungsbücher).\n- Baust du mit diesem Werkzeug einen Erzblock ab, zerbricht die **gesamte zusammenhängende Erzader** auf einmal!\n- Alle Erze droppen gesammelt direkt vor deinen Füßen.\n",
-        "images": []
-      },
-      {
-        "id": "vm-chap-2",
-        "title": "3. Bäume fällen mit Tree Harvester",
-        "content": "## Schnelle Holzernte\n\n- Schlage einfach den **untersten Holzstamm** eines Baumes mit einer Axt ab.\n- Der gesamte Stamm bricht zusammen und das Laub zerfällt sofort.\n- Wenn du nur einzelne Holzblöcke abbauen willst (z. B. an deinem Holzhaus), halte einfach **`Shift` (Schleichen)** gedrückt – dann wird nur der einzelne Block abgebaut!\n",
-        "images": []
-      }
-    ]
-  },
-  {
-    "id": "journeymap-shortcuts",
-    "modSlug": "journeymap",
-    "title": "Karten & Komfort-Tasten",
-    "iconUrl": "https://cdn.modrinth.com/data/lfHFW1mp/a1c571a21a88f6fa59eab67829f216f65ab393ee_96.webp",
-    "summary": "Wegpunkte, Vollbildkarte, Block-Infos (Jade) und Zoom",
-    "createdAt": 1794670868901,
-    "updatedAt": 1794670932904,
-    "chapters": [
-      {
-        "id": "jm-chap-0",
-        "title": "1. Einführung & Wichtige Interface-Mods",
-        "content": "## Was machen die Interface- und Karten-Mods?\n\nEine übersichtliche Orientierung und sofortige Informationen über die Welt um dich herum sind unverzichtbar. Unser Modpack enthält dafür drei wichtige Helfer:\n\n1. **JourneyMap:** Eine Echtzeit-Minikarte und Vollbild-Weltkarte, die automatisch Höhlen, Terrain, Mitspieler und Todespunkte anzeigt.\n2. **Jade:** Zeigt dir beim Anvisieren von Blöcken und Kreaturen sofort Name, Abbauwerkzeug, Kisteninhalte und Lebenspunkte an.\n3. **Zoomify:** Ein stufenloser Zoom, mit dem du ferne Berge, Dörfer und Monster gestochen scharf heranholen kannst.\n",
-        "images": []
-      },
-      {
-        "id": "jm-chap-1",
-        "title": "2. JourneyMap Tasten",
-        "content": "## Die Minikarte & Vollbildkarte\n\n- **`J`** – Öffnet die große **Vollbild-Karte** mit Wegpunkt-Verwaltung.\n- **`B`** – Erstellt sofort einen neuen **Wegpunkt** an deiner aktuellen Spielerposition!\n- **`NumPad +` / `NumPad -`** – Hinein- und Herauszoomen auf der Karte.\n- **`O`** – Optionen und Einstellungen der Karte im Kartenbildschirm.\n",
-        "images": []
-      },
-      {
-        "id": "jm-chap-2",
-        "title": "3. Jade, Zoom & Shader",
-        "content": "## Nützliche Schnell-Tasten\n\n- **`Maus 4` (Daumentaste):** **Stufenloser Zoom (Zoomify)** – sieh weit entfernte Landmarken und Mobs gestochen scharf.\n- **`Shift links` (bei anvisiertem Block):** Zeigt ausführliche **Jade-Informationen** (Block-Zustand, Kisteninhalt, Mob-Leben).\n- **`NumPad 3` / `NumPad 4`:** Zeigt sofort die Rezepte / Verwendungen des anvisierten Blocks via REI an.\n- **`F10`:** Schaltet installierte **Shader (Iris)** mit einem Tastendruck an oder aus.\n- **`F8`:** Öffnet die Einstellungen von **MapFrontiers** zum Zeichnen von Grenzlinien auf der Karte.\n",
+        "id": "chap-1795880080066-23",
+        "title": "4. Tipps & Fehlerbehebung",
+        "content": "## Gestaltungsideen\n\n- **Lichterkette**: Stil *Kette*, Dekoration *Laterne*, Dichte *Dicht*, Durchhang *Normal*.\n- **Wäscheleine**: Stil *Seil*, keine Dekoration, Durchhang *Gerade*, Kollision *Durchlässig*.\n- **Absperrung**: Stil *Kette*, Kollision *Fest*. Spieler laufen nicht mehr hindurch.\n- **Zwischen Dächern**: Durchhang *Stark* für einen rustikalen Look.\n\n## Häufige Fragen\n\n- **Zu kurz oder zu lang**: Das Seil muss mindestens 4 Blöcke lang sein und darf die erlaubte Länge nicht überschreiten.\n- **Es fehlen Materialien**: Der Seiltisch zeigt *Dir fehlt: …* mit der Menge.\n- **Seil verschwindet nicht**: Schlage den **Haken**, nicht das Seil.\n- **Laternen aus anderen Mods fehlen in der Liste**: Sie müssen als hängende Laternen registriert sein. Gewachste Varianten zählen wie ihre Originale.\n\n## Deutsche und englische Texte\n\nDer Mod ist komplett in Deutsch und Englisch übersetzt. Der Seiltisch heißt auf Deutsch *Seiltisch*, die Rolle *Seilrolle*.",
         "images": []
       }
     ]
