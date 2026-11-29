@@ -8,10 +8,22 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.27",
-  "publishedAt": "2026-11-29T23:52:24.448Z",
+  "modpackVersion": "0.0.28",
+  "publishedAt": "2026-11-29T23:53:31.285Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.28",
+      "date": "30.11.2026",
+      "title": "Server-Update v0.0.28",
+      "changelog": "",
+      "publishedAt": "2026-11-29T23:53:31.254Z",
+      "modChanges": {
+        "added": [],
+        "updated": [],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.27",
       "date": "30.11.2026",
@@ -4839,7 +4851,7 @@
       "slug": "polydecorations",
       "name": "PolyDecorations",
       "iconUrl": "https://cdn.modrinth.com/data/5710VC7f/8a93e2abc8fe53b56b8f109b931ee532670238ea_96.webp",
-      "side": "both",
+      "side": "server",
       "projectId": "5710VC7f",
       "versionId": "sQwcggNm",
       "versionNumber": "0.13.4+26.3",
