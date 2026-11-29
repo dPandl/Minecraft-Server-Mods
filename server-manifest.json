@@ -8,10 +8,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.26",
-  "publishedAt": "2026-11-29T21:54:26.822Z",
+  "modpackVersion": "0.0.27",
+  "publishedAt": "2026-11-29T23:52:24.448Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.27",
+      "date": "30.11.2026",
+      "title": "Server-Update v0.0.27",
+      "changelog": "",
+      "publishedAt": "2026-11-29T23:52:24.422Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dreamPay",
+            "fromVersion": "0.26.1",
+            "toVersion": "0.30.0"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.26",
       "date": "29.11.2026",
@@ -4821,7 +4839,7 @@
       "slug": "polydecorations",
       "name": "PolyDecorations",
       "iconUrl": "https://cdn.modrinth.com/data/5710VC7f/8a93e2abc8fe53b56b8f109b931ee532670238ea_96.webp",
-      "side": "server",
+      "side": "both",
       "projectId": "5710VC7f",
       "versionId": "sQwcggNm",
       "versionNumber": "0.13.4+26.3",
@@ -4857,16 +4875,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dp_shops",
-      "versionId": "custom-18ed81716f7d",
-      "versionNumber": "0.26.1",
-      "filename": "dreampay-0.26.1.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.26.1.jar",
-      "sha1": "18ed81716f7d9c4a1ce7ea9e3a2ad8094f378e1b",
-      "size": 2384388,
+      "versionId": "custom-f33202aab4b4",
+      "versionNumber": "0.30.0",
+      "filename": "dreampay-0.30.0.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.30.0.jar",
+      "sha1": "f33202aab4b486df781b05b6821340aa9d47e33d",
+      "size": 2402601,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1795989253707
+      "addedAt": 1795996290006
     },
     {
       "slug": "custom-dpextras",
