@@ -8,10 +8,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.30",
-  "publishedAt": "2026-11-30T00:54:12.680Z",
+  "modpackVersion": "0.0.31",
+  "publishedAt": "2026-11-30T02:15:51.186Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.31",
+      "date": "30.11.2026",
+      "title": "Server-Update v0.0.31",
+      "changelog": "",
+      "publishedAt": "2026-11-30T02:15:51.159Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dreamPay",
+            "fromVersion": "0.31.1",
+            "toVersion": "0.34.4"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.30",
       "date": "30.11.2026",
@@ -4923,16 +4941,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dp_shops",
-      "versionId": "custom-4e5ae2d4d037",
-      "versionNumber": "0.31.1",
-      "filename": "dreampay-0.31.1.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.31.1.jar",
-      "sha1": "4e5ae2d4d03746f0df2952407a6540b1289f424f",
-      "size": 2406225,
+      "versionId": "custom-7ae8c574551e",
+      "versionNumber": "0.34.4",
+      "filename": "dreampay-0.34.4.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.34.4.jar",
+      "sha1": "7ae8c574551e7b074e9f38ff58c21c0aa2034a5b",
+      "size": 2419815,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796000028238
+      "addedAt": 1796004927329
     },
     {
       "slug": "custom-dpextras",
