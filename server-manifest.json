@@ -8,10 +8,27 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.38",
-  "publishedAt": "2026-12-03T21:11:38.620Z",
+  "modpackVersion": "0.0.39",
+  "publishedAt": "2026-12-03T22:03:32.195Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.39",
+      "date": "3.12.2026",
+      "title": "Server-Update v0.0.39",
+      "changelog": "",
+      "publishedAt": "2026-12-03T22:03:32.166Z",
+      "modChanges": {
+        "added": [
+          {
+            "name": "dP Claims",
+            "version": "0.9.5"
+          }
+        ],
+        "updated": [],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.38",
       "date": "3.12.2026",
@@ -5270,6 +5287,24 @@
       "autoDependency": false,
       "dependencies": [],
       "addedAt": 1796308595939,
+      "required": true
+    },
+    {
+      "slug": "custom-dpclaims",
+      "name": "dP Claims",
+      "iconUrl": null,
+      "side": "both",
+      "projectId": "custom:dpclaims",
+      "versionId": "custom-3c4f123f8215",
+      "versionNumber": "0.9.5",
+      "filename": "dpclaims-0.9.5.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpclaims-0.9.5.jar",
+      "sha1": "3c4f123f8215087729c66e604f60b72fe544f07a",
+      "size": 148894,
+      "custom": true,
+      "autoDependency": false,
+      "dependencies": [],
+      "addedAt": 1796335381844,
       "required": true
     }
   ],
