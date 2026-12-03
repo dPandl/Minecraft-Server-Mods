@@ -8,10 +8,22 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.37",
-  "publishedAt": "2026-12-03T21:10:32.643Z",
+  "modpackVersion": "0.0.38",
+  "publishedAt": "2026-12-03T21:11:38.620Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.38",
+      "date": "3.12.2026",
+      "title": "Server-Update v0.0.38",
+      "changelog": "",
+      "publishedAt": "2026-12-03T21:11:38.594Z",
+      "modChanges": {
+        "added": [],
+        "updated": [],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.37",
       "date": "3.12.2026",
@@ -4761,7 +4773,7 @@
       ],
       "addedAt": 1794421667774,
       "disabled": false,
-      "required": true
+      "required": false
     },
     {
       "slug": "polytone",
