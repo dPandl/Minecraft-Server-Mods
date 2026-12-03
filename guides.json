@@ -1,1 +1,1366 @@
-[]
+[
+  {
+    "id": "custom-automobility",
+    "modSlug": "custom-automobility",
+    "title": "Autos, Straßen & Verkehr",
+    "iconUrl": "",
+    "summary": "Autos bauen, tunen und fahren sowie Straßenschilder, Bodenmarkierungen, Leitplanken und Ampelanlagen",
+    "createdAt": 1795880080066,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "chap-1795880080066-0",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPAutomobility!\n\nMit dPAutomobility baust du dir ein eigenes **Auto** aus **Karosserie**, **Rädern** und **Motor**, setzt dich hinein und fährst durch die Welt. Dazu gibt es Scheinwerfer mit Fernlicht, Blinker, Anbauten wie Truhe oder Werkbank, eine Garage zum Umbauen und viele Straßenblöcke.\n\n### Das Wichtigste in Kürze\n\n1. Stelle am **Automechaniker-Tisch** die Teile her.\n2. Setze sie in der **Montagestation** zu einem Auto zusammen.\n3. Platziere das Auto, steige ein und fahre los.\n4. Über die **Automobil-Montagestation** öffnest du später die **Garage**, um Autos einzulagern, auszufahren oder umzubauen.",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "chap-1795880080066-1",
+        "title": "2. Ein Auto bauen",
+        "content": "## Die drei Grundteile\n\nJedes Automobil besteht aus drei Teilen. Alle drei brauchst du, sonst meldet das Spiel *„Unvollständiges Automobil!“*.\n\n- **Karosserie (Rahmen)**: bestimmt Aussehen und Gewicht\n- **Räder**: bestimmen Größe und Bodenhaftung\n- **Motor**: bestimmt Drehmoment und Geschwindigkeit\n\n### Werkstationen herstellen\n\n- **Automechaniker-Tisch**: 2 Kupferbarren oben, darunter 2 beliebige Steinmaterialien (zum Beispiel Bruchstein).\n- **Automobil-Montagestation**: 3 Kupferbarren oben, in der Mitte 1 Stein, unten 3 Steinblöcke.\n\nAm Automechaniker-Tisch stellst du Karosserien, Räder, Motoren und Anbauten her. In der Montagestation setzt du die drei Teile zum fertigen Automobil zusammen.\n\n### Karosserien\n\nEs gibt viele Karosserien, zum Beispiel:\n\n- **Motorwagen** aus Holz, Kupfer, Stahl, Gold und Juwelen\n- **Standard** in allen 16 Farben\n- **Rikschas** aus Amethyst, Quarz, Prismarin und Echo\n- **Traktoren** in Rot, Gelb, Grün und Blau\n- Einkaufswagen und Ananas\n\n### Motoren\n\nDie Motoren gibt es aus **Stein, Kupfer, Eisen, Gold und Diamant**. Je besser das Material, desto mehr Drehmoment und Tempo.\n\n### Räder\n\nStandard, Kutsche, Plattiert, Straße, Vergoldet, Juwelenbesetzt, Offroad, Traktor, Stahl und Kabrio. Offroad- und Traktorräder kommen besser mit Gelände zurecht, Straßenräder haben auf Asphalt mehr Grip.\n\n> Tipp: Halte beim Anschauen eines Teils oder Autos **Umschalt** gedrückt. Dann zeigt der Tooltip die Werte (Beschleunigung, Reisegeschwindigkeit, Handhabung, Bodenhaftung).",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "chap-1795880080066-2",
+        "title": "3. Fahren & Steuerung",
+        "content": "## Einsteigen und losfahren\n\nRechtsklicke das Auto, um dich auf den Fahrersitz zu setzen. Mit einem **Beifahrersitz** als Anbau können weitere Spieler mitfahren.\n\n### Steuerung\n\n- **W**: Gas geben (der Motor startet beim Gasgeben)\n- **S**: Bremsen und Rückwärtsfahren\n- **A / D**: Lenken\n- **Leertaste**: Driften\n- **Hupe** und **Kamera wechseln** haben eigene Tasten\n\nAlle Tasten findest du in den Minecraft-Einstellungen unter **Steuerung** in den Kategorien *Automobility* und *Automobility: Fahrzeug*. Dort kannst du sie ändern.\n\n### Tasten für Licht und Blinker\n\n- **J**: Scheinwerfer durchschalten (Standlicht, Abblendlicht, Fernlicht, Automatik)\n- **Pfeil links** / **Pfeil rechts**: Blinker\n- **U**: Warnblinker\n- *Scheinwerfer ein/aus* ist nicht belegt. Lege dir bei Bedarf selbst eine Taste fest.\n\n### Controller\n\nMit einem Gamepad (über den Mod Controlify) stehen Gas, Bremse, Driften, Lenken, Hupe, Licht, Blinker und Kamera ebenfalls bereit.\n\n### Anzeige\n\nBeim Fahren zeigt eine kleine Anzeige den Zustand von Licht und Blinkern sowie das Tempo in km/h.",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "chap-1795880080066-3",
+        "title": "4. Fahrzeug-Einstellungen & Licht",
+        "content": "## Licht\n\nDie Scheinwerfer haben mehrere Stufen:\n\n- **Aus**: Scheinwerfer sind abgeschaltet\n- **Standlicht**: weißes Licht vorn, rote Rückleuchten, keine Lichtstrahlen\n- **Abblendlicht**: breiter, kürzerer Strahl für normales Fahren\n- **Fernlicht**: langer Strahl für dunkle, leere Straßen\n- **Automatik**: das Abblendlicht folgt der Dunkelheit der Umgebung, Fernlicht schaltest du selbst ein\n\nMit der Taste **J** gehst du die Stufen der Reihe nach durch. Aus *Aus* startest du beim Standlicht. Das Licht wirft auch ohne Shader einen Lichtkegel auf die Straße.\n\n## Blinker\n\n- Pfeil links und rechts schalten die Blinker, **U** den Warnblinker.\n- Der Blinker klickt hörbar (Untertitel *Blinker klickt*).\n\n## Motor\n\nDer Motor startet, sobald du nach dem Einsteigen Gas gibst. Je nach Einstellung des Autos kann er auch nur manuell gestartet werden. Wenn niemand mehr im Auto sitzt, läuft er nach einer Weile aus und das Licht kann sich mit ausschalten.\n\n## Haube\n\nDie Haube öffnest du von außen: **schleichen** und mit **leerer Hand** vorn am Auto rechtsklicken. Sie lässt sich nur öffnen, wenn das Auto steht und der Motor aus ist.",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "chap-1795880080066-4",
+        "title": "5. Garage & Tuning",
+        "content": "## Garage & Werkstatt an der Montagestation\n\nDie **Garage / Werkstatt** öffnest du direkt über die **Automobil-Montagestation** (einen separaten Garagen-Block gibt es nicht mehr).\n\n### Einlagern & Ausfahren\n\n- Ein **stehendes, leeres Auto** kannst du an der Montagestation einlagern.\n- Eingelagerte Autos fährst du dort bei Bedarf wieder in einen freien Bereich aus.\n\n### Teile tauschen & Anpassen\n\n- In der interaktiven **3D-Ansicht** (Ziehen zum Drehen, Mausrad zum Zoomen) wählst du **Motor**, **Räder** und **Farben**.\n- Die Vorschau vergleicht geschätzte Werte (*Jetzt* und *Danach*) für **Beschleunigung**, **Geschwindigkeit**, **Handhabung** und **Bodenhaftung**. Die Karosserie (der Rahmen) bleibt fest.\n- Erst nach dem Bestätigen werden die Teile getauscht – deine ausgebauten Altteile bekommst du zurück.\n\n> Die gezeigten Werte sind **Schätzungen**. Gelände und Beladung beeinflussen das echte Fahrverhalten.\n\n### Katalog\n\n- Im **Katalog** siehst du dir Fahrzeuge vorab in 3D an und baust sie direkt aus vorhandenen Teilen zusammen.\n\n### Teile von Hand ausbauen\n\nMit der **Brechstange** (1 Kupferbarren + 1 Eisenbarren, formlos) baust du Teile an einem Automobil ab oder nimmst das ganze Auto auf.\n\n### Anbauten\n\nAutos können vorn und hinten **Anbauten** tragen:\n\n- Hinten: Beifahrersitz, Werkbank, Webstuhl, Kartentisch, Schmiedetisch, Schleifstein, Steinsäge, Automechaniker-Tisch, Truhe, Ender-Truhe, Sattelfass, Bannerpfahl, Bagger, Pflasterer\n- Vorn: Kreaturen-Steuerung, Autopilot, Erntemaschine, Rasenmäher\n\nAnbauten stellst du am Automechaniker-Tisch her.",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "chap-1795880080066-5",
+        "title": "6. Straßen & Spezialblöcke",
+        "content": "## Blöcke für die Strecke\n\n- **Offroad-Pisten** (Gras, Erde, Sand, Schnee): Untergründe, auf denen Autos mit Offroad-Rädern gut vorankommen.\n- **Beschleunigungsfeld**: gibt beim Überfahren einen Schub. Es gibt auch **geneigte** und **stark geneigte** Varianten für Steigungen. Rezept: Eisenbarren, Leuchttintenbeutel, Redstone und Lohenpulver (ergibt 2 Stück).\n- **Katapultgel**: schleudert Autos in die Luft. 2 Schleimbälle mit 1 Quarz dazwischen ergeben 3 Stück.\n- **Rampen**: normal, steil, flach (3 Blöcke) und sehr flach (4 Blöcke), um Höhenunterschiede zu überwinden.\n- **Autopilot-Schild**: weist Autos mit Autopilot-Anbau den Weg. Rezept: Eisenbarren, Smaragd, Redstone und Eisenstäbe (ergibt 6 Stück).\n- **Automobil-Druckplatte**: löst Redstone aus, wenn ein Auto darüberfährt.\n- **Erlaubnis-Block**: erlaubt Spielern im Abenteuermodus, mit dem Auto zu ernten und zu pflügen.\n\n### Hilfe bei Problemen\n\n- **Auto bewegt sich nicht**: Prüfe, ob Karosserie, Räder und Motor verbaut sind.\n- **Haube lässt sich nicht öffnen**: Das Auto muss stehen und der Motor aus sein.\n- **Garage meldet „Das Auto hat sich geändert“**: Garage schließen und neu öffnen.",
+        "images": [],
+        "modSlug": "custom-automobility",
+        "modName": "dPAutomobility",
+        "modIconUrl": ""
+      },
+      {
+        "id": "custom-dproadworks-chap-0",
+        "title": "7. Schilder, Markierungen & Leitplanken",
+        "content": "## Willkommen bei dPRoadworks!\n\nMit **dPRoadworks** baust du realistische Straßen, Kreuzungen und Baustellen auf dem Server – von frei gestaltbaren Verkehrsschildern über Bodenmarkierungen bis hin zu komplett steuerbaren Ampeln.\n\n### Die wichtigsten Blöcke & Werkzeuge\n\n- **Schild** & **Straßenschild-Pfosten**: Frei gestaltbare Verkehrs- und Hinweisschilder an Pfosten oder Wänden.\n- **Straßenmarkierung**: Flache Markierungen auf der Fahrbahn (Zebrastreifen, Pfeile, Linien, Parkfelder).\n- **Leitplanke**: Schützt Straßenränder und Brücken.\n- **Ampel**, **Fußgängerampel** & **Fußgängerdrücker**: Lichtsignale für Straßen und Überwege.\n- **Ampelsteuerung**: Das Gehirn deiner Kreuzung, das alle verknüpften Ampeln per Funk steuert.\n- **Schilder-Stempel** & **Boden-Stempel**: Kopierwerkzeuge, um gestaltete Schilder und Markierungen schnell mehrfach zu setzen.\n\n> Tipp: Alle Rezepte findest du jederzeit direkt im Spiel über **REI**.",
+        "images": [],
+        "modSlug": "custom-dproadworks",
+        "modName": "dPRoadworks",
+        "modIconUrl": ""
+      },
+      {
+        "id": "custom-dproadworks-chap-1",
+        "title": "8. Schilder & Markierungen gestalten",
+        "content": "## Schilder und Bodenmarkierungen erstellen\n\nSobald du ein **Schild** oder eine **Straßenmarkierung** platzierst, öffnet sich ein Auswahlfenster mit drei Möglichkeiten:\n\n1. **Standard lassen**: Setzt den Block ohne eigenes Motiv.\n2. **Vorlage wählen**: Wähle aus vielen fertigen Vorlagen (z. B. Schilder oder Markierungsvorlagen).\n3. **Selbst gestalten**: Öffnet den eingebauten Pixel-Editor.\n\n### Der Pixel-Editor & Vorlagen zum Nachpixeln\n\nIm Editor zeichnest du eigene Motive direkt auf das Schild oder die Markierung:\n\n- **Linksklick** malt, **Rechtsklick** radiert oder hebt eine Auswahl auf, **Mausrad** zoomt und **Rechtsklick + Ziehen** verschiebt die Ansicht.\n- Über **Vorlage zum Nachpixeln** lädst du ein Bild von deinem PC oder per **Bild-Link (https)** als halbtransparente Hilfe in den Hintergrund. Du kannst die Vorlage verschieben, mit dem Mausrad skalieren und die Deckkraft anpassen.\n- Du kannst die Größe/Skalierung eines Schildes einstellen und bestimmen, wo der platzierte Block als Anker liegt.\n\n### Schnell kopieren mit Stempeln\n\nMit dem **Schilder-Stempel** (für Schilder) und dem **Boden-Stempel** (für Markierungen) übernimmst du ein fertiges Design und stempelst es blitzschnell auf weitere Flächen oder Schilder.",
+        "images": [],
+        "modSlug": "custom-dproadworks",
+        "modName": "dPRoadworks",
+        "modIconUrl": ""
+      },
+      {
+        "id": "custom-dproadworks-chap-2",
+        "title": "9. Ampeln & Ampelsteuerung",
+        "content": "## Kreuzungen mit der Ampelsteuerung betreiben\n\nAmpeln brauchen keine Redstone-Kabel quer unter der Straße – sie verbinden sich kabellos über einen **Signalcode**.\n\n### So richtest du eine Anlage ein\n\n1. Platziere eine **Ampelsteuerung** in der Nähe der Kreuzung (Reichweite bis zu **64 Blöcke**).\n2. Öffne die Steuerung per Rechtsklick und vergib einen **Signalcode** (z. B. `kreuzung1`).\n3. Wähle optional direkt eine der fertigen **Ampel-Vorlagen**:\n   - **Kreuzung (2 Richtungen)**\n   - **Kreuzung mit Fußgängern**\n   - **Kreuzung mit Linksabbiegerspur** / **Große Kreuzung mit Abbiegespuren**\n   - **T-Kreuzung mit Fußgängern**\n   - **Fußgängerüberweg** oder **Fußgängerüberweg mit Drücker**\n   - **Baustellenampel**\n   - **Startampel (Redstone)** für Rennstrecken\n4. Platziere deine **Ampeln**, **Fußgängerampeln** und **Fußgängerdrücker**, gib ihnen denselben **Signalcode** und wähle den passenden **Kanal** (z. B. Kanal 1 für Hauptstraße, Kanal 2 für Nebenstraße).\n\n### Betriebsarten & Phasen\n\n- **Automatisch**: Die Phasen laufen endlos nach der eingestellten Zeit in Sekunden durch.\n- **Gelb blinkt** / **Aus**: Nacht- oder Wartungsbetrieb.\n- **Redstone-Ablauf**: Zeile 1 ist der Ruhezustand; ein Redstone-Impuls (oder ein verknüpfter **Fußgängerdrücker**) startet die weiteren Phasen.\n\n> Tipp: In den Ampel-Phasen schaltet ein **Linksklick** auf ein Feld die Farbe vorwärts, ein **Rechtsklick** zurück. Ein direktes Redstone-Signal an der normalen Steuerung schaltet sie auf *Gelb blinkt*.",
+        "images": [],
+        "modSlug": "custom-dproadworks",
+        "modName": "dPRoadworks",
+        "modIconUrl": ""
+      }
+    ]
+  },
+  {
+    "id": "custom-dp_shops",
+    "modSlug": "custom-dp_shops",
+    "title": "dreamPay",
+    "iconUrl": "",
+    "summary": "Wirtschaft für den Server: Konto, Shops, Automaten, Markt, Post und Computer",
+    "createdAt": 1795880080066,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "chap-1795880080066-6",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dreamPay!\n\ndreamPay bringt eine komplette **Wirtschaft** auf den Server: ein Konto für jeden Spieler, Shops, Verkaufsautomaten, einen Spielermarkt, Post und einen eigenen Computer mit Apps.\n\n### Das Prinzip\n\n- Jeder Spieler hat ein **Konto** mit Guthaben. Neue Konten starten mit einem Startbetrag.\n- Geld gibt es als **Scheine** (Geldscheine als Items) und als **Kontostand**. Am **Geldautomaten** wechselst du zwischen beidem.\n- Mit Geld kaufst du in **Shops** und im **Markt**, bezahlst Porto und überweist an andere Spieler.\n- Die Währung ist auf dem Server festgelegt (meist €).\n\n\n### Die wichtigsten Blöcke im Überblick\n\n- **Shops** (Eichen-Shop, Eisen-Shop und viele mehr) zum Verkaufen\n- **Verkaufsautomaten** aus Kupfer, Eisen, Gold und Diamant\n- **Geldautomat** zum Ein- und Auszahlen\n- **Computer** mit Bank, Markt, Lager und mehr\n- **Schwerlastregal** als großes Lager\n- **Briefkasten**, **Postschalter**, **Drucker**\n- **Schwarzes Brett** für Notizen und Quests\n- **Spendenblock** und **Freischalt-Shops**\n\n### Wie fange ich an?\n\n1. Besorge dir Geldscheine (über Spieler oder Admin).\n2. Baue einen **Geldautomaten** und zahle sie ein.\n3. Stelle dir einen **Shop** auf und lege Ware hinein.\n4. Später: **Computer** für den Markt, **Briefkasten** für Post.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-7",
+        "title": "2. Geld, Konto & Geldautomat",
+        "content": "## Dein Konto\n\nDein Kontostand gehört dir und bleibt auch erhalten, wenn du offline bist. Du siehst ihn am Geldautomaten, am Computer und beim Kaufen in Shops.\n\n### Der Geldautomat\n\nRezept: Eisenbarren, Glasscheiben, 1 Goldbarren und Redstone.\n\nAm Automaten gibt es vier Seiten:\n\n- **Guthaben**: zeigt deinen Kontostand\n- **Einzahlen**: Geldscheine in die Felder legen oder *Alle einzahlen*\n- **Auszahlen**: Betrag eingeben, das Geld kommt als Scheine in dein Inventar\n- **Überweisen**: Empfänger wählen, Betrag eingeben, *Senden*\n\n> Bei einer Auszahlung gibt es ein Limit pro Vorgang. Reicht dein Guthaben nicht, zeigt der Automat eine Meldung.\n\n### Brieftaschen\n\nMit **Brieftaschen** trägst du Geldscheine gesammelt mit dir. Es gibt sie in Rot, Schwarz, Blau, Braun, Grün, Orange und Lila. Rezept (formlos): 2 Leder, 1 Ein-Euro-Schein und der passende Farbstoff.\n\n### Kontoauszug\n\nAlles, was du bekommst oder ausgibst, steht im **Kontoauszug** am Computer (App *dreamPay*): Überweisungen, Einkäufe, Verkäufe, Markt, Automat und Gehalt.\n\n### Gehalt und Tod\n\nDer Server kann ein regelmäßiges **Gehalt** zahlen (solange du online bist) und beim **Tod** einen Teil deines Kontostands abziehen. Ob das aktiv ist, erfährst du bei deinen Admins.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-8",
+        "title": "3. Shops einrichten",
+        "content": "## Deinen eigenen Shop betreiben\n\nEin Shop ist ein Schaukasten mit mehreren **Plätzen**. Jeder Platz bietet eine Sorte Ware zu einem eigenen Preis an.\n\n### Shop herstellen\n\nEs gibt Shops in vielen Materialien (Eichen-Shop, Fichten-Shop, Eisen-Shop, Gold-Shop, Diamant-Shop, Quarz-Shop und viele weitere). Rezept: **1 Fünf-Euro-Schein plus 3 Bretter** der Holzart (formlos). Andere Materialien haben ähnliche Rezepte mit dem passenden Block.\n\n### Befüllen und Preise setzen\n\n- Du bist der **Besitzer**. Nur du kannst Ware nachfüllen und Preise ändern.\n- Gib dem Shop einen **Titel**, damit er in deiner Liste und im Markt gut erkennbar ist.\n- Je Platz legst du die Ware ein und setzt einen **Preis pro Stück**. Die Preisobergrenze legt der Server fest.\n- Ein Platz fasst standardmäßig **64 Items** einer Sorte.\n\n### Kaufen\n\n- **Klick**: 1 Stück kaufen\n- **Umschalt + Klick**: 16 Stück kaufen\n- In deinem **eigenen** Shop kannst du nicht kaufen.\n- Ist etwas ausverkauft, siehst du *Ausverkauft* (Besitzer: *Bitte nachfüllen!*).\n\n### Plätze reservieren\n\nMit dem **Schloss** am Platz bleibt das Angebot auch bei Ausverkauf sichtbar (ausgegraut) und wird aus deinen Regalen **nachgefüllt**.\n\n### Verkaufsautomaten\n\nAutomaten funktionieren wie Shops, fassen aber mehr: Kupfer 64, Eisen 128, Gold 256, Diamant 512 Items pro Platz (Standardwerte). Rezept des Eisen-Automaten: 8 Eisenblöcke um 1 Fünf-Euro-Schein.\n\n### Verwaltungskasse\n\nDie **Verwaltungskasse** (Rezept: 1 Fünf-Euro-Schein, 2 Eisenbarren, 3 Goldbarren) zeigt dir **alle deine Shops** auf einen Blick, inklusive leerer Plätze, die nachgefüllt werden müssen. Rot markierte Plätze sind leer.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-9",
+        "title": "4. Lager: Schwerlastregal",
+        "content": "## Das Schwerlastregal\n\nDas **Schwerlastregal** ist dein großes Lager. Rezept: 2 Fässer in der Mitte, umgeben von Eisenbarren.\n\n### Regalwand\n\nMehrere Regale nebeneinander und übereinander bilden eine **Regalwand**. Sie darf höchstens eine bestimmte Breite und Höhe haben (der Server nennt die Grenze in der Meldung). Neben Regalen anderer Spieler muss mindestens **ein Block Abstand** bleiben.\n\n### Bedienung\n\n- **Klick auf eine Ware**: einen Stack aufnehmen\n- **Rechtsklick**: halben Stack aufnehmen\n- **Umschalt + Klick**: so viel nehmen, wie ins Inventar passt\n- **Einlagern**: Item in der Hand anklicken. **Rechtsklick** lagert eins ein, **Umschalt + Klick** alles\n- Oben kannst du **suchen** und sortieren (Name A-Z, meiste zuerst, wenigste zuerst)\n\nRegale sind **privat**. Nur der Besitzer kommt heran.\n\n### Warum ein Lager?\n\nDein Lager hat zwei Aufgaben:\n\n1. Deine Shops mit **reservierten Plätzen** werden daraus automatisch nachgefüllt.\n2. Der **Markt** zählt dein Lager mit. Was im Regal liegt, kannst du im Markt anbieten.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-10",
+        "title": "5. Computer & Apps",
+        "content": "## Der Computer\n\nDer **Computer** ist deine Schaltzentrale. Rezept: 3 Glasscheiben oben, in der Mitte 1 Fünfzig-Euro-Schein zwischen Eisenbarren, unten Redstone zwischen Eisenbarren.\n\nEr startet wie ein kleines Betriebssystem mit Hintergrundbild und Apps. Du kannst eigene **Hintergrundbilder** und ein **Design** einstellen. Mit *Ausschalten* beendest du die Sitzung.\n\n### Die Apps\n\n- **dreamPay (Bank)**: Kontostand, **Geld senden** (Spieler suchen, Betrag eingeben) und Kontoauszug.\n- **dreamShop (Markt)**: Angebote aller Spieler durchsuchen, nach Name oder Preis sortieren, filtern (*Alle* oder *Meine*) und **kaufen** mit Mengenwahl.\n- **Lager**: zeigt alles, was in deinen Regalen und angebundenen Shops liegt. Wähle eine Sorte und biete sie im Markt an: **Marktpreis pro Stück** eingeben, *Im Markt anbieten*.\n- **Meine Shops**: verwalte jeden deiner Shops. Plätze auffüllen (*Einlagern*), Ware entnehmen, Shop-Preis ändern und den Shop **an den Markt anbinden**.\n- **Store**: hier installierst du Zusatz-Apps wie *Lama Run* oder die *Rewards*.\n- **Hilfe**: eingebaute Hilfe im Computer.\n\n### Spielermarkt\n\nDer Markt zählt deine Ware **sorten-weise** über alle Regale und angebundenen Shops zusammen. Ein Marktpreis gilt für die ganze Sorte, die Shop-Preise spielen dort keine Rolle. Gekaufte Ware kommt per **Post** in deinen Briefkasten.\n\n### Lama Run und Rewards\n\n- **Lama Run**: ein kleines Spiel. Du bist ein Lama und springst (Leertaste, W oder Pfeil hoch) über Hindernisse durch Wiese, Wüste, Tundra und Tafelberge. Es gibt eine **Bestenliste**.\n- **Rewards**: zeigt deine **Daily-Serie** und die Quests des Tages.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-11",
+        "title": "6. Post, Briefe & Pakete",
+        "content": "## Briefkasten und Postschalter\n\n### Briefkasten\n\nJeder Spieler darf **einen** Briefkasten besitzen. Rezept: Eisenbarren und Bretter, darunter ein Zaun.\n\nEr hat drei Reiter:\n\n- **Empfangen**: eingehende Briefe und Pakete (*Nehmen*, *Lesen*, *Behalten*, *Wegwerfen*). Auch Marktkäufe kommen hier an.\n- **Verschicken**: Empfänger wählen, **Paket** (Stack) beilegen und/oder einen **Brief** schreiben, Lieferzeit wählen, *Abschicken*.\n- **Unterwegs**: Sendungen, die noch nicht zugestellt sind. Du kannst sie **ändern** oder **zurücknehmen**.\n\nIst der Briefkasten voll, kommt nichts mehr an. Leere ihn also regelmäßig.\n\n### Lieferung und Porto\n\n- **Normal**: die Zustellung dauert einige Tage (in Minecraft-Tagen oder echten Tagen, je nach Server).\n- **Festes Datum**: du wählst einen Tag in der Zukunft (höchstens 10 Jahre), zum Beispiel für Geburtstage.\n- Das **Porto** wird von deinem Konto abgebucht. Du kannst dir selbst nichts schicken.\n\n### Briefe und Postkarten\n\n- **Brief**: 2 Papier und 1 Feder (formlos). Du schreibst ihn im Spiel.\n- **Postkarte**: mit dem **Drucker** (Rezept: Papier, rote, grüne und blaue Farbe, Eisenbarren, Redstone) druckst du Bilder auf Karten.\n- **Postschalter**: Rezept mit Brief, Eisenbarren und Brettern. Er dient als zentrale Annahme.\n- **Kartenständer**: stellt Postkarten aus.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-12",
+        "title": "7. Schwarzes Brett & Quests",
+        "content": "## Notizen und Quests\n\nDas **Schwarze Brett** gibt es in vier Größen (1x2, 2x2, 2x3, 2x4). Rezept der kleinsten Variante: Papier, entrindeter Stamm und Zäune.\n\n### Was du aufhängen kannst\n\n- **Notizen**: Nachrichten an alle Spieler.\n- **Quests**: Aufträge mit **Belohnung**. Du zahlst die Belohnung beim Aufhängen im Voraus. Erfüllt jemand die Quest, wird sie ausgezahlt. Zieht du die Quest zurück, bekommst du dein Geld zurück.\n\n### Quest erfüllen\n\nDie Items für eine Quest legst du am Brett ab. Der Auftraggeber bekommt eine Nachricht, wählt aus, wer sie erledigt hat, und die Belohnung geht an diese Person. Deine eigene Quest kannst du nicht selbst erfüllen. Die Belohnung ist auf höchstens 1.000.000 begrenzt.\n\n### Tagesquests und Daily-Serie\n\nDas Brett kann **Tagesquests** anzeigen. Wer sie erledigt, baut eine **Daily-Serie** auf. In der App *Rewards* siehst du Serie und Fortschritt.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-13",
+        "title": "8. Spenden & Freischalt-Shops",
+        "content": "## Freischalten durch Spenden\n\nManche Server nutzen ein System, bei dem du Items erst **freischalten** musst.\n\n### Freischalt-Shops\n\nEin **Freischalt-Shop** verkauft Ware, die für dich erst **gesperrt** ist. Gesperrte Waren sind mit einem Schloss markiert. Du kannst sie nicht kaufen, bevor du sie freigeschaltet hast.\n\n### Spendenblock\n\n1. Nimm das gesperrte Item in die **Hand**.\n2. Klicke den **Spendenblock** an.\n3. Bestätige die Spende. Das Item verschwindet.\n4. Danach ist es **für dich** in allen Freischalt-Shops kaufbar.\n\n> Vorsicht bei verzauberten, umbenannten oder beschädigten Items. Das Spiel warnt dich vor der Spende.\n\n### Freischaltungen anschauen\n\nDie Übersicht *Freischaltungen* zeigt, wie viele Items du freigeschaltet hast, mit Suche und Filtern (*Alle*, *Gesperrt*, *Freigeschaltet*, *Nicht verfügbar*) sowie dem Hinweis, wo ein Item zu finden ist.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "custom-dpsync",
+    "modSlug": "custom-dpsync",
+    "title": "dPSync",
+    "iconUrl": "",
+    "summary": "Jahreszeit, Tageszeit und Wetter folgen dem echten Leben",
+    "createdAt": 1795880080066,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "chap-1795880080066-14",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPSync!\n\ndPSync verbindet die Minecraft-Welt mit dem **echten Leben**. Du merkst davon einfach beim Spielen:\n\n- **Tageszeit**: Morgen, Mittag und Abend in Minecraft passen zur echten Uhrzeit. Je nach Einstellung richtet sich der Tag nach dem echten **Sonnenauf- und -untergang**, im Sommer sind die Tage also länger als im Winter.\n- **Jahreszeit**: Frühling, Sommer, Herbst und Winter folgen dem echten Datum.\n- **Wetter**: Regen, Schnee, Gewitter und Sonne richten sich nach dem echten Wetter am Ort des Servers.\n\n> Wie weit das auf deinem Server aktiv ist, entscheiden die Admins. Nicht jede Welt nutzt alle drei Funktionen.\n\n### Wo siehst du es?\n\n- Am Himmel: Sonne und Mond, Dämmerung, Regen und Schnee.\n- In der Natur: Die Jahreszeit verändert Laub, Pflanzen und Schneefall.\n- In **dPExtras**: Die Uhr, der Kalender, die Wetter-Tafel und die Jahreszeit-Tafel zeigen die Daten an. Die Sync-Module geben dazu Redstone-Signale.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-15",
+        "title": "2. Was du davon hast",
+        "content": "## Ideen für den Alltag\n\n- **Schlafen und Nachtschicht**: Es ist Nacht, wenn es draußen wirklich Nacht ist. Das lässt sich gut für Rollenspiel und Events nutzen.\n- **Jahreszeiten-Events**: Weihnachtsmarkt im Dezember, Erntefest im Herbst. Mit den dPExtras-Sync-Modulen schaltest du dazu Beleuchtung und Dekoration automatisch.\n- **Wetter beachten**: Bei echtem Regen regnet es auch im Spiel. Plane Farmen und Dächer entsprechend.\n- **Uhr im Haus**: Mit der Uhr aus dPExtras siehst du die echte Zeit, ohne das Spiel zu verlassen.\n\n### Häufige Fragen\n\n- **Warum ist es nachts hell?** Dein Server nutzt vielleicht die Zeitfunktion nicht oder die Tageszeit weicht durch die Zeitzone ab.\n- **Warum regnet es, obwohl es draußen trocken ist?** Das Wetter wird nur alle paar Minuten abgefragt und gilt für den Ort des Servers, nicht deinen eigenen.\n- **Warum gibt es keine Jahreszeiten?** Dazu muss der Server die Jahreszeiten-Funktion aktiviert haben.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "custom-dpextras",
+    "modSlug": "custom-dpextras",
+    "title": "dPExtras",
+    "iconUrl": "",
+    "summary": "Wandtafeln für Uhr, Kalender, Wetter und Jahreszeit plus Redstone-Sync-Module",
+    "createdAt": 1795880080066,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "chap-1795880080066-16",
+        "title": "1. Einstieg & Grundlagen",
+        "content": "## Willkommen bei dPExtras!\n\ndPExtras bringt **Dekoration und Redstone-Zusätze** in dein Spiel. Aktuell sind das:\n\n- **Uhr**: zeigt Echtzeit oder Spielzeit, in jeder Holzart\n- **Kalender**: zeigt das Datum\n- **Wetter-Tafel**: zeigt das Wetter\n- **Jahreszeit-Tafel**: zeigt die Jahreszeit\n- **Sync-Module** (Zeit, Datum, Wetter, Jahreszeit): geben je nach echtem Zustand ein **Redstone-Signal**\n\n> Das **echte Wetter** und die **echte Jahreszeit** liefert dPSync. Die **Spiel-Jahreszeit** gibt es nur, wenn der Server den Mod Serene Seasons nutzt.\n\nAlles findest du im Kreativ-Tab **dPExtras** (die Sync-Module im Redstone-Tab).\n\n### Rezepte freischalten\n\nDie Rezepte schalten sich automatisch frei, sobald du die nötigen Zutaten besitzt. Sie erscheinen dann im Rezeptbuch.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-17",
+        "title": "2. Die Wandtafeln",
+        "content": "## Uhr, Kalender, Wetter, Jahreszeit\n\nAlle Tafeln hängst du an eine Wand. Die Zahlen, Zeiger und Symbole werden live im Spiel gezeichnet.\n\n### Uhr\n\nRezept: 8 Stämme um 1 Uhr. Für **jede Holzart** gibt es eine eigene Uhr, auch für Holzarten aus anderen Mods. Du nimmst jeweils den Stamm der Holzart (die Eichen-Uhr also Eichenstämme, eine Birken-Uhr Birkenstämme).\n\n- **Rechtsklick** wechselt zwischen **Echtzeit** und **Spielzeit**. Eine Meldung über der Hotbar zeigt den Zustand.\n- Die Zeiger laufen sanft.\n\n### Kalender\n\nRezept: 3 rote Farbstoffe oben, in der Mitte Papier, Uhr, Papier, unten 3 Papier.\n\nZeigt den aktuellen **Monat** als Raster aus 6 Wochen mit je 7 Tagen (Montag bis Sonntag). Der heutige Tag ist markiert, Tage des Vor- und Folgemonats sind hellgrau. Der Kalender hat keine Rechtsklick-Funktion, er zeigt immer das echte Datum.\n\n### Wetter-Tafel\n\nRezept: 3 Glasscheiben oben, in der Mitte Papier, Uhr, Papier, unten Papier, Redstone, Papier.\n\nZeigt Symbole für **Klar, Bewölkt, Regen, Schnee und Gewitter**.\n\n- **Rechtsklick** wechselt zwischen **echtem Wetter** und **Spielwetter**.\n- Für das echte Wetter muss der Server die Wetter-Funktion nutzen. Ohne Daten steht *keine Daten* auf der Tafel.\n\n### Jahreszeit-Tafel\n\nRezept: 3 Weizensamen oben, in der Mitte Papier, Uhr, Papier, unten 3 Papier.\n\nZeigt **Frühling, Sommer, Herbst oder Winter**.\n\n- **Rechtsklick** wechselt zwischen **echter** Jahreszeit und der Jahreszeit von **Serene Seasons**.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-18",
+        "title": "3. Sync-Module (Redstone)",
+        "content": "## Redstone mit echter Zeit, echtem Datum und Wetter\n\nEin **Sync-Modul** gibt ein Redstone-Signal, wenn eine Bedingung zutrifft. Damit schaltest du Lampen, Türen oder Farmen automatisch.\n\n### Vier Module\n\n- **Zeit-Modul**: Rezept mit einer **Uhr** in der Mitte\n- **Datum-Modul**: mit einem **Kalender** in der Mitte\n- **Wetter-Modul**: mit einer **Wetter-Tafel** in der Mitte\n- **Jahreszeit-Modul**: mit einer **Jahreszeit-Tafel** in der Mitte\n\nRezept jeweils: Stein, Quarz, die Tafel in der Mitte und Redstone unten:\n\n```\nStein   Quarz   Stein\nQuarz   Tafel   Quarz\nStein   Redstone Stein\n```\n\n### Bedienung\n\n**Rechtsklick** auf das Modul öffnet das Einstellungsfenster *Sync-Modul*. Dort stellst du ein und drückst **Speichern**.\n\n#### Quelle\n\nWähle, wonach sich das Modul richtet:\n\n- Echtzeit (Uhrzeit)\n- Spielzeit (Uhrzeit)\n- Echtes Datum\n- Echte Jahreszeit\n- Spiel-Jahreszeit\n- Echtes Wetter\n- Spielwetter\n\n#### Signal\n\n- **Dauersignal**: Redstone ist an, solange die Bedingung zutrifft.\n- **Impuls**: kurzer Impuls, wenn die Bedingung beginnt.\n\n#### Bedingungen je nach Quelle\n\n- **Uhrzeit**: Start- und Endzeit (Stunde und Minute). Beispiel: 8 bis 20 Uhr für den Tag.\n- **Datum**: Start- und Enddatum (Monat und Tag), optional nur in einem bestimmten **Jahr**. Beispiel: 1. bis 24. Dezember für Adventslichter.\n- **Jahreszeit**: ein oder mehrere Häkchen bei Frühling, Sommer, Herbst, Winter.\n- **Wetter**: Häkchen bei Klar, Bewölkt, Regen, Schnee, Gewitter.\n\n> Das Fenster warnt dich, wenn etwas fehlt: *Serene Seasons ist nicht installiert* (kein Signal bei Spiel-Jahreszeit) oder *dPSync hat keinen API-Key* (echtes Wetter unbekannt). Dann musst du den Admin fragen.",
+        "images": []
+      },
+      {
+        "id": "chap-1795880080066-19",
+        "title": "4. Ideen & Tipps",
+        "content": "## Beispiele\n\n- **Straßenlaternen**: Zeit-Modul, Quelle *Echtzeit*, Dauersignal von 20 Uhr bis 6 Uhr, verbunden mit Redstone-Lampen.\n- **Weihnachtsbeleuchtung**: Datum-Modul, Dauersignal vom 1. bis 31. Dezember.\n- **Regenmelder**: Wetter-Modul, Quelle *Echtes Wetter*, Haken bei *Regen*. Schließt zum Beispiel das Dach.\n- **Wintermodus**: Jahreszeit-Modul mit Haken bei *Winter*, schaltet Heizungen oder Schneedeko ein.\n- **Glocke zur vollen Stunde**: Zeit-Modul mit *Impuls*.\n\n## Holz-Uhren\n\nWelche Uhren es gibt, hängt von den Mods auf dem Server ab: pro Holzart eine Uhr, auch bei fremden Mods. Modelle, Texturen und Rezepte werden beim Start automatisch erzeugt, die Rezepte schalten sich frei, sobald du den passenden Stamm und eine Uhr hast.\n\n## Häufige Fragen\n\n- **Meine Tafel zeigt „keine Daten“.** Der Server hat das echte Wetter nicht eingerichtet. Frag deinen Admin.\n- **Das Jahreszeit-Modul gibt nie ein Signal.** Bei der Quelle *Spiel-Jahreszeit* muss der Server Serene Seasons nutzen.\n- **Die Uhr geht falsch.** Zeitzone in dPSync prüfen (`/dpsync timezone`).",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "music-disc-maker",
+    "modSlug": "music-disc-maker",
+    "title": "Music Disc Maker",
+    "iconUrl": "https://cdn.modrinth.com/data/mqnazM0E/bc48b5f351268127d5ed87a16f74fcaeae11c86d_96.webp",
+    "summary": "Eigene Schallplatten aus Links oder Audiodateien erstellen und über Jukebox, Lautsprecher & Boombox abspielen",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "music-disc-maker-chap-0",
+        "title": "1. Eigene Schallplatten erstellen",
+        "content": "## Willkommen beim Music Disc Maker!\n\nMit **Music Disc Maker** erstellst du im Spiel deine eigenen Schallplatten – wahlweise über einen Link oder über eigene Audiodateien von deinem PC – und spielst sie mit Freunden auf dem Server ab.\n\n### So brennst du eine eigene Schallplatte\n\n1. Crafte eine **Leere Schallplatte** und einen **Schallplatten-Hersteller** (Rezepte in **REI**).\n2. Öffne den **Schallplatten-Hersteller** per Rechtsklick und lege eine Leere Schallplatte ein.\n3. Wähle deine Quelle:\n   - **Link einfügen**: Unterstützt werden u. a. YouTube, Spotify, SoundCloud, Bandcamp, Vimeo, Twitch oder direkte HTTP-Audiolinks.\n   - **Lokale Datei**: Wähle eine Audio- oder Videodatei von deinem Computer – der Ton wird automatisch extrahiert und an den Server übertragen.\n4. Daraus entsteht eine **Eigene Schallplatte** (auf Wunsch mit Titel & Cover-Anzeige im Tooltip), die in jeder normalen Jukebox oder einer Goldenen Jukebox läuft.\n\n### Gestaltung & Aufbewahrung\n\n- **Schallplatten-Färbetisch**: Färbe deine eigenen Schallplatten farblich passend ein.\n- **Schallplattenständer**: Stelle besondere Platten dekorativ in deiner Basis aus.\n\n> Hinweis: Achte bei externen Links darauf, dass Videos oder Streams nicht privat, alters- oder regional gesperrt sind.",
+        "images": []
+      },
+      {
+        "id": "music-disc-maker-chap-1",
+        "title": "2. Anlagen, Boombox & Alben",
+        "content": "## Mehr als nur eine Jukebox\n\nNeben normalen Plattenspielern bietet die Mod hochwertige Musikgeräte für Zuhause, Baustellen und unterwegs:\n\n### Goldene Jukebox & Lautsprecher\n\n- **Goldene Jukebox**: Bietet ein eigenes Menü mit **Play / Pause / Stopp**, **Vorheriger / Nächster Titel**, **Wiederholen**, **Zufallswiedergabe**, **Lautstärke**, **Richtungsklang** (an/aus) sowie einstellbarer **Reichweite**.\n- **Lore mit Goldener Jukebox**: Musik auf Schienen!\n- **Lautsprecher**: Verknüpfe Lautsprecher mit deiner Tonquelle (solange sich beide in derselben Dimension befinden), um ganze Gebäude oder Marktplätze zu beschallen. Ein Redstone-Signal am Lautsprecher schaltet ihn stumm.\n\n### Unterwegs Musik hören & Playlists\n\n- **Boombox**: Tragbarer Spieler für unterwegs, den du entweder in der Hand hältst oder als Block abstellen kannst.\n- **Album** & **Goldenes Album**: Sammle mehrere Schallplatten in einem Album, um eigene Playlists geordnet aufzubewahren und direkt hintereinander abzuspielen.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "end-remastered",
+    "modSlug": "endrem",
+    "title": "End Remastered (Das Tor zum End)",
+    "iconUrl": "https://cdn.modrinth.com/data/ZJTGwAND/c3ef9ecaecdf6ebe10623afbf60e25da211fe235_96.webp",
+    "summary": "Wie das End-Portal auf unserem Server aktiviert wird – die 12 antiken Augen (spoilerfrei)",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "end-remastered-chap-0",
+        "title": "1. Was ist anders als im normalen Minecraft?",
+        "content": "## Das End-Portal funktioniert auf unserem Server anders!\n\nMit **End Remastered** reicht es **nicht** mehr aus, einfach ein paar normale Enderaugen zu craften, um ins End zu gelangen.\n\n### Die wichtigsten Server-Regeln im Überblick\n\n- **Normale Enderaugen funktionieren nicht:** Du kannst normale Enderaugen weder in den Portalrahmen einsetzen noch werfen, um die Festung zu finden.\n- **12 verschiedene antike Augen:** Stattdessen musst du **12 unterschiedliche antike Augen** sammeln und in den Portalrahmen einsetzen.\n- **Auswahl aus 16 Sorten:** Insgesamt gibt es **16 verschiedene Augen** im Spiel – du musst also nicht jedes einzelne finden, sondern lediglich beliebige **12 unterschiedliche**.\n- **Keine zufälligen Augen im Rahmen:** Jeder Portalrahmen in der Festung startet komplett leer.\n\n> Tipp: Falls du dich beim Einsetzen vertust oder ein Auge umsetzen möchtest – auf unserem Server lassen sich eingesetzte Augen auch **wieder aus dem Rahmen entfernen**.",
+        "images": []
+      },
+      {
+        "id": "end-remastered-chap-1",
+        "title": "2. Augen finden & Portal aktivieren",
+        "content": "## So kommst du an die antiken Augen\n\nDie antiken Augen sind über die gesamte Welt verteilt und belohnen verschiedene Spielstile – ganz ohne dass wir dir hier konkrete Geheimnisse oder Gegner spoilern:\n\n- **Welt-Erkundung & Schatztruhen:** Halte bei deinen Abenteuern in der Oberwelt, in den Meeren und im Nether Ausschau nach besonderen Bauwerken und Truhen.\n- **Handel & Verzaubern:** Manche Augen erhältst du durch Handeln mit Dorfbewohnern oder beim Verzaubern.\n- **Handwerk:** Einige wenige Augen lassen sich sogar selbst herstellen – schau dazu einfach in **REI** nach den Rezepten der Augen.\n- **Hinweise im Tooltip:** Wenn du ein antikes Auge findest oder in REI anschaust, gibt dir der Beschreibungstext oft einen kleinen lore-artigen Hinweis auf seine Herkunft.\n\n### Weg zur Festung & Aktivierung\n\n1. Sobald du ein **antikes Auge** besitzt, kannst du es per **Rechtsklick** werfen – genau wie früher ein Enderauge zeigt es dir die Richtung zur nächsten Festung. *(Achtung: Wie bei normalen Enderaugen besteht beim Werfen eine kleine Chance, dass das Auge zerbricht.)*\n2. Stehst du vor dem End-Portal, setze in jeden der 12 Slots ein **anderes** antikes Auge ein. Doppelte Augen nimmt der Rahmen nicht an.\n3. Sobald alle **12 unterschiedlichen Augen** eingesetzt sind, öffnet sich das Portal ins End!",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "create-fly",
+    "modSlug": "create-fly",
+    "title": "Create (Technik & Automatisierung)",
+    "iconUrl": "https://cdn.modrinth.com/data/dKvj0eNn/64c34f8fa0f260fd73e62722f96a3cacfdb278bd_96.webp",
+    "summary": "Kinetische Energie, Zahnräder, Wasserräder, Windmühlen, Förderbänder und das Ponder-System",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "create-fly-chap-0",
+        "title": "1. Einstieg & Das Ponder-System",
+        "content": "## Was ist Create?\n\n**Create** bringt mechanische Technik und Automatisierung ins Spiel. Statt abstrakter Stromkabel arbeitet Create mit **kinetischer Energie** – jedes Zahnrad, jede Welle und jedes Förderband bewegt sich sichtbar in der Welt.\n\n### Dein wichtigstes Werkzeug: Ponder (`W`)\n\nCreate besitzt das beste eingebaute Lern-System in Minecraft:\n\n1. Fahre im Inventar oder in **REI** mit der Maus über **irgendeinen Create-Block**.\n2. Halte die Taste **`W`** gedrückt (**Nachdenken / Ponder**).\n3. Es öffnet sich eine animierte 3D-Szene, die dir Schritt für Schritt zeigt, wie dieser Block funktioniert und wie er angeschlossen wird.\n\n> Tipp: Falls du bei sehr großen Fabriken **Iris-Shader** nutzt und die Framerate sinkt, hilft es, die Shader beim Bauen vorübergehend auszuschalten.",
+        "images": []
+      },
+      {
+        "id": "create-fly-chap-1",
+        "title": "2. Drehzahl (RPM) & Kraft (SU)",
+        "content": "## Stress Units (SU) & Geschwindigkeit (RPM)\n\nJedes mechanische Netzwerk arbeitet mit zwei Werten, die über **Wellen (Shafts)** und **Zahnräder (Cogwheels)** übertragen werden:\n\n- **Geschwindigkeit (RPM):** Bestimmt, wie schnell deine Maschinen arbeiten. Verbindest du ein **großes Zahnrad** schräg/passend mit einem **kleinen Zahnrad**, verdoppelst oder halbierst du die Drehzahl.\n- **Kapazität (SU – Stress Units):** Bestimmt die Gesamtkraft deines Netzes. Verbrauchen deine Maschinen mehr SU, als deine Antriebe liefern, bleibt das gesamte Netz stehen (*Overstressed*).\n\n### Die wichtigsten Energiequellen\n\n- **Wasserrad (Water Wheel):** Fließendes Wasser daran vorbeileiten – ideal für den Start.\n- **Großes Wasserrad (Large Water Wheel):** Dreht langsamer, liefert aber deutlich mehr SU.\n- **Windmühlenlager (Windmill Bearing):** Mit Segeln oder Wollblöcken bestückt liefert es sehr viel Kraft für größere Werkstätten.\n- **Dampfmaschine (Steam Engine):** Starke Spätspiel-Energiequelle aus Flüssigkeitstanks, Blaze Burner und Wasserpumpe.",
+        "images": []
+      },
+      {
+        "id": "create-fly-chap-2",
+        "title": "3. Erste Schritte & Wichtige Maschinen",
+        "content": "## Dein Einstieg in die Automatisierung\n\nFür die meisten Bauteile benötigst du anfangs **Andesit-Legierung (Andesite Alloy)** aus Andesit sowie Eisen- oder Zinknuggets:\n\n- **Mechanische Presse (Mechanical Press):** Presst Barren zu Blechen (z. B. Eisen- oder Kupferblech) und verdichtet Zutaten in einem Becken (*Basin*).\n- **Mechanischer Mixer (Mechanical Mixer):** Rührt Zutaten im Becken zusammen – etwa für Messing (*Brass*) mit einem Blaze Burner.\n- **Umhüllter Ventilator (Encased Fan):** Bläst Luft durch Wasser (Waschen von Erzen), Lava (Schmelzen ganzer Stacks ohne Kohle) oder Lagerfeuer (Räuchern).\n- **Förderbänder (Mechanical Belts):** Verbinden zwei Wellen und transportieren Items vollautomatisch von Maschine zu Maschine.\n\n> Tipp: Crafte dir früh die **Ingenieursbrille (Engineer's Goggles)**! Solange du sie trägst, siehst du beim Anschauen jeder Maschine sofort Drehzahl und exakten SU-Verbrauch.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "simple-voice-chat",
+    "modSlug": "simple-voice-chat",
+    "title": "Simple Voice Chat & Raumklang",
+    "iconUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "summary": "3D-Sprachchat direkt im Spiel, Sprachgruppen, realistische Akustik und Mund-Animationen",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "simple-voice-chat-chap-0",
+        "title": "1. Simple Voice Chat: Einrichtung & Steuerung",
+        "content": "## Sprachchat direkt im Spiel\n\nMit **Simple Voice Chat** unterhältst du dich direkt in Minecraft mit anderen Spielern – ganz ohne separates Programm. Durch den 3D-Raumklang hörst du genau, aus welcher Richtung und Entfernung jemand spricht.\n\n### Einrichtung beim ersten Start\n\n1. Drücke **`V`**, um das Voice-Chat-Menü zu öffnen.\n2. Wähle in den **Einstellungen** dein Mikrofon und dein Ausgabegerät (Kopfhörer/Lautsprecher).\n3. Aktiviere kurz den **Mikrofontest**, um deine Lautstärke und Empfindlichkeit sauber einzustellen.\n\n### Wichtige Tasten\n\n- **`V`**: Voice-Chat-Menü öffnen\n- **`M`**: Mikrofon stummschalten / freigeben\n- **`Feststelltaste (Caps Lock)`**: Push-to-Talk (falls aktiviert)\n- **Flüstern** (Taste in der Steuerung belegbar): Verringert die Hörweite, damit nur Spieler ganz in deiner Nähe dich hören.",
+        "images": [],
+        "modSlug": "simple-voice-chat",
+        "modName": "Simple Voice Chat",
+        "modIconUrl": ""
+      },
+      {
+        "id": "simple-voice-chat-chap-1",
+        "title": "2. Enhanced Groups: Sprachgruppen",
+        "content": "## Sprachgruppen für große Distanzen\n\nWenn du mit Freunden zusammen spielst, ihr aber weit voneinander entfernt seid, erstellt über **`V`** eine **Gruppe** (erweitert durch *Simple Voice Chat Enhanced Groups*):\n\n- **Normal**: Ihr hört euch unabhängig von der Entfernung in der Gruppe und zusätzlich weiterhin Spieler in der Umgebung.\n- **Offen**: Andere Spieler in deiner Nähe können euer Gruppengespräch mithören (gut für Läden oder Events).\n- **Isoliert**: Ihr hört ausschließlich eure Gruppenmitglieder.",
+        "images": [],
+        "modSlug": "enhanced-groups",
+        "modName": "Simple Voice Chat Enhanced Groups",
+        "modIconUrl": "https://cdn.modrinth.com/data/1LE7mid6/226891eaa12906cef67bf671eb2204cb3e7a7b22.png"
+      },
+      {
+        "id": "simple-voice-chat-chap-2",
+        "title": "3. Sound Physics Remastered: Raumklang",
+        "content": "## Realistische Akustik & Hall\n\n**Sound Physics Remastered** berechnet Reflexionen und Dämpfung von Geräuschen und Stimmen in der Spielwelt:\n\n- In großen Höhlen und Hallen entsteht realistischer **Hall**.\n- Hinter dicken Stein- oder Holzwänden klingen Stimmen und Geräusche spürbar gedämpft.\n- Unter Wasser verändert sich der Klang entsprechend.",
+        "images": [],
+        "modSlug": "sound-physics-remastered",
+        "modName": "Sound Physics Remastered",
+        "modIconUrl": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png"
+      },
+      {
+        "id": "simple-voice-chat-chap-3",
+        "title": "4. Simple Voice Animations: Sprech-Animationen",
+        "content": "## Sichtbare Sprech-Animationen\n\n**Simple Voice Animations** sorgt dafür, dass sich Mund bzw. Kopf deines Charakters passend bewegen, sobald du im Voice Chat sprichst – so erkennt man in der Gruppe sofort, wer gerade redet.",
+        "images": [],
+        "modSlug": "simple-voice-animations",
+        "modName": "Simple Voice Animations",
+        "modIconUrl": "https://cdn.modrinth.com/data/F1oVAMoc/c3f67084311cf2f354df46079c6b38907ea381af_96.webp"
+      },
+      {
+        "id": "simple-voice-chat-chap-4",
+        "title": "5. Voice Chat Interaction (Stimme & Sculk)",
+        "content": "## Deine Stimme beeinflusst die Welt\n\nMit **Voice Chat Interaction** reagieren **Sculk-Sensoren** in der Tiefe auch auf deine echte Stimme im Voice Chat!\n\n- Wenn du in der Nähe von Sculk sprichst, löst deine Stimme Vibrationen aus.\n- **Tipp:** Nutze **Flüstern** oder schalte dein Mikrofon mit **`M`** stumm, wenn du dich in der Tiefe besonders leise bewegen willst.",
+        "images": [],
+        "modSlug": "voice-chat-interaction",
+        "modName": "Voice Chat Interaction",
+        "modIconUrl": "https://cdn.modrinth.com/data/qsSP2ZZ0/icon.png"
+      }
+    ]
+  },
+  {
+    "id": "toms-storage",
+    "modSlug": "toms-storage",
+    "title": "Tom's Simple Storage",
+    "iconUrl": "https://cdn.modrinth.com/data/XZNI4Cpy/1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp",
+    "summary": "Zentraler Zugriff auf alle deine Kisten, Crafting-Terminal und drahtloses Lager",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "toms-storage-chap-0",
+        "title": "1. Kisten & Schubladen vernetzen",
+        "content": "## Alle Kisten an einem Ort\n\nMit **Tom's Simple Storage** greifst du über ein einziges Terminal auf deinen kompletten Kistenraum zu – inklusive Suchfunktion und direkter Crafting-Anbindung.\n\n### Grundaufbau\n\n1. Stelle deine Kisten, Fässer oder **Extended Drawers** direkt aneinander.\n2. Platziere einen **Inventory Connector** an einer der Kisten (er erkennt alle direkt verbundenen Lagerblöcke).\n3. Setze ein **Storage Terminal** oder direkt ein **Crafting Terminal** an den Inventory Connector.\n\n### Größere Räume verbinden\n\n- **Inventory Trim:** Dient als günstiger Verbindungsblock zwischen Kistenreihen.\n- **Inventory Cable** & **Inventory Cable Connector:** Überbrücken Lücken oder Wände, um weiter entfernte Lagerteile anzuschließen. Mit **Framed Inventory Cable** lassen sich Kabel sogar hinter dem Aussehen anderer Blöcke verstecken.\n\n> Tipp: Beim **Crafting Terminal** kannst du über das Plus-Symbol in **REI** Rezepte direkt ins Crafting-Feld legen – fehlende Zutaten zieht sich das Terminal automatisch aus deinem Lager!",
+        "images": []
+      },
+      {
+        "id": "toms-storage-chap-1",
+        "title": "2. Drahtloser Zugriff & Komfort",
+        "content": "## Von überall auf das Lager zugreifen\n\nMit mobilen Terminals öffnest du dein Lagersystem auch aus der Ferne:\n\n- **Wireless Terminal:** Ermöglicht den Zugriff innerhalb eines bestimmten Radius um dein Terminal.\n- **Advanced Wireless Terminal:** Vergrößert die Reichweite erheblich – besonders wenn du in der Nähe deines Lagers einen aktiven **Leuchtfeuer (Beacon)** betreibst.\n- **Item Filter / Polymorphic Item Filter / Tag Item Filter:** Steuern über Kabel-Konnektoren, welche Items wo einsortiert oder herausgezogen werden.\n\n### Nützliche Funktionen im Terminal\n\n- **Suchleiste** oben (unterstützt auch Mod-Namen mit `@modname`).\n- **Sortierung** nach Menge oder Name umschaltbar.\n- **Perfekte Kombination:** Verbinde eine Schubladen-Wand aus **Extended Drawers** über deren *Schubladen Zugangspunkt* mit deinem *Inventory Connector* – so landen Massengüter sauber in den Schubladen und Einzelitems in den Kisten.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "extended-drawers",
+    "modSlug": "extended-drawers",
+    "title": "Extended Drawers",
+    "iconUrl": "https://cdn.modrinth.com/data/AhtxbnpG/b3d582ccdfb2c1332bb994d97a02ea5f393a4722.png",
+    "summary": "Schubladen für riesige Item-Mengen, Upgrades, Sperrschlüssel und Lager-Netzwerk",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "extended-drawers-chap-0",
+        "title": "1. Schubladen & Upgrades",
+        "content": "## Platzsparendes Massenlager\n\n**Extended Drawers** ist ideal für alles, wovon du riesige Mengen sammelst (Bruchstein, Erde, Holz, Erze, Farm-Erträge).\n\n### Schubladen-Typen\n\n- **Schublade (1 Fach)**, **Doppelte Schublade (2 Fächer)** und **Vierfache Schublade (4 Fächer)**.\n- Jedes Fach speichert nur eine bestimmte Item-Sorte, dafür aber ein Vielfaches einer normalen Truhe – und du siehst von außen sofort Icon und Stückzahl.\n\n### Schnelle Bedienung\n\n- **Rechtsklick auf ein Fach:** Legt das Item aus deiner Hand ein.\n- **Doppel-Rechtsklick:** Lagert alle passenden Items aus deinem gesamten Inventar in das Fach ein.\n- **Linksklick:** Entnimmt **1 Item**.\n- **Umschalt + Linksklick:** Entnimmt **1 ganzen Stack**.\n\n### Upgrades\n\n- **Schubladen Upgrade I bis IV:** Vervielfachen die Lagerkapazität einer Schublade deutlich (Upgrade-Rahmen und genaue Rezepte findest du in **REI**).",
+        "images": []
+      },
+      {
+        "id": "extended-drawers-chap-1",
+        "title": "2. Schloss, Schatten & Netzwerk",
+        "content": "## Fächer sperren & verbinden\n\n### Schloss\n\nWenn du ein Fach leerst, vergisst die Schublade normalerweise, welches Item darin lag. Benutzt du ein **Schloss** auf der Schublade, bleibt das Fach fest auf dieses Item reserviert – auch wenn 0 Stück darin sind.\n\n### Schatten Schublade\n\nDie **Schatten Schublade** spiegelt den Inhalt einer verknüpften Schublade, sodass du von einer anderen Stelle (z. B. der Werkstatt) auf dasselbe Material zugreifen kannst.\n\n### Schubladen-Wand verbinden\n\n- Mit **Schubladen Verbinder** überbrückst du Lücken zwischen verschiedenen Schubladen-Blöcken.\n- Ein **Schubladen Zugangspunkt** bündelt alle zusammenhängenden Schubladen und Verbinder an einem Punkt – ideal, um Items schnell abzugeben oder die gesamte Wand an **Tom's Simple Storage** anzuschließen.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "waystones",
+    "modSlug": "waystones",
+    "title": "Waystones (Wegsteine)",
+    "iconUrl": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+    "summary": "Schnellreise-Netzwerk per Wegstein, Warp-Steine, Schriftrollen und Warp-Platten",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "waystones-chap-0",
+        "title": "1. Wegsteine nutzen & reisen",
+        "content": "## Schnellreise durch die ganze Welt\n\nMit **Waystones** reist du sekundenschnell zwischen deiner Basis, Farmen, Städten und erkundeten Regionen.\n\n### So funktioniert's\n\n1. **Aktivieren:** Wenn du in der Welt (z. B. in Dörfern) einen Wegstein findest oder selbst einen baust und platzierst, mache einen **Rechtsklick** darauf, um ihn für dich freizuschalten.\n2. **Reisen:** Klicke einen beliebigen Wegstein erneut an und wähle dein Ziel aus der Liste. Je nach Entfernung oder Dimensionswechsel kann die Reise etwas Erfahrung (EP) kosten.\n3. **Karten-Integration:** Auf unserem Server trägt **JourneyMap** jeden von dir aktivierten Wegstein automatisch als Wegpunkt auf deiner Karte ein!\n\n### Reise-Hilfen für unterwegs\n\n- **Warp-Stein (Warp Stone):** Öffnet das Wegstein-Menü von überall aus (mit kurzer Abklingzeit).\n- **Schriftrollen (Warp Scrolls):** Einmalige Teleporter zurück zu einem gebundenen Wegstein oder ins Auswahlmenü.",
+        "images": []
+      },
+      {
+        "id": "waystones-chap-1",
+        "title": "2. Warp-Platten & praktische Tipps",
+        "content": "## Direkte Teleporter in der Basis\n\nFür kurze Wege innerhalb großer Gebäude oder zwischen nahen Bauwerken sind **Warp-Platten (Warp Plates)** ideal:\n\n1. Crafte zwei Warp-Platten und platziere sie an Start und Ziel.\n2. Verknüpfe die dazugehörigen abgestimmten Feuersteine (*Attuned Shards*) miteinander – sobald du auf eine Platte trittst, wirst du sofort zur Partner-Platte teleportiert.\n\n### Nützliche Tipps\n\n- **Tiere mitnehmen:** Wenn du ein Tier an der **Leine** hältst und dich über einen Wegstein teleportierst, reist es mit dir mit.\n- **Namen & Übersicht:** Benenne deine Wegsteine sinnvoll (z. B. *Basis*, *Hafen*, *Nether-Portal*), damit du sie in der Liste sofort wiederfindest.\n- **Globale Wegsteine:** Admins oder öffentliche Bauwerke können globale Wegsteine bereitstellen, die für alle Spieler sichtbar sind.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "farmers-delight",
+    "modSlug": "farmers-delight-refabricated",
+    "title": "Farmer's & Chef's Delight",
+    "iconUrl": "https://cdn.modrinth.com/data/7vxePowz/26e8448993e9bda4dba92b6e7a1a13d9c4333138.png",
+    "summary": "Kochen mit Topf & Pfanne, Schneidebrett, neue Feldfrüchte, fruchtbare Erde und Dorfbewohner-Köche",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "farmers-delight-chap-0",
+        "title": "1. Küche, Werkzeuge & Buffs",
+        "content": "## Richtig kochen statt nur Braten\n\n**Farmer's Delight** macht Landwirtschaft und Kochen tiefgehender und lohnt sich besonders für Abenteuer und Bauprojekte.\n\n### Die wichtigsten Küchengeräte\n\n- **Messer (Knives):** Damit schneidest du Zutaten auf dem Schneidebrett und gewinnst **Stroh (Straw)** beim Abbauen von hohem Gras – wichtig für Seile, Kompost und Kochtöpfe.\n- **Schneidebrett (Cutting Board):** Lege Fleisch, Fisch oder Gemüse per Rechtsklick darauf und verarbeite es mit dem Messer weiter.\n- **Herd (Stove):** Dient als Hitzequelle für Topf und Pfanne und brät direkt bis zu 6 Zutaten auf der Oberfläche.\n- **Kochtopf (Cooking Pot):** Auf einen Herd oder ein Lagerfeuer gestellt, kochst du hier bis zu 6 Zutaten zu vollwertigen Gerichten, Suppen und Festmahlen (mit Schüsseln im passenden Fach).\n- **Pfanne (Skillet):** Brät Fleisch und Eier – auf dem Herd oder sogar unterwegs über einem Lagerfeuer.\n\n### Warum sich Kochen lohnt\n\nViele Gerichte geben dir die Effekte **Nourishment** (du verlierst keinen Hunger, solange du nicht heilst) und **Comfort** (langsame natürliche Regeneration selbst bei nicht ganz voller Hungerleiste).",
+        "images": [],
+        "modSlug": "farmers-delight-refabricated",
+        "modName": "Farmer's Delight Refabricated",
+        "modIconUrl": "https://cdn.modrinth.com/data/7vxePowz/26e8448993e9bda4dba92b6e7a1a13d9c4333138.png"
+      },
+      {
+        "id": "farmers-delight-chap-1",
+        "title": "2. Neue Pflanzen & Rich Soil",
+        "content": "## Landwirtschaft auf dem nächsten Level\n\n### Neue Feldfrüchte\n\nBeim Erkunden und in Kisten findest du unter anderem **Tomaten, Kohl, Zwiebeln und Reis** (Reis wächst direkt in flachem Wasser). Mit Seilen (*Rope*) klettern Tomatenpflanzen sogar in die Höhe!\n\n### Fruchtbare Erde (Rich Soil)\n\n1. Crafte **Organischen Kompost (Organic Compost)** (Rezept in **REI**).\n2. Platziere ihn in der Welt (Feuchtigkeit und Pilze/Sonne in der Nähe beschleunigen den Vorgang), bis er zu **Rich Soil** reift.\n3. Auf **Rich Soil Farmland** wachsen Pflanzen schneller, das Feld trocknet auch ohne Wasserquelle nicht aus und wird nicht zertrampelt.",
+        "images": [],
+        "modSlug": "farmers-delight-refabricated",
+        "modName": "Farmer's Delight Refabricated",
+        "modIconUrl": "https://cdn.modrinth.com/data/7vxePowz/26e8448993e9bda4dba92b6e7a1a13d9c4333138.png"
+      },
+      {
+        "id": "farmers-delight-chap-2",
+        "title": "3. Chef's Delight: Dorfbewohner-Köche",
+        "content": "## Dorfbewohner als Koch ansiedeln\n\nDurch **Chef's Delight** gibt es zusätzlich den Dorfbewohner-Beruf **Koch (Chef)**. Platziere einen Kochtopf/Herd als Arbeitsblock in der Nähe eines freien Dorfbewohners – so bekommst du neue Händler, die Kochzutaten und fertige Gerichte handeln.",
+        "images": [],
+        "modSlug": "chefs-delight",
+        "modName": "Chef's Delight - Farmer's Delight Villagers",
+        "modIconUrl": "https://cdn.modrinth.com/data/pvcsfne4/4c31bd820651aaea721c87186a1007a415f1311e_96.webp"
+      }
+    ]
+  },
+  {
+    "id": "better-archeology",
+    "modSlug": "better-archeology",
+    "title": "Better Archeology",
+    "iconUrl": "https://cdn.modrinth.com/data/zCh7omyG/6e077f9529b6789aed7696655d8fd84758e1b54e_96.webp",
+    "summary": "Bessere Pinsel, Ausgrabungen, Tisch der Archäologie und dekorative Fossilien",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "better-archeology-chap-0",
+        "title": "1. Pinsel & Ausgrabungsstätten",
+        "content": "## Die Archäologie wird spannender\n\n**Better Archeology** erweitert die Ausgrabungs-Mechanik von Minecraft um bessere Werkzeuge, neue Fundstellen und besondere Artefakte.\n\n### Bessere Pinsel\n\nNeben dem normalen Kupferpinsel gibt es nun:\n\n- **Eisener Pinsel**: Gräbt spürbar schneller und hält länger.\n- **Diamantener Pinsel**: Sehr schnell und langlebig.\n- **Netheritpinsel**: Der beste und haltbarste Pinsel für große Grabungen.\n\n### Wo wird gegraben?\n\nHalte beim Erkunden der Welt nach neuen Ruinen und Grabungsstätten Ausschau. Neben normalem verdächtigem Sand und Kies triffst du dabei auch auf **Seltsamen Roten Sand**, **Seltsame Erde** und **Fossilreiche Erde** – bürste sie vorsichtig mit einem Pinsel ab, um Fundstücke freizulegen.",
+        "images": []
+      },
+      {
+        "id": "better-archeology-chap-1",
+        "title": "2. Artefakte, Fossilien & Totems",
+        "content": "## Fundstücke untersuchen und nutzen\n\n### Tisch der Archäologie & Artefakte\n\n- Wenn du **Artefaktscherben** sammelst, kannst du sie zu einem **Unidentifizierten Artefakt** zusammensetzen.\n- Am **Tisch der Archäologie** untersuchst du es mithilfe eines Pinsels und erhältst ein **Identifiziertes Artefakt** – damit schaltest du besondere Effekte und Verzauberungen frei.\n\n### Fossilien zusammensetzen\n\nAusgrabungen liefern dir auch verschiedene **Fossil-Teile** (z. B. Schädel und Körper). Stellst du die passenden Teile gemeinsam als komplettes Fossil auf, entstehen beeindruckende Ausstellungsstücke für deine Basis – und einige davon bringen sogar nützliche Umgebungseffekte mit (wir verraten nicht alle – lies einfach die Tooltips der gefundenen Teile!).\n\n### Totems\n\nMit etwas Glück entdeckst du außerdem besondere **Totems**, etwa das *Totem des Wachstums* (lässt Pflanzen in der Nähe schneller wachsen) oder das *Totem des Leuchtens*.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "pw-splinecart",
+    "modSlug": "pw_splinecart",
+    "title": "Splinecart (Kurven-Bahnen)",
+    "iconUrl": "https://cdn.modrinth.com/data/8k5WFoGm/3b2d8e3bf6bef7c2f42d34324e61f9469e2065af_96.webp",
+    "summary": "Geschwungene Schienen, Kurvenneigung, Steigungen und Achterbahnen für Loren",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "pw-splinecart-chap-0",
+        "title": "1. Geschwungene Strecken bauen",
+        "content": "## Schluss mit eckigen Kurven!\n\nMit **Splinecart** baust du frei geschwungene Lore-Strecken mit flüssigen Kurven, Neigungen, Boden-, Wand- und sogar Deckenabschnitten – perfekt für realistische Bahnstrecken und Achterbahnen.\n\n### Erste Strecke verbinden\n\n1. Platziere **Track Ties** (normale, *Wood Track Ties* oder *Steel Track Ties*) als Stützpunkte in beliebiger Höhe und Richtung.\n   - Schaue beim Platzieren nach unten für Boden-Schwellen, nach vorn für Wand-Schwellen oder nach oben für Decken-Schwellen.\n   - Per Interaktion (Rechtsklick mit leerer Hand) drehst du die Schwelle in den gewünschten Winkel bzw. die Kurvenneigung.\n2. Wähle das Item **Track** (Schiene), klicke die erste Schwelle an und danach die zweite – schon entsteht eine nahtlose, geschwungene Strecke!\n3. Über die angezeigte Tastenkombination im HUD kannst du das **Tie Smoothing** (Abrundung) umschalten.\n\n> Tipp: Falls dir beim Fahren über Loopings oder starke Steigungen schwindelig wird, kannst du in den Client-Einstellungen von Splinecart die Kamera-Rotation (`rotate_camera`) deaktivieren.",
+        "images": []
+      },
+      {
+        "id": "pw-splinecart-chap-1",
+        "title": "2. Spezial-Schienen & Weichen",
+        "content": "## Kettenlifte, Booster und Weichen\n\nNeben normalen Gleisen bietet Splinecart zwei wichtige Spezial-Varianten:\n\n- **Chain Drive Track (Kettenlift):** Zieht Loren zuverlässig auch steile Anstiege hoch – ideal für den ersten großen Aufstieg einer Achterbahn.\n- **Magnetic Track (Magnetschiene):**\n  - Mit **Redstone-Signal**: Beschleunigt Loren kräftig nach vorn.\n  - Ohne **Redstone-Signal**: Bremst und stoppt Loren sauber wie eine Haltestelle.\n\n### Weichen bauen\n\nAlle **Track Ties** unterstützen 2-Wege-Weichen! Verbindest du eine Schwelle mit zwei abzweigenden Zielen, steuert ein **Redstone-Signal** an der Schwelle, in welche Richtung die Lore fährt.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "moving-elevators",
+    "modSlug": "moving-elevators",
+    "title": "Moving Elevators (Fahrstühle)",
+    "iconUrl": "https://cdn.modrinth.com/data/9KZOe6HD/3707f0a10db9ac73db36bbaa1fc9bfc4b2df206f_96.webp",
+    "summary": "Stufenlose Aufzüge bis 11×11 Blöcke, Etagen-Displays, Fernbedienung und Tarnung",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "moving-elevators-chap-0",
+        "title": "1. Aufzug bauen & anpassen",
+        "content": "## Stufenlose Fahrstühle für jedes Gebäude\n\nMit **Moving Elevators** baust du echte, animierte Plattform-Aufzüge über beliebig viele Etagen.\n\n### So baust du deinen Aufzug\n\n1. Platziere auf jeder gewünschten Etage eine **Aufzugssteuerung** exakt senkrecht übereinander (gleiche X- und Z-Koordinate).\n2. Baue davor die eigentliche Aufzugsplattform in der passenden Größe (z. B. 3×3 Blöcke; maximal bis **11×11** möglich).\n3. Öffne die Aufzugssteuerung (Umschalt + Rechtsklick oder Button im Block-Menü), um **Plattformgröße**, **Geschwindigkeit** und einen **Stocknamen** (z. B. *Keller*, *Erdgeschoss*, *Dach*) festzulegen.\n4. Rechtsklick auf die oberen oder unteren Pfeile an der Vorderseite des Blocks fährt den Aufzug auf die gewünschte Etage.\n\n### Extras: Anzeige, Fernbedienung & Tarnung\n\n- **Aufzugsanzeige:** Zeigt die Etagen und aktuelle Position groß an.\n- **Externe Aufzugssteuerung / Fernbedienung:** Verbinde sie per Rechtsklick mit einer Aufzugssteuerung, um den Aufzug aus der Nähe oder über externe Knöpfe zu rufen.\n- **Tarnung:** Viele Blöcke des Aufzugs lassen sich optisch mit dem Aussehen fast jedes beliebigen Baublocks tarnen, sodass er perfekt in dein Gebäude passt.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "effortless-building",
+    "modSlug": "effortless-building",
+    "title": "Effortless Building (Bautools)",
+    "iconUrl": "https://cdn.modrinth.com/data/DYtfQEYj/b603078cd4d70db57569070826f466cd7540fd56_96.webp",
+    "summary": "Schneller bauen mit Linien, Wänden, Kreisen, Spiegel-Symmetrie und Rückgängig-Funktion",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685412,
+    "chapters": [
+      {
+        "id": "effortless-building-chap-0",
+        "title": "1. Baumodi, Symmetrie & Werkzeuge",
+        "content": "## Große Bauwerke deutlich entspannter errichten\n\n**Effortless Building** unterstützt dich beim Bauen mit praktischen Formen, Spiegelachsen und einer Rückgängig-Funktion – funktioniert natürlich auch im Überlebensmodus mit den Blöcken aus deinem Inventar.\n\n### Steuerung & Radialmenü\n\n- Öffne das **Radialmenü** über die festgelegte Taste (schau am besten direkt unter *Optionen → Steuerung → Tastenbelegung → Effortless Building* nach, welche Taste bei dir belegt ist, und belege dort bei Bedarf auch *Rückgängig* / *Wiederholen* und *Modifikator-Einstellungen*).\n- Über das Radialmenü wechselst du blitzschnell zwischen **Einzeln** (größere Reichweite), **Linie**, **Wand**, **Boden**, **Diagonale Linie/Wand**, **Schräger Boden**, **Würfel**, **Kreis**, **Zylinder**, **Kugel**, **Pyramide**, **Kegel** und **Kuppel**.\n- Um wieder ganz normal zu bauen, wähle im Radialmenü einfach **Deaktiviert**.\n\n### Symmetrie, Zufalls-Werkzeug & Undo\n\n- **Spiegeln & Array (Modifikator-Einstellungen):** Setze einen Spiegelpunkt in die Mitte deines Bauwerks – alles, was du auf einer Seite baust, wird in Echtzeit auf der anderen Seite mitgebaut!\n- **Zufallsgenerator-Werkzeug:** Befülle es per *Umschalt + Rechtsklick* mit verschiedenen Blöcken (z. B. Stein, Bruchstein, bemooster Bruchstein) und stelle die Wahrscheinlichkeiten ein, um lebendige Wände oder Wege zu platzieren.\n- **Rückgängig / Wiederholen:** Falsch platziert? Mit der Rückgängig-Taste machst du den letzten Bauzug komplett rückgängig.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "deko-und-architektur",
+    "modSlug": "macaws-furniture",
+    "title": "Deko, Möbel & Architektur",
+    "iconUrl": "https://cdn.modrinth.com/data/dtWC90iB/2d2fdc39e9ab4c1cc56c6ce2785b6d60343bb86d_96.webp",
+    "summary": "Macaw's Bauelemente, Rechiseled-Meißel, Blockus, Beautify, Items Displayed, Armor Statues und dPDecorations",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "deko-und-architektur-chap-0",
+        "title": "1. Macaw's Furniture (Möbel)",
+        "content": "## Möbel für deine Einrichtung\n\n**Macaw's Furniture** ergänzt Tische, Stühle, Sessel, Sofas, Schränke, Regale, Nachttische, Schreibtische und Theken in allen Holzarten – alle Rezepte findest du direkt in **REI**.",
+        "images": [],
+        "modSlug": "macaws-furniture",
+        "modName": "Macaw's Furniture",
+        "modIconUrl": "https://cdn.modrinth.com/data/dtWC90iB/2d2fdc39e9ab4c1cc56c6ce2785b6d60343bb86d_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-1",
+        "title": "2. Macaw's Roofs (Dächer & Dachrinnen)",
+        "content": "## Echte Schrägdächer\n\nMit **Macaw's Roofs** baust du schräge Dächer, Steildächer, Giebel, Firste und Dachrinnen aus Holz, Stein, Ziegeln und vielen weiteren Materialien.",
+        "images": [],
+        "modSlug": "macaws-roofs",
+        "modName": "Macaw's Roofs",
+        "modIconUrl": "https://cdn.modrinth.com/data/B8jaH3P1/e6652e3ddfe1cc21188c7bf354a4570292791864_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-2",
+        "title": "3. Macaw's Windows (Fenster & Fensterläden)",
+        "content": "## Fenster, Jalousien & Fensterbänke\n\n**Macaw's Windows** bietet öffenbare Fenster, gotische und moderne Rahmen, Fensterläden sowie passende Fensterbänke.",
+        "images": [],
+        "modSlug": "macaws-windows",
+        "modName": "Macaw's Windows",
+        "modIconUrl": "https://cdn.modrinth.com/data/C7I0BCni/7eb5e7816f887154e69a4001bee5bcc143242b32_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-3",
+        "title": "4. Macaw's Doors (Türen)",
+        "content": "## Vielfältige Türdesigns\n\n**Macaw's Doors** fügt dutzende neue Türen aus Holz, Metall und Glas hinzu – von rustikalen Scheunentüren bis zu modernen Glastüren und Schiebetüren.",
+        "images": [],
+        "modSlug": "macaws-doors",
+        "modName": "Macaw's Doors",
+        "modIconUrl": "https://cdn.modrinth.com/data/kNxa8z3e/ced8fa00264400cbe06d622b92a6d1106cedc65d_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-4",
+        "title": "5. Macaw's Trapdoors (Falltüren)",
+        "content": "## Dekorative Falltüren\n\nMit **Macaw's Trapdoors** erhältst du passende Falltüren in vielen Stilen (Lamellen, Gitter, Glas, massiv) passend zu den Türen und Fenstern.",
+        "images": [],
+        "modSlug": "macaws-trapdoors",
+        "modName": "Macaw's Trapdoors",
+        "modIconUrl": "https://cdn.modrinth.com/data/n2fvCDlM/e764bf33a0a9d94fd33af84a63d8a47da7c85561_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-5",
+        "title": "6. Macaw's Bridges (Brücken)",
+        "content": "## Hänge- und Steinbrücken\n\n**Macaw's Bridges** liefert fertige Holz-, Seil-, Eisen- und Steinbrücken inklusive Geländern und Brückentreppen für Flüsse, Schluchten und Parks.",
+        "images": [],
+        "modSlug": "macaws-bridges",
+        "modName": "Macaw's Bridges",
+        "modIconUrl": "https://cdn.modrinth.com/data/GURcjz8O/5cd0895fdcde03f1d970ef910dd9287fb881bdc6_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-6",
+        "title": "7. Macaw's Fences and Walls (Zäune & Mauern)",
+        "content": "## Zäune, Mauern & Tore\n\nMit **Macaw's Fences and Walls** baust du Lattenzäune, Hecken, moderne Steinmauern, Eisengitter und passende Gartentore.",
+        "images": [],
+        "modSlug": "macaws-fences-and-walls",
+        "modName": "Macaw's Fences and Walls",
+        "modIconUrl": "https://cdn.modrinth.com/data/GmwLse2I/ebe4d2375e0a402e5587665ba9da5eb50f37422a_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-7",
+        "title": "8. Macaw's Paths and Pavings (Wege & Pflaster)",
+        "content": "## Garten- und Gehwege\n\n**Macaw's Paths and Pavings** ergänzt flache Trittsteine, Kopfsteinpflaster-Platten und dekorative Holzstege für Wege und Plätze.",
+        "images": [],
+        "modSlug": "macaws-paths-and-pavings",
+        "modName": "Macaw's Paths and Pavings",
+        "modIconUrl": "https://cdn.modrinth.com/data/VRLhWB91/4564a530eaf62d3704796e407f700dc1f1fc22f8_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-8",
+        "title": "9. Macaw's Stairs (Treppen & Geländer)",
+        "content": "## Neue Treppenformen\n\n**Macaw's Stairs** erweitert das Spiel um offene Treppen, Balkon- und Treppengeländer sowie kompakte Stufen-Varianten.",
+        "images": [],
+        "modSlug": "macaws-stairs",
+        "modName": "Macaw's Stairs",
+        "modIconUrl": "https://cdn.modrinth.com/data/iP3wH1ha/7760df8839c395ee42099387cd9cb0fe34b2626e_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-9",
+        "title": "10. Macaw's Lights and Lamps (Lampen & Laternen)",
+        "content": "## Innen- und Außenbeleuchtung\n\n**Macaw's Lights and Lamps** bringt Stehlampen, Tischlampen, Straßenlaternen, Fackelhalter und Deckenleuchten in vielen Farben und Materialien.",
+        "images": [],
+        "modSlug": "macaws-lights-and-lamps",
+        "modName": "Macaw's Lights and Lamps",
+        "modIconUrl": "https://cdn.modrinth.com/data/w4an97C2/23b3786d03ab6ed8b8df056d1123f20129175b6b_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-10",
+        "title": "11. Macaw's Paintings (Gemälde)",
+        "content": "## Neue Bilder für die Wand\n\n**Macaw's Paintings** fügt eine große Sammlung neuer Gemälde und Rahmengrößen für deine Wände hinzu.",
+        "images": [],
+        "modSlug": "macaws-paintings",
+        "modName": "Macaw's Paintings",
+        "modIconUrl": "https://cdn.modrinth.com/data/okE6QVAY/c3899cf3bd5b780839e98257492a6b68372eca3d_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-11",
+        "title": "12. Macaw's Holidays (Feiertagsdeko)",
+        "content": "## Saisonale Dekoration\n\nMit **Macaw's Holidays** dekorierst du dein Haus passend zur Jahreszeit – z. B. mit Lichterketten, Kränzen, Geschenken, Kürbissen oder Festtagsschmuck.",
+        "images": [],
+        "modSlug": "macaws-holidays",
+        "modName": "Macaw's Holidays",
+        "modIconUrl": "https://cdn.modrinth.com/data/rH20L2Lp/b6075bf7698016577b1329d4b048462ff6f9b0d3_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-12",
+        "title": "13. Rechiseled (Deko-Meißel)",
+        "content": "## Hunderte Muster und verbundene Texturen\n\n1. Crafte einen **Meißel (Chisel)** aus Rechiseled.\n2. Öffne ihn per Rechtsklick und lege einen normalen Baublock hinein (z. B. Stein, Eichenbretter, Kupfer, Quarz).\n3. Wähle links dein Wunschmuster – viele Blöcke besitzen sogar **verbundene Texturen**, sodass große Flächen oder Böden nahtlos aussehen.",
+        "images": [],
+        "modSlug": "rechiseled",
+        "modName": "Rechiseled",
+        "modIconUrl": "https://cdn.modrinth.com/data/B0g2vT6l/b3d1c0f2ed2ec55eed1d6cd59c3ceb8f23b6eba3_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-13",
+        "title": "14. Blockus (Baublock-Varianten)",
+        "content": "## Stimmige Baublöcke im Vanilla-Stil\n\n**Blockus** ergänzt das Spiel um hunderte neue Baublock-Varianten (polierte Steine, Kacheln, Ziegel, Parkett, Neonblöcke, Deko-Fässer und mehr). Suche in **REI** einfach nach `@blockus` oder einem Materialnamen.",
+        "images": [],
+        "modSlug": "blockus",
+        "modName": "Blockus",
+        "modIconUrl": "https://cdn.modrinth.com/data/zFiY2Go0/622cafa80fce8b523a4b59d123ab5c8a61b4c2f8.png"
+      },
+      {
+        "id": "deko-und-architektur-chap-14",
+        "title": "15. Beautify (Hängetöpfe, Jalousien & Regale)",
+        "content": "## Liebevolle Raumdetails\n\n**Beautify: Refabricated** bringt Hängetöpfe, Holzjalousien (per Rechtsklick öffnen/schließen), Steh-Bilderrahmen, Kerzenhalter, Regale und Gartenbeete ins Spiel.",
+        "images": [],
+        "modSlug": "beautify-refabricated",
+        "modName": "Beautify: Refabricated",
+        "modIconUrl": "https://cdn.modrinth.com/data/DhSSvaxs/c13d3f6a8ea281ecea904e10daa7d4de7147c22c.png"
+      },
+      {
+        "id": "deko-und-architektur-chap-15",
+        "title": "16. Items Displayed (3D-Items platzieren)",
+        "content": "## Werkzeuge & Schätze in 3D ausstellen\n\nMit **Items Displayed** platzierst du Items (Werkzeuge, Schwerter, Schilde, Juwelen, Tränke und vieles mehr) mit **Umschalt + Rechtsklick** als echte **3D-Objekte** auf Tischen, Theken oder an Wänden! In **REI** siehst du, welche Items sich aufstellen lassen, und es gibt eigene Vitrinen und Sockel dazu.",
+        "images": [],
+        "modSlug": "items-displayed",
+        "modName": "Items Displayed [Fabric]",
+        "modIconUrl": "https://cdn.modrinth.com/data/Guh4HXen/4e0b7b16f5b60457717af63acbf4e3cfd91e41fc_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-16",
+        "title": "17. Armor Statues (Rüstungsständer posieren)",
+        "content": "## Rüstungsständer frei anpassen\n\n**Armor Statues** ermöglicht es dir, **Rüstungsständer** detailliert zu posieren (Arme, Beine, Kopf, Körperneigung), Arme zu aktivieren, sie exakt an Wänden oder Werkzeugregalen auszurichten und sie zu sperren, damit nichts versehentlich verstellt wird.",
+        "images": [],
+        "modSlug": "armor-statues",
+        "modName": "Armor Statues",
+        "modIconUrl": "https://cdn.modrinth.com/data/bbGCtEvb/005eb8a0a3b751e6a595757743a7032353776f44_96.webp"
+      },
+      {
+        "id": "deko-und-architektur-chap-17",
+        "title": "18. dPDecorations (Seile, Ketten & Lichterketten)",
+        "content": "## Seile, Ketten und Laternen zwischen zwei Punkten\n\nMit **dPDecorations** spannst du frei schwebende **Seile** und **Ketten** zwischen beliebigen Blöcken – ideal für Girlanden, Wäscheleinen, Absperrungen oder Lichterketten mit hängenden Laternen.\n\n### 1. Der Seiltisch\n\nStelle zuerst einen **Seiltisch** her (**2 Eisenketten** oben, **2 beliebige Bretter** unten). Alle Einstellungen legst du **nur am Seiltisch** fest, nicht später am Haken.\n\n### 2. Seilrolle erstellen oder bearbeiten\n\nPer Rechtsklick auf den Seiltisch öffnet sich ein Schritt-für-Schritt-Assistent (du kannst dort neue Rollen herstellen, mehrere auf einmal fertigen, kopieren oder eine bestehende Seilrolle im Feld *Rolle* bearbeiten):\n\n- **Seilstil:** *Kette* oder *Seil*.\n- **Dekoration:** *Keine* oder eine *hängende Laterne* (auch Laternen aus anderen Mods funktionieren; gewachste Varianten zählen gleich).\n- **Dichte:** *Dicht*, *Normal* oder *Locker*.\n- **Durchhängung:** *Gerade*, *Straff*, *Normal* oder *Stark*.\n- **Kollision:** *Durchlässig* (man läuft hindurch) oder *Fest* (wirkt als Absperrung).\n\n### 3. Spannen, Verzweigen & Entfernen\n\n- **Spannen:** Nimm die **Seilrolle** in die Hand, mache einen **Rechtsklick** auf den ersten Ankerblock und danach einen **Rechtsklick** auf den zweiten Ankerblock.\n- **Abbrechen:** **Umschalt + Rechtsklick** bricht ab, solange nur der erste Anker gesetzt ist (zu weites Entfernen setzt den ersten Anker ebenfalls zurück).\n- **Verzweigungen:** Ein Rechtsklick mit der Seilrolle **auf einen vorhandenen Haken** hängt ein weiteres Seil daran an.\n- **Entfernen:** Schlage einen der **Haken** (nicht das Seil), um ihn samt Seil zu entfernen.\n- **Grenzen:** Die Strecke muss mindestens **4 Blöcke** lang sein und darf die Server-Maximallänge (meist **32 Blöcke**) nicht überschreiten.\n\n### Gestaltungsideen\n\n- **Lichterkette:** Stil *Kette*, Dekoration *Laterne*, Dichte *Dicht*, Durchhang *Normal*.\n- **Wäscheleine:** Stil *Seil*, keine Dekoration, Durchhang *Gerade*, Kollision *Durchlässig*.\n- **Absperrung:** Stil *Kette*, Kollision *Fest*.",
+        "images": [],
+        "modSlug": "custom-dpdecorations",
+        "modName": "dPDecorations",
+        "modIconUrl": ""
+      }
+    ]
+  },
+  {
+    "id": "seasons-guide",
+    "modSlug": "serene-seasons",
+    "title": "Jahreszeiten (Serene Seasons)",
+    "iconUrl": "https://cdn.modrinth.com/data/e0bNACJD/f8b292ea53e0a0ea908570defddc48673d16d7d6.png",
+    "summary": "Wechselnde Jahreszeiten, veränderte Natur, saisonales Wachstum und Gewächshäuser",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "seasons-guide-chap-0",
+        "title": "1. Der Jahreszeiten-Zyklus",
+        "content": "## Frühling, Sommer, Herbst und Winter\n\nMit **Serene Seasons** durchläuft die Welt alle vier Jahreszeiten (jeweils unterteilt in Früh-, Mittel- und Spätphase):\n\n- **Laub & Gras:** Färben sich im Herbst bunt und wirken im Winter kühl und karg.\n- **Wetter:** Im Winter fällt in gemäßigten Biomen echter **Schnee** statt Regen – im Frühling schmilzt er wieder.\n- **Aktuelle Jahreszeit prüfen:** Crafte einen **Jahreszeiten-Kalender (Season Calendar)** oder nutze die **Jahreszeit-Tafel** aus **dPExtras**, um immer genau zu wissen, welche Jahreszeit gerade herrscht.",
+        "images": []
+      },
+      {
+        "id": "seasons-guide-chap-1",
+        "title": "2. Ernte & Gewächshäuser",
+        "content": "## Was wächst wann?\n\nNicht jede Nutzpflanze gedeiht zu jeder Jahreszeit gleich schnell – im **Tooltip deiner Samen und Setzlinge** steht genau, für welche Jahreszeiten sie geeignet sind.\n\n### Das ganze Jahr über ernten: Gewächshausglas\n\nWenn du auch im Winter frisches Gemüse anbauen möchtest:\n\n1. Crafte **Gewächshausglas (Greenhouse Glass)** (Rezept in **REI**).\n2. Baue damit ein Glasdach direkt über deine Felder (das Gewächshausglas muss Kontakt zum offenen Himmel darüber haben und deckt darunterliegende Pflanzen ab).\n3. Alle Pflanzen direkt unter dem Gewächshausglas wachsen **das ganze Jahr über** – unabhängig von der aktuellen Jahreszeit!",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "welt-und-dimensionen",
+    "modSlug": "terralith",
+    "title": "Welt & Dimensionen (Spoilerfrei)",
+    "iconUrl": "https://cdn.modrinth.com/data/8oi3bsk5/1959d924a1088944bbf07a06ba523726112d7e7a_96.webp",
+    "summary": "Überarbeitete Oberwelt, fließende Flüsse, neue Bauwerke sowie neugestalteter Nether & End – ohne Spoiler",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "welt-und-dimensionen-chap-0",
+        "title": "1. Terralith (Biome & Landschaften)",
+        "content": "## Dutzende neue Biome im Vanilla-Stil\n\n**Terralith** erweitert die Oberwelt um viele abwechslungsreiche Biome, Schluchten, Vulkanlandschaften und bunte Wälder – komplett aus Vanilla-Blöcken gebaut, ohne dir hier einzelne Geheimnisse vorwegzunehmen.",
+        "images": [],
+        "modSlug": "terralith",
+        "modName": "Terralith",
+        "modIconUrl": "https://cdn.modrinth.com/data/8oi3bsk5/1959d924a1088944bbf07a06ba523726112d7e7a_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-1",
+        "title": "2. Tectonic (Gebirge & Täler)",
+        "content": "## Monumentale Höhen und Täler\n\n**Tectonic** formt die Kontinente großräumiger: beeindruckende Gebirgsketten, weite Ebenen, tiefe Flusstäler und steile Küstenklippen laden zum Erkunden und Bauen ein.",
+        "images": [],
+        "modSlug": "tectonic",
+        "modName": "Tectonic",
+        "modIconUrl": "https://cdn.modrinth.com/data/lWDHr9jE/d8b3413f797479dcc0d8764756613e449a358a2e_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-2",
+        "title": "3. Streams Reflowing (Fließende Flüsse)",
+        "content": "## Dynamische Flussläufe\n\n**Streams Reflowing** lässt Flüsse mit echter Strömung und Höhenunterschieden durch die Welt fließen – inklusive kleiner Stromschnellen und realistischer Mündungen.",
+        "images": [],
+        "modSlug": "streams-reflowing",
+        "modName": "Streams Reflowing",
+        "modIconUrl": "https://cdn.modrinth.com/data/oLS8HdJ1/0486c1c7025e0fe7d82a2f2219bb735227f66089.png"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-3",
+        "title": "4. Towns and Towers (Städte & Türme)",
+        "content": "## Größere Dörfer & neue Türme\n\n**Towns and Towers** überarbeitet bestehende Dörfer und ergänzt viele neue Dorf-Stile und markante Türme passend zum jeweiligen Biom.",
+        "images": [],
+        "modSlug": "towns-and-towers",
+        "modName": "Towns and Towers",
+        "modIconUrl": "https://cdn.modrinth.com/data/DjLobEOy/f7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-4",
+        "title": "5. Dungeons and Taverns (Ruinen & Tavernen)",
+        "content": "## Neue Orte zum Entdecken\n\n**Dungeons and Taverns** fügt über die gesamte Oberwelt und andere Bereiche neue Bauwerke wie Tavernen, Lager und überarbeitete klassische Strukturen (Tempel, Festungen, Außenposten) hinzu – die Details entdeckst du am besten selbst.",
+        "images": [],
+        "modSlug": "dungeons-and-taverns",
+        "modName": "Dungeons and Taverns",
+        "modIconUrl": "https://cdn.modrinth.com/data/tpehi7ww/429ba22d212868940cdd82465df949ac51c9791e_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-5",
+        "title": "6. Structory (Landschafts-Ruinen)",
+        "content": "## Kleine Bauwerke unterwegs\n\n**Structory** streut stimmige kleinere Ruinen, Lagerplätze, Hütten und alte Überreste in die Landschaft, die sich natürlich in jedes Biom einfügen.",
+        "images": [],
+        "modSlug": "structory",
+        "modName": "Structory",
+        "modIconUrl": "https://cdn.modrinth.com/data/aKCwCJlY/81c79a9d58c605ad79c4a8da15c865902bec8d42_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-6",
+        "title": "7. Structory: Towers (Aussichtstürme)",
+        "content": "## Türme in vielen Biomen\n\n**Structory: Towers** ergänzt verschiedene Türme und Ruinentürme in der Oberwelt, die schon von Weitem als Orientierungspunkt dienen.",
+        "images": [],
+        "modSlug": "structory-towers",
+        "modName": "Structory: Towers",
+        "modIconUrl": "https://cdn.modrinth.com/data/j3FONRYr/e7d6877a7b7a03680383fd1a1fdd3496604e372a_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-7",
+        "title": "8. Explorify (Weitere Bauwerke)",
+        "content": "## Noch mehr Abwechslung beim Erkunden\n\n**Explorify** fügt weitere kleine und mittelgroße Strukturen in unterschiedlichen Biomen hinzu, sodass beim Reisen immer wieder Neues auftaucht.",
+        "images": [],
+        "modSlug": "explorify",
+        "modName": "Explorify",
+        "modIconUrl": "https://cdn.modrinth.com/data/HSfsxuTo/e036a417f857abd937326db5c131296ad88bad5b_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-8",
+        "title": "9. Repurposed Structures (Biom-Varianten)",
+        "content": "## Bekannte Strukturen im neuen Gewand\n\n**Repurposed Structures** passt bekannte Vanilla-Strukturen an verschiedene Biome und Dimensionen an – entdecke bekannte Bauformen an unerwarteten Orten.",
+        "images": [],
+        "modSlug": "repurposed-structures-fabric",
+        "modName": "Repurposed Structures - Fabric",
+        "modIconUrl": "https://cdn.modrinth.com/data/muf0XoRe/icon.png"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-9",
+        "title": "10. Epic Structures: Dungeons (Große Anlagen)",
+        "content": "## Ausgedehnte Anlagen\n\n**Epic Structures: Dungeons** ergänzt besonders große, mehrteilige Anlagen zum Erkunden. Bereite dich vor langen Expeditionen am besten gut mit Vorräten und Wegsteinen vor.",
+        "images": [],
+        "modSlug": "epic-structures-dungeons",
+        "modName": "Epic Structures: Dungeons",
+        "modIconUrl": "https://cdn.modrinth.com/data/t0YT91nL/3638ec2bd51db3dc9f25337d7c4ebd6131da5e30_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-10",
+        "title": "11. Roguelike Dungeons (Unterirdische Gewölbe)",
+        "content": "## Tiefe Gewölbe unter der Oberfläche\n\n**Roguelike Dungeons** generiert mehrstöckige unterirdische Gewölbe unter markanten Eingangsbauwerken an der Oberfläche – was genau dich unten erwartet, bleibt spoilerfrei.",
+        "images": [],
+        "modSlug": "roguelikedungeons",
+        "modName": "Roguelike Dungeons",
+        "modIconUrl": "https://cdn.modrinth.com/data/MFpvbNGE/4791d0bc4bedb4842761dba0a48751c3cbe2302d_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-11",
+        "title": "12. BetterNether (Neuer Nether)",
+        "content": "## Eine vielseitige Unterwelt\n\n**BetterNether** verwandelt den Nether in eine abwechslungsreiche Welt mit vielen neuen Biomen, Baum- und Pilzarten, eigenen Bauhölzern, Pflanzen sowie neuen Werkzeugen und Materialien (z. B. *Cincinnasite*). Schau neue Materialien am besten direkt in **REI** nach.",
+        "images": [],
+        "modSlug": "betternether",
+        "modName": "BetterNether",
+        "modIconUrl": "https://cdn.modrinth.com/data/MpzVLzy5/82b6331f54a6ba1cdc8124fc79395df18421efca_96.webp"
+      },
+      {
+        "id": "welt-und-dimensionen-chap-12",
+        "title": "13. BetterEnd (Neues End)",
+        "content": "## Farbenfrohe Biome und neue Werkstationen\n\n**BetterEnd** macht das End zu einer vielfältigen Dimension mit leuchtenden Biomen, neuen Holzarten, Erzen und eigenen Werkstationen (wie dem Infusions-Ritual). Neue Fundstücke prüfst du am besten mit **`R`** / **`U`** in **REI**.",
+        "images": [],
+        "modSlug": "betterend",
+        "modName": "BetterEnd",
+        "modIconUrl": "https://cdn.modrinth.com/data/gc8OEnCC/3afe2f097e9deff31158da380647fdc47131756f_96.webp"
+      }
+    ]
+  },
+  {
+    "id": "gameplay-anpassungen",
+    "modSlug": "gameplay-anpassungen",
+    "title": "Gameplay-Anpassungen & Komfort",
+    "iconUrl": "",
+    "summary": "Alle kleineren Anpassungen, Komfort-Funktionen, QoL-Tweaks, Tasten und Effekte",
+    "createdAt": 1796266281667,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "gameplay-anpassungen-chap-0",
+        "title": "Tod: Gravestones (Grabsteine)",
+        "content": "## Sichere Aufbewahrung beim Tod\n\n- Wenn du stirbst, entsteht an deinem Todesort ein **Grabstein**, der deine **Items und deine Erfahrung (EP)** sicher aufbewahrt.\n- Deine Todeskoordinaten werden dir angezeigt, damit du dein Grab leicht wiederfindest.\n- **Schutz:** Auf unserem Server kann standardmäßig **nur der Besitzer** sein eigenes Grab öffnen und einsammeln.\n- Grabsteine zeigen den Kopf des Spielers und lassen sich bei Bedarf auch als Deko beschriften.",
+        "images": [],
+        "modSlug": "pneumono_gravestones",
+        "modName": "Gravestones",
+        "modIconUrl": "https://cdn.modrinth.com/data/Heh3BbSv/e10b4d60fb1d7eb24044b8c40f0eec4346e5894a_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-1",
+        "title": "Leben: Heart Crystals (Extra-Herzen)",
+        "content": "## Dauerhaft mehr Lebenspunkte\n\n- Im Untergrund findest du **Herzkristall-Staub (Heart Crystal Dust)** und **Splitter (Heart Crystal Shard)**.\n- Verarbeite Staub → Splitter → **Heart Crystal** (genaue Rezepte in **REI**).\n- Durch das Konsumieren eines Heart Crystals erhöhst du **dauerhaft deine maximalen Lebenspunkte** bis zum Server-Limit!",
+        "images": [],
+        "modSlug": "heart-crystals",
+        "modName": "Heart Crystals",
+        "modIconUrl": "https://cdn.modrinth.com/data/L49lo4m9/b8989241efc106ae51ba24dcc4bfd0fe9d3abda3.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-2",
+        "title": "Tod: Forgiving Void (Rettung aus dem Nichts)",
+        "content": "## Sturz ins Void im End\n\nFällst du im End ins Leere (Void), bedeutet das nicht sofort den sicheren Verlust: **Forgiving Void** lässt dich stattdessen von oben wieder über der Inselwelt herunterfallen (mit Fallschirm- oder Gleiter-Rettung bzw. mit entsprechendem Risiko beim Aufprall).",
+        "images": [],
+        "modSlug": "forgiving-void",
+        "modName": "Forgiving Void",
+        "modIconUrl": "https://cdn.modrinth.com/data/1vkzEZjE/88c61d4ff202fafa3de8feeee7ea2dcf9c8b521a_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-3",
+        "title": "Heilung: Healing Campfire (Lagerfeuer-Regeneration)",
+        "content": "## Erholen am Lagerfeuer\n\nEin brennendes **Lagerfeuer** spendet mit **Healing Campfire** in seiner Nähe sanfte **Regeneration** – praktisch für kurze Pausen bei Ausflügen oder am Lagerplatz.",
+        "images": [],
+        "modSlug": "healing-campfire",
+        "modName": "Healing Campfire",
+        "modIconUrl": "https://cdn.modrinth.com/data/kOuPUitF/b85e2aa910202cffc6a5b9569dbd578480decad8_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-4",
+        "title": "Erfahrung: Bottle Your XP (EP abfüllen)",
+        "content": "## Erfahrungsfläschchen selbst herstellen\n\nMit **Bottle Your XP** füllst du deine eigene Erfahrung in leere Glasflaschen ab und erzeugst daraus Erfahrungsfläschchen, um EP sicher aufzubewahren oder mit anderen Spielern zu teilen (Rezept/Anwendung in **REI** oder per Rechtsklick mit leerer Flasche).",
+        "images": [],
+        "modSlug": "bottle-your-xp",
+        "modName": "Bottle Your Xp",
+        "modIconUrl": "https://cdn.modrinth.com/data/bG2afBot/2d76f4be03173eb4b3761e2da4c0e6456d8ad239_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-5",
+        "title": "Bewegung: Reliable Gliders (Hängegleiter)",
+        "content": "## Früher Gleitflug vor der Elytra\n\n- Schon lange bevor du eine Elytra findest, kannst du dir einen **Glider** craften.\n- Hältst du ihn im freien Fall in der Hand (oder nutzt ihn per Rechtsklick), gleitest du sanft und sicher zu Boden.\n- **Tipp:** Über brennenden **Lagerfeuern** entsteht Thermik – fliegst du darüber, gibt dir der Aufwind wieder Höhe!",
+        "images": [],
+        "modSlug": "reliable-gliders",
+        "modName": "Reliable Gliders",
+        "modIconUrl": "https://cdn.modrinth.com/data/pVIWsXir/5bd0978079f226fe04e6e6ed92daa3f8de503d62.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-6",
+        "title": "Bewegung: Easy Elytra Takeoff (Leichtes Abheben)",
+        "content": "## Direkt aus dem Stand starten\n\nMit **Easy Elytra Takeoff** musst du zum Starten mit der Elytra nicht mehr von hohen Klippen springen: Halte einfach eine Feuerwerksrakete in der Hand und zünde sie beim Springen vom Boden aus.",
+        "images": [],
+        "modSlug": "easy-elytra-takeoff",
+        "modName": "Easy Elytra Takeoff",
+        "modIconUrl": "https://cdn.modrinth.com/data/3hqwGCUB/fbcd6cd4822316ee5530687729ec8969dca409e0_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-7",
+        "title": "Bewegung: Dismount Entity (Reittiere absetzen)",
+        "content": "## Tiere aus Booten oder Loren holen\n\n**Dismount Entity** erlaubt es dir, Mobs oder Tiere ganz einfach direkt aus Booten oder Loren abzusetzen, ohne das Fahrzeug erst abbauen zu müssen.",
+        "images": [],
+        "modSlug": "dismount-entity",
+        "modName": "Dismount Entity",
+        "modIconUrl": "https://cdn.modrinth.com/data/H7N61Wcl/6c57013ab20342502a79713c341d2acc8dbb954a_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-8",
+        "title": "Bewegung: Move Boats (Boote verschieben)",
+        "content": "## Boote bequem bewegen\n\nMit **Move Boats** lassen sich Boote leichter handhaben und verschieben, ohne dass sie gleich abgebaut werden müssen.",
+        "images": [],
+        "modSlug": "move-boats",
+        "modName": "Move Boats",
+        "modIconUrl": "https://cdn.modrinth.com/data/7qPEjpyt/3566e5cd23163fc4ebdc383b0f81730f58827418_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-9",
+        "title": "Bewegung: Move Minecarts (Loren verschieben)",
+        "content": "## Loren an Land verschieben\n\n**Move Minecarts** sorgt dafür, dass sich Loren außerhalb oder auf Gleisen bequemer positionieren und verschieben lassen.",
+        "images": [],
+        "modSlug": "move-minecarts",
+        "modName": "Move Minecarts",
+        "modIconUrl": "https://cdn.modrinth.com/data/JpVB2WA8/179ca42fec002f42eaeec5357fce558de42cb14b_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-10",
+        "title": "Reisen: NetherPortalFix (Saubere Portal-Rückkehr)",
+        "content": "## Immer zum richtigen Portal zurück\n\n**NetherPortalFix** merkt sich, durch welches Netherportal du gereist bist, damit du auf dem Rückweg zuverlässig wieder genau dort herauskommst und nicht in fremden Portalen landest.",
+        "images": [],
+        "modSlug": "netherportalfix",
+        "modName": "NetherPortalFix",
+        "modIconUrl": "https://cdn.modrinth.com/data/nPZr02ET/1496de70af297897258b7520aafc0886fa0ad918_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-11",
+        "title": "Reisen: Crying Portals (Weinende Portale)",
+        "content": "## Weinender Obsidian im Portalrahmen\n\nMit **Crying Portals** kannst du beim Bau von Netherportalen auch **Weinenden Obsidian** im Portalrahmen verwenden – ideal für stimmungsvolle Portal-Designs.",
+        "images": [],
+        "modSlug": "crying-portals",
+        "modName": "Crying Portals",
+        "modIconUrl": "https://cdn.modrinth.com/data/3RkVNglH/6978d30c5b0ea1360ed49263a44fb83af8a89a82_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-12",
+        "title": "Abbau: VeinMiner (Ganze Adern abbauen)",
+        "content": "## Erzadern in einem Zug abbauen\n\nMit **VeinMiner** baust du ganze Erzadern oder zusammenhängende Blöcke desselben Typs auf einen Schlag ab, statt jeden Block einzeln zu schlagen. Die passende Taste siehst du in den Steuerungsoptionen unter *VeinMiner*.",
+        "images": [],
+        "modSlug": "veinminer",
+        "modName": "VeinMiner",
+        "modIconUrl": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-13",
+        "title": "Abbau: VeinMiner Enchantment (Verzauberung)",
+        "content": "## Die Veinmine-Verzauberung\n\nAuf dem Server ist **VeinMiner Enchantment** aktiv: Verzaubere dein Werkzeug mit **Veinmine** (über Bücher/Verzauberungstisch/Amboss), um die VeinMiner-Funktion mit diesem Werkzeug nutzen zu können.",
+        "images": [],
+        "modSlug": "veinminer-enchantment",
+        "modName": "VeinMiner Enchantment",
+        "modIconUrl": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-14",
+        "title": "Abbau: Tree Harvester (Bäume komplett fällen)",
+        "content": "## Ganze Bäume mit der Axt fällen\n\nMit **Tree Harvester** fällst du einen ganzen Baum samt Stamm und Blättern auf einmal, wenn du den untersten Stammblock mit einer Axt (je nach Einstellung beim Schleichen) abbaust.",
+        "images": [],
+        "modSlug": "tree-harvester",
+        "modName": "Tree Harvester",
+        "modIconUrl": "https://cdn.modrinth.com/data/abooMhox/d23c284917ab08182332006fd0e1dc62d258c99d_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-15",
+        "title": "Landwirtschaft: RightClickHarvest (Ernten per Rechtsklick)",
+        "content": "## Ernten und direkt neu aussäen\n\nMache einfach einen **Rechtsklick** auf ausgewachsene Feldfrüchte (Weizen, Karotten, Kartoffeln, Rote Bete, Netherwarzen usw.), um sie zu ernten und automatisch wieder einzupflanzen.",
+        "images": [],
+        "modSlug": "rightclickharvest",
+        "modName": "RightClickHarvest",
+        "modIconUrl": "https://cdn.modrinth.com/data/Cnejf5xM/b6e535989217836c2adc49b06f4b3c8f429afda3_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-16",
+        "title": "Landwirtschaft: Keep My Soil Tilled (Ackerland bleibt erhalten)",
+        "content": "## Kein versehentliches Zertrampeln\n\n**Keep My Soil Tilled** verhindert, dass bewässertes Ackerland beim Daraufspringen oder Drüberlaufen wieder zu normaler Erde wird.",
+        "images": [],
+        "modSlug": "keep-my-soil-tilled",
+        "modName": "Keep My Soil Tilled",
+        "modIconUrl": "https://cdn.modrinth.com/data/OC5Zubbe/3267eb5c895aba79777b5719fc26d50cd3547def.gif"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-17",
+        "title": "Landwirtschaft: Grass Seeds (Gras-Samen)",
+        "content": "## Grasblöcke direkt begrünen\n\nMit **Grass Seeds** kannst du einfache Erde schnell wieder in Grasblöcke verwandeln, ohne auf das langsame Überwachsen von Nachbarblöcken warten zu müssen.",
+        "images": [],
+        "modSlug": "grass-seeds",
+        "modName": "Grass Seeds",
+        "modIconUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/2adca83ef0059dd8d0a0267404cc329f809f13db_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-18",
+        "title": "Bau-Komfort: Double Doors (Doppeltüren)",
+        "content": "## Beide Türflügel gleichzeitig öffnen\n\nBei **Doppeltüren**, **doppelten Falltüren** und **Zauntoren** öffnet oder schließt ein Klick automatisch beide Flügel synchron.",
+        "images": [],
+        "modSlug": "double-doors",
+        "modName": "Double Doors",
+        "modIconUrl": "https://cdn.modrinth.com/data/JrvR9OHr/bf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-19",
+        "title": "Werkzeug: Anvil Restoration (Amboss reparieren)",
+        "content": "## Beschädigten Amboss instand setzen\n\nMit **Anvil Restoration** kannst du angeschlagene oder beschädigte Ambosse wieder reparieren, statt jedes Mal einen komplett neuen Amboss zu craften.",
+        "images": [],
+        "modSlug": "anvil-restoration",
+        "modName": "Anvil Restoration",
+        "modIconUrl": "https://cdn.modrinth.com/data/bd8nwTGy/e070e35165d96e19ba0d491db5850546618fce2c.gif"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-20",
+        "title": "Bau-Komfort: Scaffolding Drops Nearby (Gerüste einsammeln)",
+        "content": "## Gerüst-Blöcke landen bei dir\n\nBaust du einen hohen Turm aus **Gerüsten (Scaffolding)** von unten ab, fallen die abgebauten Gerüstblöcke sauber bei dir in der Nähe herunter, statt sich weit zu verstreuen.",
+        "images": [],
+        "modSlug": "scaffolding-drops-nearby",
+        "modName": "Scaffolding Drops Nearby",
+        "modIconUrl": "https://cdn.modrinth.com/data/uO522mgw/2faf4d3942f0edda2d88515b5cc1fb716b0dd3f1_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-21",
+        "title": "Deko-Komfort: Cycle Paintings (Gemälde durchschalten)",
+        "content": "## Wunschmotiv gezielt wählen\n\nHängt ein Gemälde an der Wand, klicke es einfach mit einem weiteren Gemälde in der Hand an, um gezielt durch die verfügbaren Motive zu blättern, statt es ständig ab- und wieder aufzuhängen.",
+        "images": [],
+        "modSlug": "cycle-paintings",
+        "modName": "Cycle Paintings",
+        "modIconUrl": "https://cdn.modrinth.com/data/c85whkNB/419e8bc32e8ab5b7b63a7388c1319106365f99e1.gif"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-22",
+        "title": "Handwerk: Wool Tweaks (Wolle umarbeiten)",
+        "content": "## Wolle flexibel weiterverarbeiten\n\n**Wool Tweaks** erleichtert das Entfärben, Umfärben und Rückgewinnen von Wolle und Fäden beim Handwerk (genaue Rezepte siehst du in **REI**).",
+        "images": [],
+        "modSlug": "wool-tweaks",
+        "modName": "Wool Tweaks",
+        "modIconUrl": "https://cdn.modrinth.com/data/lqQsKUma/0f45c713121b7ae655977ec2566f954d7e570dbd_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-23",
+        "title": "Verzauberungen: Enchantments Encore",
+        "content": "## Neue Verzauberungen für Ausrüstung\n\n**Enchantments Encore** fügt zahlreiche neue, nützliche Verzauberungen für Werkzeuge, Waffen und Rüstungen hinzu.",
+        "images": [],
+        "modSlug": "enchantments-encore",
+        "modName": "Enchantments Encore",
+        "modIconUrl": "https://cdn.modrinth.com/data/GD1QoExk/fcd40134615adeec7a521331178d82d32f0eba1f_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-24",
+        "title": "Verzauberungen: Enchantment Lore (Tooltip-Hilfe)",
+        "content": "## Erklärungen direkt im Tooltip\n\nDank **Enchantment Lore** musst du nichts auswendig lernen: Halte die Maus über ein verzaubertes Buch oder Item, um direkt im Tooltip zu lesen, was jede Verzauberung bewirkt.",
+        "images": [],
+        "modSlug": "enchantment-lore",
+        "modName": "Enchantment Lore",
+        "modIconUrl": "https://cdn.modrinth.com/data/YHdR6hMt/icon.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-25",
+        "title": "Rezepte: REI (Roughly Enough Items)",
+        "content": "## Alle Rezepte & Verwendungen nachschlagen\n\n- **`R`** über einem Item: zeigt das **Rezept**.\n- **`U`** über einem Item: zeigt alle **Verwendungen**.\n- Unten im Suchfeld kannst du nach Namen oder mit `@` nach einer bestimmten Mod filtern (z. B. `@create` oder `@blockus`).",
+        "images": [],
+        "modSlug": "rei",
+        "modName": "Roughly Enough Items (REI)",
+        "modIconUrl": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-26",
+        "title": "Rezepte: Polymorph+ (Rezeptkonflikte lösen)",
+        "content": "## Auswählen bei doppelten Rezepten\n\nHaben zwei verschiedene Mods zufällig exakt dasselbe Crafting-Rezept? Über dem Ergebnis-Feld erscheint mit **Polymorph+** ein kleiner Auswahl-Button, mit dem du zwischen den möglichen Ergebnissen wechselst.",
+        "images": [],
+        "modSlug": "polymorph_plus",
+        "modName": "Polymorph+",
+        "modIconUrl": "https://cdn.modrinth.com/data/3uT4J18I/bfee2a3bff695c2ad9ea1034161b7a40a131f949_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-27",
+        "title": "Handel: JEI / REI Trades (Dorfbewohner-Angebote)",
+        "content": "## Dorfbewohner-Handel in REI nachschlagen\n\n**JEI / REI Trades** zeigt dir direkt in REI an, welche **Dorfbewohner-Berufe** und Handelsstufen bestimmte Items verkaufen oder ankaufen.",
+        "images": [],
+        "modSlug": "jei-trades",
+        "modName": "JEI / REI Trades",
+        "modIconUrl": "https://cdn.modrinth.com/data/4SbUVStJ/eaeb2e18c252542d0eb6dabda4709afac0171e1f.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-28",
+        "title": "Inventar: Inventory Management (Sortieren & Stapeln)",
+        "content": "## Ordnung auf Knopfdruck\n\nKleine Buttons direkt an deinem Inventar und in Truhen ermöglichen schnelles **Sortieren**, **Stapeln (Quick Stack)** in passende Kisten und **Alles Übertragen**.",
+        "images": [],
+        "modSlug": "inventory-management",
+        "modName": "Inventory Management",
+        "modIconUrl": "https://cdn.modrinth.com/data/F7wXag4i/952573630299e4f7b3a5458a1cde25d8d52f5cb1_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-29",
+        "title": "Karte: JourneyMap (Minimap & Weltkarte)",
+        "content": "## Orientierung und Wegpunkte\n\n- Minimap oben rechts und große Weltkarte (Standardtaste **`J`**).\n- Mit **`B`** setzt du eigene Wegpunkte.\n- Aktivierte **Waystones** werden auf unserem Server automatisch als Wegpunkt eingetragen.",
+        "images": [],
+        "modSlug": "journeymap",
+        "modName": "JourneyMap",
+        "modIconUrl": "https://cdn.modrinth.com/data/lfHFW1mp/a1c571a21a88f6fa59eab67829f216f65ab393ee_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-30",
+        "title": "Karte: MapFrontiers (Gebiete markieren)",
+        "content": "## Grenzen & Territorien einzeichnen\n\n**MapFrontiers** erweitert JourneyMap um farbige Gebiets- und Grenzmarkierungen, die ihr für Städte, Grundstücke oder in der Gruppe auf der Karte einzeichnen könnt.",
+        "images": [],
+        "modSlug": "mapfrontiers",
+        "modName": "MapFrontiers",
+        "modIconUrl": "https://cdn.modrinth.com/data/hWlsli6y/ab08adc09c1bd4b8866deaddc465b8e418d196f1_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-31",
+        "title": "Sichtweite: Voxy (Extreme Horizont-Sichtweite)",
+        "content": "## Weite Sicht ohne Performance-Verlust\n\n**Voxy** sorgt mithilfe optimierter Distanz-Chunks (LOD) für eine riesige Horizont-Sichtweite, ohne deinen PC zu überlasten.",
+        "images": [],
+        "modSlug": "voxy",
+        "modName": "voxy",
+        "modIconUrl": "https://cdn.modrinth.com/data/fxxUqruK/2a4159b1ff6ecba43bf895d6abee6f724a0e03c0_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-32",
+        "title": "Sicht: Zoomify (Stufenloser Zoom)",
+        "content": "## Heranzoomen in die Ferne\n\n- Mit **Zoomify** kannst du jederzeit stufenlos heranzoomen, um Gebäude oder Landschaften in der Ferne genauer anzuschauen.\n- Während des Zoomens kannst du zusätzlich mit dem Mausrad feinjustieren (Taste standardmäßig **`C`**, anpassbar in den Steuerungsoptionen).",
+        "images": [],
+        "modSlug": "zoomify",
+        "modName": "Zoomify (Zoom)",
+        "modIconUrl": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-33",
+        "title": "HUD: Chat Heads (Spielerköpfe im Chat)",
+        "content": "## Sofort sehen, wer schreibt\n\n**Chat Heads** zeigt vor jeder Chatnachricht direkt den passenden Spielerkopf des Absenders an.",
+        "images": [],
+        "modSlug": "chat-heads",
+        "modName": "Chat Heads",
+        "modIconUrl": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-34",
+        "title": "Optik: defined Presets (Ressourcenpaket-Presets)",
+        "content": "## Ressourcenpakete verwalten & teilen\n\n**defined Presets** verbessert das Ressourcenpaket-Menü um eine schnelle Suchleiste sowie die Möglichkeit, ganze Paket-Zusammenstellungen als **Preset** zu speichern, zu laden und mit anderen zu teilen.",
+        "images": [],
+        "modSlug": "custom-dppresets",
+        "modName": "defined Presets",
+        "modIconUrl": ""
+      },
+      {
+        "id": "gameplay-anpassungen-chap-35",
+        "title": "Steuerung: Controlling (Tastensuche)",
+        "content": "## Tastenbelegungen leicht finden\n\n**Controlling** fügt in den Tastatureinstellungen eine **Suchleiste** sowie Filter für **Konflikte** und **unbelegte Tasten** hinzu – extrem hilfreich bei vielen Mods.",
+        "images": [],
+        "modSlug": "controlling",
+        "modName": "Controlling",
+        "modIconUrl": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-36",
+        "title": "Steuerung: Controlify (Controller-Support)",
+        "content": "## Spielen mit dem Gamepad\n\n**Controlify** bietet vollwertige Gamepad-/Controller-Unterstützung inklusive Einbindung für Mods wie *dPAutomobility*.",
+        "images": [],
+        "modSlug": "controlify",
+        "modName": "Controlify (Controller support)",
+        "modIconUrl": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-37",
+        "title": "Grafik: Iris Shaders (Shader-Unterstützung)",
+        "content": "## Shader im Spiel nutzen\n\n**Iris Shaders** ermöglicht Shaderpacks direkt in den Grafikeinstellungen (inklusive schneller Ein-/Aus-Umschalt-Taste in der Steuerung).",
+        "images": [],
+        "modSlug": "iris",
+        "modName": "Iris Shaders",
+        "modIconUrl": ""
+      },
+      {
+        "id": "gameplay-anpassungen-chap-38",
+        "title": "Grafik: LambDynamicLights (Dynamisches Licht)",
+        "content": "## Licht in der Hand\n\nFackeln, Laternen oder andere leuchtende Items in deiner Hand (oder auf dem Boden) erhellen mit **LambDynamicLights** deine Umgebung beim Laufen automatisch.",
+        "images": [],
+        "modSlug": "lambdynamiclights",
+        "modName": "LambDynamicLights - Dynamic Lights",
+        "modIconUrl": "https://cdn.modrinth.com/data/yBW8D80W/d4f5c3ff8df7caf024178b04eca6d69f95979cfe_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-39",
+        "title": "Grafik: RenderScale (Render-Auflösung)",
+        "content": "## Schärfe oder mehr FPS feinregeln\n\nMit **RenderScale** passt du die interne Render-Auflösung des Spiels stufenlos an, während Menüs und Texte gestochen scharf bleiben.",
+        "images": [],
+        "modSlug": "renderscale",
+        "modName": "RenderScale",
+        "modIconUrl": "https://cdn.modrinth.com/data/Va8PJBFX/828facf0f1fb58a7f4ad28d74445e14b31107110_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-40",
+        "title": "Atmosphäre: AmbientSounds (Naturgeräusche)",
+        "content": "## Lebendige Klangkulisse\n\n**AmbientSounds** ergänzt Wind, Vogelgezwitscher, Wellenrauschen, Höhlengeräusche und Biom-spezifische Naturklänge.",
+        "images": [],
+        "modSlug": "ambientsounds",
+        "modName": "AmbientSounds",
+        "modIconUrl": "https://cdn.modrinth.com/data/fM515JnW/9a8eca9c055ec1dd753a7209210fcb22a2d40ff7_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-41",
+        "title": "Atmosphäre: Falling Leaves (Fallende Blätter)",
+        "content": "## Laub im Wind\n\nUnter Bäumen rieseln mit **Falling Leaves** sanft einzelne Blätter herab – besonders schön im Herbst.",
+        "images": [],
+        "modSlug": "fallingleaves",
+        "modName": "Falling Leaves",
+        "modIconUrl": "https://cdn.modrinth.com/data/WhbRG4iK/58f5b66cb54787d9c25228d667f61144371c3867_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-42",
+        "title": "Atmosphäre: Wakes (Wasserwellen)",
+        "content": "## Realistische Wellen im Wasser\n\n**Wakes** erzeugt feine Wasserwellen und Schaumspuren hinter fahrenden Booten und beim Schwimmen.",
+        "images": [],
+        "modSlug": "wakes",
+        "modName": "Wakes",
+        "modIconUrl": "https://cdn.modrinth.com/data/dlNu0RQY/46be95a28f27da8a98e9721b6695703fcec2d7d8_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-43",
+        "title": "Atmosphäre: Explosive Enhancement (Partikeleffekte)",
+        "content": "## Schickere Explosionseffekte\n\n**Explosive Enhancement** überarbeitet Explosionspartikel und Druckwellen optisch deutlich stimmiger, ohne am Schaden etwas zu verändern.",
+        "images": [],
+        "modSlug": "explosive-enhancement",
+        "modName": "Explosive Enhancement",
+        "modIconUrl": "https://cdn.modrinth.com/data/OSQ8mw2r/88f44e9ed022061b1eb865996b2f98fe01937de6.png"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-44",
+        "title": "Animationen: Punchy! (Ego-Animationen)",
+        "content": "## Dynamischere Hand- und Item-Animationen\n\n**Punchy!** macht Bewegungen von Werkzeugen, Waffen, Karten und Händen in der Ego-Perspektive lebendiger.",
+        "images": [],
+        "modSlug": "punchy-fpa",
+        "modName": "Punchy!",
+        "modIconUrl": "https://cdn.modrinth.com/data/8aoMKplv/a9171ec026d659ccad5c3dff6fdfc80259d63e09.gif"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-45",
+        "title": "Animationen: Punchy! Moves (Bewegungsanimationen)",
+        "content": "## Flüssige Körperbewegungen\n\n**Punchy! Moves** ergänzt passende, geschmeidige Bewegungsanimationen für deinen Charakter.",
+        "images": [],
+        "modSlug": "punchymoves",
+        "modName": "Punchy! Moves",
+        "modIconUrl": "https://cdn.modrinth.com/data/mzgtK8pY/c0e230b5c5060c9bfe0eafb6cb0b258dc3d61e81.gif"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-46",
+        "title": "Spawner: Better Spawner Control",
+        "content": "## Spawner gezielt kontrollieren\n\n**Better Spawner Control** verbessert das Verhalten von Monster-Spawnern: Du kannst Spawner deutlich zuverlässiger deaktivieren (z. B. indem du sie rundherum sauber ausleuchtest bzw. mit Fackeln versiehst), ohne sie sofort zerstören zu müssen.",
+        "images": [],
+        "modSlug": "better-spawner-control",
+        "modName": "Better Spawner Control",
+        "modIconUrl": "https://cdn.modrinth.com/data/hmAeYRJT/6579aad851762ac90f8a8eb6ffc784d59eb43eb3_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-47",
+        "title": "Reisen: Nether Portal Spread",
+        "content": "## Nether-Umgebung um Portale\n\nMit **Nether Portal Spread** breitet sich rund um aktive Netherportale in der Oberwelt ganz langsam passendes Nether-Terrain aus.\n\n> Tipp: Wenn du ein Portal direkt in deiner schön bebauten Basis platzierst und die Ausbreitung vermeiden willst, baue rund um das Portal eine feuerfeste/abgeschirmte Umrandung oder stelle es etwas abseits auf.",
+        "images": [],
+        "modSlug": "nether-portal-spread",
+        "modName": "Nether Portal Spread",
+        "modIconUrl": "https://cdn.modrinth.com/data/z7UX4SHt/2be900e78b2d93430a76e635485b7b31a349f50c_96.webp"
+      },
+      {
+        "id": "gameplay-anpassungen-chap-48",
+        "title": "Kampf & Spaß: Snowballs Freeze Mobs",
+        "content": "## Schneebälle mit Kälteeffekt\n\n**Snowballs Freeze Mobs** verleiht geworfenen Schneebällen einen praktischen Zusatzeffekt: Getroffene Kreaturen werden kurzzeitig mit Pulverschnee-Kälte unterkühlt und verlangsamt.",
+        "images": [],
+        "modSlug": "snowballs-freeze-mobs",
+        "modName": "Snowballs Freeze Mobs",
+        "modIconUrl": "https://cdn.modrinth.com/data/ETKe9DNz/2bd8b13e3f8da2ff17f531ca7a9516c750f6c75b_96.webp"
+      }
+    ]
+  },
+  {
+    "id": "bluemap-sign-markers",
+    "modSlug": "bluemap-sign-markers",
+    "title": "3D-Webkarte, Marker & WebChat",
+    "iconUrl": "https://cdn.modrinth.com/data/i5ZtmNIW/ef68e9ff2a3813a04541a96011f6b7004fb8f496_96.webp",
+    "summary": "Interaktive 3D-Weltkarte (BlueMap), eigene Schilder-Marker und Live-Chat im Browser",
+    "createdAt": 1796267681818,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "bluemap-sign-markers-chap-0",
+        "title": "1. BlueMap (3D-Webkarte)",
+        "content": "## Die Welt als interaktive 3D-Karte\n\nMit **BlueMap** kannst du dir die gesamte Server-Welt in Echtzeit als begehbare 3D-Karte direkt im Browser oder über den Tab **Chat & Karte** im dP-Launcher ansehen.\n\n- **Frei bewegen:** Zoome stufenlos hinein, drehe die Kamera und fliege über Städte, Straßen und Bauwerke anderer Spieler.\n- **Übersicht:** Entdecke neue Baugebiete und finde Wege zwischen Projekten, ganz ohne erst hinzulaufen.",
+        "images": [],
+        "modSlug": "bluemap",
+        "modName": "BlueMap",
+        "modIconUrl": "https://cdn.modrinth.com/data/swbUV1cr/b9a17ab8c850046101a47e62037225c9b007a2ca_96.webp"
+      },
+      {
+        "id": "bluemap-sign-markers-chap-1",
+        "title": "2. BlueMap Sign Markers (Eigene Marker)",
+        "content": "## Eigene Orte auf der Karte markieren\n\nMit **BlueMap Sign Markers** setzt du ganz einfach eigene Marker für deine Basis, deinen Shop, eine Stadt oder Sehenswürdigkeiten auf die 3D-Webkarte:\n\n1. Platziere ein normales **Schild** an dem Ort, den du markieren möchtest.\n2. Schreibe in die **erste Zeile** des Schildes **`[map]`** oder **`[mark]`** (genaueres Format je nach Marker-Typ).\n3. In die nächsten Zeilen schreibst du den gewünschten **Namen / Titel** deines Markers.\n\nSchon taucht der Punkt nach kurzer Zeit mit Beschriftung auf der BlueMap-Karte auf!",
+        "images": [],
+        "modSlug": "bluemap-sign-markers",
+        "modName": "BlueMap Sign Markers",
+        "modIconUrl": "https://cdn.modrinth.com/data/i5ZtmNIW/ef68e9ff2a3813a04541a96011f6b7004fb8f496_96.webp"
+      },
+      {
+        "id": "bluemap-sign-markers-chap-2",
+        "title": "3. KOKOTO WebChat",
+        "content": "## Server-Chat im Browser & Launcher\n\nMit **KOKOTO WebChat** bleibst du auch dann mit den Spielern auf dem Server in Kontakt, wenn du gerade nicht im Spiel bist:\n\n- Lies den Live-Chat bequem im Browser bzw. im dP-Launcher (*Chat & Karte*) mit.\n- Sende Nachrichten direkt aus dem WebChat an den laufenden Server-Chat.",
+        "images": [],
+        "modSlug": "kokoto-webchat",
+        "modName": "KOKOTO WebChat",
+        "modIconUrl": "https://cdn.modrinth.com/data/aihWl0Yb/9d806c060ed143e1d6f90e52508ad15096e7bae1_96.webp"
+      }
+    ]
+  },
+  {
+    "id": "custom-dpbackpacks",
+    "modSlug": "custom-dpbackpacks",
+    "title": "dPBackpacks (Rucksäcke)",
+    "iconUrl": "",
+    "summary": "Rucksäcke in 5 Stufen mit 3D-Rückenmodell, Inventar-Erweiterung, Aufstellen und Färben",
+    "createdAt": 1796267681818,
+    "updatedAt": 1796328685413,
+    "chapters": [
+      {
+        "id": "custom-dpbackpacks-chap-0",
+        "title": "1. Stufen & Herstellung",
+        "content": "## Rucksäcke für unterwegs\n\nMit **dPBackpacks** erweiterst du dein Inventar unterwegs um zusätzlichen Stauraum – sichtbar als 3D-Modell direkt auf deinem Rücken.\n\n### Die 5 Stufen\n\n1. **Leder-Rucksack:** Die Basisstufe. Rezept in der Werkbank: oben **3× Leder**, in der Mitte **3× Bündel**, unten **3× Leder**.\n2. **Eisen-Rucksack:** Upgrade des Leder-Rucksacks mit **Eisenbarren**.\n3. **Gold-Rucksack:** Upgrade des Eisen-Rucksacks mit **Goldbarren**.\n4. **Diamant-Rucksack:** Upgrade des Gold-Rucksacks mit **Diamanten**.\n5. **Netherite-Rucksack:** Die größte Stufe – Upgrade des Diamant-Rucksacks mit einem **Netheritbarren**.\n\n> Tipp: Alle genauen Upgrade-Rezepte kannst du jederzeit direkt in **REI** nachschlagen. Die aktive Slot-Anzahl pro Stufe richtet sich nach den Server-Einstellungen.",
+        "images": []
+      },
+      {
+        "id": "custom-dpbackpacks-chap-1",
+        "title": "2. Anziehen, Aufstellen & Färben",
+        "content": "## So nutzt du deinen Rucksack\n\n- **Anziehen (Rechtsklick):** Mit einem **Rechtsklick** ziehst du den Rucksack an – er erscheint als **3D-Modell auf deinem Rücken** und erweitert direkt deinen verfügbaren Platz im Inventar.\n- **Aufstellen (Umschalt + Rechtsklick):** Mit **Umschalt + Rechtsklick** auf einen Block stellst du deinen Rucksack wie eine kleine Kiste dekorativ auf dem Boden ab, um ihn zu öffnen oder mit Freunden zu teilen.\n- **Übersicht im Tooltip:** Im Tooltip siehst du auf einen Blick die aktuelle Auslastung (*Belegt: X / Y Slots*) und eine Vorschau der enthaltenen Items.\n\n### Färben & Entfärben\n\n- Kombiniere jeden Rucksack in der Werkbank mit einem beliebigen **Farbstoff**, um ihn nach deinem Geschmack einzufärben.\n- Mit dem Entfärben-Rezept setzt du die Farbe wieder auf den Standard-Look zurück.",
+        "images": []
+      }
+    ]
+  }
+]
