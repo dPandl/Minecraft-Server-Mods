@@ -5507,5 +5507,593 @@
     }
   ],
   "defaultShader": "photon_v1.4.zip",
-  "controls": {}
+  "controls": {
+    "keys": {
+      "key.attack": {
+        "value": "key.mouse.left",
+        "force": false
+      },
+      "key.use": {
+        "value": "key.mouse.right",
+        "force": false
+      },
+      "key.forward": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.left": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.back": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.right": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.jump": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.sneak": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.sprint": {
+        "value": "key.keyboard.left.control",
+        "force": false
+      },
+      "key.drop": {
+        "value": "key.keyboard.q",
+        "force": false
+      },
+      "key.inventory": {
+        "value": "key.keyboard.e",
+        "force": false
+      },
+      "key.chat": {
+        "value": "key.keyboard.t",
+        "force": false
+      },
+      "key.playerlist": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.pickItem": {
+        "value": "key.mouse.middle",
+        "force": false
+      },
+      "key.command": {
+        "value": "key.keyboard.slash",
+        "force": false
+      },
+      "key.friends": {
+        "value": "key.keyboard.o",
+        "force": false
+      },
+      "key.socialInteractions": {
+        "value": "key.keyboard.p",
+        "force": false
+      },
+      "key.toggleGui": {
+        "value": "key.keyboard.f1",
+        "force": false
+      },
+      "key.toggleSpectatorShaderEffects": {
+        "value": "key.keyboard.f4",
+        "force": false
+      },
+      "key.screenshot": {
+        "value": "key.keyboard.f2",
+        "force": false
+      },
+      "key.togglePerspective": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.smoothCamera": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.fullscreen": {
+        "value": "key.keyboard.f11",
+        "force": false
+      },
+      "key.spectatorOutlines": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.spectatorHotbar": {
+        "value": "key.mouse.middle",
+        "force": false
+      },
+      "key.swapOffhand": {
+        "value": "key.keyboard.f",
+        "force": false
+      },
+      "key.saveToolbarActivator": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.loadToolbarActivator": {
+        "value": "key.keyboard.x",
+        "force": false
+      },
+      "key.advancements": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.quickActions": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.debug.overlay": {
+        "value": "key.keyboard.f3",
+        "force": false
+      },
+      "key.debug.modifier": {
+        "value": "key.keyboard.f3",
+        "force": false
+      },
+      "key.hotbar.1": {
+        "value": "key.keyboard.1",
+        "force": false
+      },
+      "key.hotbar.2": {
+        "value": "key.keyboard.2",
+        "force": false
+      },
+      "key.hotbar.3": {
+        "value": "key.keyboard.3",
+        "force": false
+      },
+      "key.hotbar.4": {
+        "value": "key.keyboard.4",
+        "force": false
+      },
+      "key.hotbar.5": {
+        "value": "key.keyboard.5",
+        "force": false
+      },
+      "key.hotbar.6": {
+        "value": "key.keyboard.6",
+        "force": false
+      },
+      "key.hotbar.7": {
+        "value": "key.keyboard.7",
+        "force": false
+      },
+      "key.hotbar.8": {
+        "value": "key.keyboard.8",
+        "force": false
+      },
+      "key.hotbar.9": {
+        "value": "key.keyboard.9",
+        "force": false
+      },
+      "key.debug.reloadChunk": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.debug.showHitboxes": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.debug.clearChat": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.debug.crash": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.debug.showChunkBorders": {
+        "value": "key.keyboard.g",
+        "force": false
+      },
+      "key.debug.showAdvancedTooltips": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.debug.copyRecreateCommand": {
+        "value": "key.keyboard.i",
+        "force": false
+      },
+      "key.debug.spectate": {
+        "value": "key.keyboard.n",
+        "force": false
+      },
+      "key.debug.switchGameMode": {
+        "value": "key.keyboard.f4",
+        "force": false
+      },
+      "key.debug.debugOptions": {
+        "value": "key.keyboard.f6",
+        "force": false
+      },
+      "key.debug.focusPause": {
+        "value": "key.keyboard.p",
+        "force": false
+      },
+      "key.debug.dumpDynamicTextures": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.debug.reloadResourcePacks": {
+        "value": "key.keyboard.t",
+        "force": false
+      },
+      "key.debug.profiling": {
+        "value": "key.keyboard.l",
+        "force": false
+      },
+      "key.debug.copyLocation": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.debug.dumpVersion": {
+        "value": "key.keyboard.v",
+        "force": false
+      },
+      "key.debug.profilingChart": {
+        "value": "key.keyboard.1",
+        "force": false
+      },
+      "key.debug.fpsCharts": {
+        "value": "key.keyboard.2",
+        "force": false
+      },
+      "key.debug.networkCharts": {
+        "value": "key.keyboard.3",
+        "force": false
+      },
+      "key.debug.lightmapTexture": {
+        "value": "key.keyboard.4",
+        "force": false
+      },
+      "key.debug.improvedTransparency": {
+        "value": "key.keyboard.x",
+        "force": false
+      },
+      "create.keyinfo.toolmenu": {
+        "value": "key.keyboard.left.alt",
+        "force": false
+      },
+      "create.keyinfo.toolbelt": {
+        "value": "key.keyboard.left.alt",
+        "force": false
+      },
+      "create.keyinfo.rotate_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.ponder.ponder": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dynamic_fps.toggle_forced": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.dynamic_fps.toggle_disabled": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_lights": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_high_beams": {
+        "value": "key.keyboard.k",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_left_signal": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_right_signal": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_hazards": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.effortlessbuilding.open_radial_menu": {
+        "value": "key.keyboard.grave.accent",
+        "force": false
+      },
+      "key.effortlessbuilding.open_modifiers_screen": {
+        "value": "key.keyboard.right.bracket",
+        "force": false
+      },
+      "key.effortlessbuilding.undo.desc": {
+        "value": "key.keyboard.keypad.7",
+        "force": false
+      },
+      "key.effortlessbuilding.redo.desc": {
+        "value": "key.keyboard.keypad.8",
+        "force": false
+      },
+      "key.entityculling.toggle": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.entityculling.toggleBoxes": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.position_edit.player": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.position_edit.container": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.peek_locked_slots": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.hotbar_swap.modifier": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.hotbar_swap.reset": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_preset": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.toggle_entity_names": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints_map": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen.south": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.journeymap.zoom_in": {
+        "value": "key.keyboard.keypad.add",
+        "force": false
+      },
+      "key.journeymap.fullscreen.north": {
+        "value": "key.keyboard.up",
+        "force": false
+      },
+      "key.journeymap.fullscreen_waypoints": {
+        "value": "key.keyboard.n",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints_world": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.hold_entity_names": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.journeymap.fullscreen.east": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.journeymap.zoom_out": {
+        "value": "key.keyboard.keypad.subtract",
+        "force": false
+      },
+      "key.journeymap.create_waypoint": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.journeymap.fullscreen.disable_buttons": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_type": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_create_waypoint": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.journeymap.fullscreen.west": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.journeymap.toggle_waypoints": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_chat_position": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.journeymap.map_toggle_alt": {
+        "value": "key.keyboard.j",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_toggle_alt": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_options": {
+        "value": "key.keyboard.o",
+        "force": false
+      },
+      "key.journeymap.fullscreen_follow_player": {
+        "value": "key.keyboard.f",
+        "force": false
+      },
+      "key.debug.reloadLanguages": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "mapfrontiers.key.open_settings": {
+        "value": "key.keyboard.f8",
+        "force": false
+      },
+      "key.modmenu.open_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.open_main_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.inspect": {
+        "value": "key.mouse.5",
+        "force": false
+      },
+      "key.reliable_gliders.deploy": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.renderscale.options": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.simplevoiceanimations.settings": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.toms_storage.open_terminal": {
+        "value": "key.keyboard.g",
+        "force": false
+      },
+      "key.push_to_talk": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.whisper": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.mute_microphone": {
+        "value": "key.keyboard.m",
+        "force": false
+      },
+      "key.disable_voice_chat": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.hide_icons": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat": {
+        "value": "key.keyboard.v",
+        "force": false
+      },
+      "key.voice_chat_settings": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_group": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_toggle_recording": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_adjust_volumes": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.wover.story_journal": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "zoomify.key.zoom": {
+        "value": "key.mouse.4",
+        "force": false
+      },
+      "zoomify.key.zoom.secondary": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.reload": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.toggleShaders": {
+        "value": "key.keyboard.f10",
+        "force": false
+      },
+      "iris.keybind.shaderPackSelection": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.wireframe": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "lambdynlights.key.toggle_fps_dynamic_lighting": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.triggerable.punchy_sword_inspect_rework": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.triggerable.punchy_sword_inspect_old": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.camera_toggle_v": {
+        "value": "key.keyboard.f5",
+        "force": false
+      },
+      "key.punchy_moves.camera_editor": {
+        "value": "key.keyboard.f7",
+        "force": false
+      },
+      "key.punchy_moves.free_camera": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.emote_menu": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.punchy_moves.emote.hello": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.punchy_moves.emote.hello_b": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.emote.cool_emote": {
+        "value": "key.keyboard.k",
+        "force": false
+      },
+      "key.punchy_moves.emote.shuuba_dance": {
+        "value": "key.keyboard.l",
+        "force": false
+      },
+      "momentum:driftKey": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "momentum:brakeKey": {
+        "value": "key.keyboard.s",
+        "force": false
+      }
+    },
+    "optionsVersion": "5023"
+  }
 }
