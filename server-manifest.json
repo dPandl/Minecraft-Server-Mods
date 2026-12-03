@@ -5506,5 +5506,6 @@
       "addedAt": 1794589226293
     }
   ],
-  "defaultShader": "photon_v1.4.zip"
+  "defaultShader": "photon_v1.4.zip",
+  "controls": {}
 }
