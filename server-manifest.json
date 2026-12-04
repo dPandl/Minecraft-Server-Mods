@@ -2746,7 +2746,289 @@
         "force": false
       }
     },
-    "optionsVersion": "5023"
+    "optionsVersion": "5023",
+    "controller": {
+      "controlify:walk_forward": {
+        "value": "controlify:axis/left_stick_up",
+        "force": false
+      },
+      "controlify:walk_backward": {
+        "value": "controlify:axis/left_stick_down",
+        "force": false
+      },
+      "controlify:strafe_left": {
+        "value": "controlify:axis/left_stick_left",
+        "force": false
+      },
+      "controlify:strafe_right": {
+        "value": "controlify:axis/left_stick_right",
+        "force": false
+      },
+      "controlify:look_up": {
+        "value": "controlify:axis/right_stick_up",
+        "force": false
+      },
+      "controlify:look_down": {
+        "value": "controlify:axis/right_stick_down",
+        "force": false
+      },
+      "controlify:look_left": {
+        "value": "controlify:axis/right_stick_left",
+        "force": false
+      },
+      "controlify:look_right": {
+        "value": "controlify:axis/right_stick_right",
+        "force": false
+      },
+      "controlify:gyro": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:jump": {
+        "value": "controlify:button/south",
+        "force": false
+      },
+      "controlify:sprint": {
+        "value": "controlify:button/left_stick",
+        "force": false
+      },
+      "controlify:sneak": {
+        "value": "controlify:button/right_stick",
+        "force": false
+      },
+      "controlify:attack": {
+        "value": "controlify:axis/right_trigger",
+        "force": false
+      },
+      "controlify:use": {
+        "value": "controlify:axis/left_trigger",
+        "force": false
+      },
+      "controlify:drop": {
+        "value": "controlify:button/dpad_down",
+        "force": false
+      },
+      "controlify:drop_inventory": {
+        "value": "controlify:button/north",
+        "force": false
+      },
+      "controlify:next_slot": {
+        "value": "controlify:button/right_shoulder",
+        "force": false
+      },
+      "controlify:prev_slot": {
+        "value": "controlify:button/left_shoulder",
+        "force": false
+      },
+      "controlify:pause": {
+        "value": "controlify:button/start",
+        "force": false
+      },
+      "controlify:inventory": {
+        "value": "controlify:button/north",
+        "force": false
+      },
+      "controlify:change_perspective": {
+        "value": "controlify:button/back",
+        "force": false
+      },
+      "controlify:swap_hands": {
+        "value": "controlify:button/west",
+        "force": false
+      },
+      "controlify:open_chat": {
+        "value": "controlify:button/dpad_up",
+        "force": false
+      },
+      "controlify:gui_press": {
+        "value": "controlify:button/south",
+        "force": false
+      },
+      "controlify:gui_back": {
+        "value": "controlify:button/east",
+        "force": false
+      },
+      "controlify:gui_next_tab": {
+        "value": "controlify:button/right_shoulder",
+        "force": false
+      },
+      "controlify:gui_prev_tab": {
+        "value": "controlify:button/left_shoulder",
+        "force": false
+      },
+      "controlify:gui_abstract_action_1": {
+        "value": "controlify:button/west",
+        "force": false
+      },
+      "controlify:gui_abstract_action_2": {
+        "value": "controlify:button/north",
+        "force": false
+      },
+      "controlify:gui_abstract_action_3": {
+        "value": "controlify:button/left_stick",
+        "force": false
+      },
+      "controlify:inv_select": {
+        "value": "controlify:button/south",
+        "force": false
+      },
+      "controlify:inv_quick_move": {
+        "value": "controlify:button/north",
+        "force": false
+      },
+      "controlify:inv_take_half": {
+        "value": "controlify:button/west",
+        "force": false
+      },
+      "controlify:bundle_navi_up": {
+        "value": "controlify:axis/right_stick_up",
+        "force": false
+      },
+      "controlify:bundle_navi_down": {
+        "value": "controlify:axis/right_stick_down",
+        "force": false
+      },
+      "controlify:bundle_navi_left": {
+        "value": "controlify:axis/right_stick_left",
+        "force": false
+      },
+      "controlify:bundle_navi_right": {
+        "value": "controlify:axis/right_stick_right",
+        "force": false
+      },
+      "controlify:pick_block": {
+        "value": "controlify:button/dpad_left",
+        "force": false
+      },
+      "controlify:radial_menu": {
+        "value": "controlify:button/dpad_right",
+        "force": false
+      },
+      "controlify:radial_axis_up": {
+        "value": "controlify:axis/right_stick_up",
+        "force": false
+      },
+      "controlify:radial_axis_down": {
+        "value": "controlify:axis/right_stick_down",
+        "force": false
+      },
+      "controlify:radial_axis_left": {
+        "value": "controlify:axis/right_stick_left",
+        "force": false
+      },
+      "controlify:radial_axis_right": {
+        "value": "controlify:axis/right_stick_right",
+        "force": false
+      },
+      "controlify:vmouse_move_up": {
+        "value": "controlify:axis/left_stick_up",
+        "force": false
+      },
+      "controlify:vmouse_move_down": {
+        "value": "controlify:axis/left_stick_down",
+        "force": false
+      },
+      "controlify:vmouse_move_left": {
+        "value": "controlify:axis/left_stick_left",
+        "force": false
+      },
+      "controlify:vmouse_move_right": {
+        "value": "controlify:axis/left_stick_right",
+        "force": false
+      },
+      "controlify:vmouse_lclick": {
+        "value": "controlify:button/south",
+        "force": false
+      },
+      "controlify:vmouse_rclick": {
+        "value": "controlify:button/west",
+        "force": false
+      },
+      "controlify:vmouse_shift_click": {
+        "value": "controlify:button/north",
+        "force": false
+      },
+      "controlify:vmouse_snap_up": {
+        "value": "controlify:button/dpad_up",
+        "force": false
+      },
+      "controlify:vmouse_snap_down": {
+        "value": "controlify:button/dpad_down",
+        "force": false
+      },
+      "controlify:vmouse_snap_left": {
+        "value": "controlify:button/dpad_left",
+        "force": false
+      },
+      "controlify:vmouse_snap_right": {
+        "value": "controlify:button/dpad_right",
+        "force": false
+      },
+      "controlify:vmouse_scroll_up": {
+        "value": "controlify:axis/right_stick_up",
+        "force": false
+      },
+      "controlify:vmouse_scroll_down": {
+        "value": "controlify:axis/right_stick_down",
+        "force": false
+      },
+      "controlify:vmouse_shift": {
+        "value": "controlify:button/left_stick",
+        "force": false
+      },
+      "controlify:vmouse_toggle": {
+        "value": "controlify:button/back",
+        "force": false
+      },
+      "controlify:vmouse_page_next": {
+        "value": "controlify:button/right_shoulder",
+        "force": false
+      },
+      "controlify:vmouse_page_prev": {
+        "value": "controlify:button/left_shoulder",
+        "force": false
+      },
+      "controlify:vmouse_page_down": {
+        "value": "controlify:axis/right_trigger",
+        "force": false
+      },
+      "controlify:vmouse_page_up": {
+        "value": "controlify:axis/left_trigger",
+        "force": false
+      },
+      "controlify:gui_navi_up": {
+        "value": "controlify:axis/left_stick_up",
+        "force": false
+      },
+      "controlify:gui_navi_down": {
+        "value": "controlify:axis/left_stick_down",
+        "force": false
+      },
+      "controlify:gui_navi_left": {
+        "value": "controlify:axis/left_stick_left",
+        "force": false
+      },
+      "controlify:gui_navi_right": {
+        "value": "controlify:axis/left_stick_right",
+        "force": false
+      },
+      "controlify:gui_secondary_navi_up": {
+        "value": "controlify:axis/right_stick_up",
+        "force": false
+      },
+      "controlify:gui_secondary_navi_down": {
+        "value": "controlify:axis/right_stick_down",
+        "force": false
+      },
+      "controlify:gui_secondary_navi_left": {
+        "value": "controlify:axis/right_stick_left",
+        "force": false
+      },
+      "controlify:gui_secondary_navi_right": {
+        "value": "controlify:axis/right_stick_right",
+        "force": false
+      }
+    }
   },
   "mods": [
     {
