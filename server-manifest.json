@@ -8,10 +8,22 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.40",
-  "publishedAt": "2026-12-03T22:38:55.035Z",
+  "modpackVersion": "0.0.41",
+  "publishedAt": "2026-12-04T00:41:09.984Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.41",
+      "date": "4.12.2026",
+      "title": "Server-Update v0.0.41",
+      "changelog": "",
+      "publishedAt": "2026-12-04T00:41:09.959Z",
+      "modChanges": {
+        "added": [],
+        "updated": [],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.40",
       "date": "3.12.2026",
@@ -1955,7 +1967,7 @@
   "admins": [],
   "cleanOldMods": true,
   "configs": {
-    "iris.properties": "#This file stores configuration options for Iris, such as the currently active shaderpack\r\n#Thu Dec 03 23:04:52 CET 2026\r\nallowUnknownShaders=false\r\ncolorSpace=SRGB\r\ndisableUpdateMessage=false\r\nenableDebugOptions=false\r\nenableShaders=false\r\nmaxShadowRenderDistance=32\r\nshaderPack=photon_v1.4.zip\r\n",
+    "iris.properties": "#This file stores configuration options for Iris, such as the currently active shaderpack\r\n#Thu Dec 03 23:47:28 CET 2026\r\nallowUnknownShaders=false\r\ncolorSpace=SRGB\r\ndisableUpdateMessage=false\r\nenableDebugOptions=false\r\nenableShaders=false\r\nmaxShadowRenderDistance=32\r\nshaderPack=photon_v1.4.zip\r\n",
     "wover/client.json": "{\n  \"create_version\": \"26.302.1\",\n  \"internal\": {\n    \"did_present_welcome_screen\": true\n  },\n  \"general\": {\n    \"check_for_new_versions\": false,\n    \"prefere_modrinth\": false,\n    \"survives_on_hint\": true,\n    \"speech_bubble_scale\": 1.0,\n    \"show_relationship_popups\": true,\n    \"force_betterx_world_type\": true,\n    \"show_quest_reminder\": true,\n    \"show_journal_key_reminder\": true\n  },\n  \"loading\": {\n    \"disable_experimental_warning\": true\n  },\n  \"modify_version\": \"26.302.2\"\n}",
     "ambientsounds-client.json": "{\n  \"general\": {\n    \"engines\": 0,\n    \"volume\": 0.30268198251724243,\n    \"useSoundMasterSource\": false,\n    \"scanStepAmount\": 100,\n    \"playSoundWithOffset\": true\n  },\n  \"dimensions\": {\n    \"abyssalcraft\": 1,\n    \"betweenlands\": 1,\n    \"cave\": 1,\n    \"end\": 1,\n    \"galacticraft\": 1,\n    \"galacticraft.planets\": 1,\n    \"midnight\": 1,\n    \"nether\": 1,\n    \"surface\": 1,\n    \"twilightforest\": 1,\n    \"void\": 1\n  },\n  \"regions\": {\n    \"abyssalcraft_dark\": {\n      \"overall\": 1,\n      \"suspense.suspense\": 1\n    },\n    \"end_unknown\": {\n      \"overall\": 1,\n      \"suspense.suspense\": 1\n    },\n    \"galacticraft_planets_wind\": {\n      \"overall\": 1,\n      \"wind.light-wind\": 1\n    },\n    \"nether_suspense\": {\n      \"overall\": 1,\n      \"nether\": 1\n    },\n    \"twilightforest_unknown\": {\n      \"overall\": 1,\n      \"suspense.suspense\": 1\n    },\n    \"void_dark\": {\n      \"overall\": 1,\n      \"suspense.suspense\": 1\n    },\n    \"beach\": {\n      \"overall\": 1,\n      \"beach\": 1,\n      \"seagull\": 1,\n      \"seagull-long\": 1\n    },\n    \"cave_ambience\": {\n      \"overall\": 1,\n      \"cave\": 1,\n      \"cave-water\": 1,\n      \"cave-deep\": 1,\n      \"cave-large\": 1\n    },\n    \"cave_deep-dark\": {\n      \"overall\": 1,\n      \"deep-dark\": 1,\n      \"water-droplets\": 1\n    },\n    \"cave\": {\n      \"overall\": 1\n    },\n    \"cave_lush\": {\n      \"overall\": 1,\n      \"cave-lush\": 1,\n      \"frog\": 1\n    },\n    \"cold_artic\": {\n      \"overall\": 1,\n      \"heavy-wind\": 1\n    },\n    \"cold\": {\n      \"overall\": 1,\n      \"wind.light-wind\": 1\n    },\n    \"desert\": {\n      \"overall\": 1,\n      \"cicadas-desert\": 1,\n      \"wind.light-wind\": 1\n    },\n    \"forest_cold\": {\n      \"overall\": 1,\n      \"crow\": 1\n    },\n    \"forest\": {\n      \"overall\": 1,\n      \"bird-ambience\": 1,\n      \"owl\": 1\n    },\n    \"forest_roofed\": {\n      \"overall\": 1,\n      \"bird-ambience-spooky\": 1\n    },\n    \"grass\": {\n      \"overall\": 1,\n      \"cricket\": 1,\n      \"cricket-night\": 1,\n      \"cicadas-night\": 1\n    },\n    \"highland\": {\n      \"overall\": 1,\n      \"heavy-wind\": 1,\n      \"wind-in-leaves\": 1\n    },\n    \"jungle\": {\n      \"overall\": 1,\n      \"cricket-jungle\": 1,\n      \"cricket-jungle-night\": 1,\n      \"bird-ambience-jungle\": 1,\n      \"bird-ambience-jungle-night\": 1\n    },\n    \"mesa\": {\n      \"overall\": 1,\n      \"wind-mesa\": 1\n    },\n    \"mushroom_fields\": {\n      \"overall\": 1,\n      \"cicadas-mushroom-fields\": 1,\n      \"special-mushroom-fields\": 1\n    },\n    \"ocean\": {\n      \"overall\": 1,\n      \"ocean\": 1,\n      \"wind.light-wind\": 1\n    },\n    \"ocean_deep\": {\n      \"overall\": 1,\n      \"whale\": 1\n    },\n    \"pale-garden\": {\n      \"overall\": 1,\n      \"pale-garden-ambience\": 1,\n      \"owl\": 1\n    },\n    \"plains\": {\n      \"overall\": 1,\n      \"cricket\": 1,\n      \"cricket-night\": 1,\n      \"cicadas-night\": 1\n    },\n    \"rain\": {\n      \"overall\": 1,\n      \"rain\": 1\n    },\n    \"savanna\": {\n      \"overall\": 1,\n      \"cricket\": 1,\n      \"cicadas\": 1,\n      \"cicadas-desert\": 1,\n      \"cricket-warm-night\": 1,\n      \"wolf\": 1,\n      \"long-wolf\": 1,\n      \"bird-warm\": 1\n    },\n    \"sky\": {\n      \"overall\": 1,\n      \"wind.light-wind\": 1\n    },\n    \"space\": {\n      \"overall\": 1\n    },\n    \"storm_away\": {\n      \"overall\": 1,\n      \"storm-away\": 1,\n      \"howling-wind\": 1\n    },\n    \"storm_close\": {\n      \"overall\": 1,\n      \"storm-close\": 1,\n      \"wind\": 1\n    },\n    \"surface\": {\n      \"overall\": 1\n    },\n    \"swamp\": {\n      \"overall\": 1,\n      \"cricket-swamp\": 1,\n      \"cricket-warm-night\": 1,\n      \"frog\": 1,\n      \"mouring_dove\": 1\n    },\n    \"taiga\": {\n      \"overall\": 1,\n      \"bird-ambience-huge\": 1\n    },\n    \"underwater\": {\n      \"overall\": 1,\n      \"underwater\": 1,\n      \"underwater-deep\": 1\n    },\n    \"underworld\": {\n      \"overall\": 1,\n      \"underworld\": 1\n    },\n    \"warden\": {\n      \"overall\": 1,\n      \"warden\": 1\n    }\n  },\n  \"categories\": {\n    \"animal\": {\n      \"animal\": 1,\n      \"bird\": {\n        \"bird\": 1,\n        \"bird_day\": 1,\n        \"bird_night\": 1\n      },\n      \"cicadas\": 1,\n      \"cricket\": {\n        \"cricket\": 1,\n        \"cricket_day\": 1,\n        \"cricket_night\": 1\n      }\n    },\n    \"cave\": 1,\n    \"suspense\": 1,\n    \"weather\": 1,\n    \"wind\": 1\n  },\n  \"fade-volume\": 0.005,\n  \"fade-pitch\": 0.005,\n  \"silent-dimensions\": []\n}",
     "armorstatues-client.toml": "#Do not check if the client has the necessary permission level for executing the '/data' command when trying to edit an armor stand. Useful when the current server is using custom permissions handling.\r\n#Default Value: false\r\noverride_client_permissions_check = false\r\n#The delay in ticks for sending queued client commands for editing armor stands to the server. Increase this values if commands are sent too quickly and the server fails to process all of them.\r\n#Default Value: 20\r\n# Default: 20\r\n# Range: > 20\r\nclient_command_delay = 20\r\n#Allows for using this mod on a server without it (like a vanilla server) when the Vanilla Tweaks Armor Statues data pack is installed without the need for being a server operator.\r\n#Download the Vanilla Tweaks Armor Statues data pack from here: https://vanillatweaks.net/\r\n#Default Value: false\r\nuse_vanilla_tweaks_triggers = false\r\n",
@@ -2014,6 +2026,7 @@
     "cristellib/structory/structure_toggle_config.json5": "{\n\t\"mid_rare_ruin\": {\n\t\t\"northern_ruin\": true,\n\t\t\"taiga_ruin_surface\": true,\n\t\t\"taiga_ruin_underground\": true\n\t},\n\t\"old_manor\": {\n\t\t\"dense_forest_ruin\": true,\n\t\t\"old_manor\": true\n\t},\n\t\"outcast_villager\": {\n\t\t\"abandoned_camp\": true,\n\t\t\"abandoned_chapel\": true,\n\t\t\"boat\": true,\n\t\t\"firetower\": true,\n\t\t\"graveyard\": true,\n\t\t\"outcast_villager_desert\": true,\n\t\t\"outcast_villager_grassy\": true,\n\t\t\"ruin_grassy\": true\n\t},\n\t\"ruin\": {\n\t\t\"jungle_ruin\": true\n\t},\n\t\"ruin_quiet\": {\n\t\t\"swamp_ruin\": true\n\t}\n}",
     "cristellib/terralith/structure_placement_config.json5": "{\n\t\"abandoned_camps\": {\n\t\t\"salt\": 91231127,\n\t\t\"separation\": 8,\n\t\t\"spacing\": 37\n\t},\n\t\"mage\": {\n\t\t\"salt\": 2358902,\n\t\t\"separation\": 16,\n\t\t\"spacing\": 28\n\t},\n\t\"rare_dungeon\": {\n\t\t\"salt\": 1368854222,\n\t\t\"separation\": 28,\n\t\t\"spacing\": 36\n\t},\n\t\"rare_village\": {\n\t\t\"salt\": 1798451114,\n\t\t\"separation\": 18,\n\t\t\"spacing\": 46\n\t},\n\t\"regular\": {\n\t\t\"salt\": 2358902,\n\t\t\"separation\": 15,\n\t\t\"spacing\": 27\n\t},\n\t\"rubble\": {\n\t\t\"salt\": 920145,\n\t\t\"separation\": 20,\n\t\t\"spacing\": 26\n\t},\n\t\"underground\": {\n\t\t\"salt\": 838677219,\n\t\t\"separation\": 3,\n\t\t\"spacing\": 11\n\t},\n\t\"underground_dungeon\": {\n\t\t\"salt\": 1722690696,\n\t\t\"separation\": 6,\n\t\t\"spacing\": 9\n\t}\n}",
     "cristellib/terralith/structure_toggle_config.json5": "{\n\t\"abandoned_camps\": {\n\t\t\"abandoned_camp\": {\n\t\t\t\"alpine_highlands\": true\n\t\t}\n\t},\n\t\"mage\": {\n\t\t\"mage_complex\": true,\n\t\t\"mage_tower\": true,\n\t\t\"mage_tower_autumn\": true,\n\t\t\"mage_tower_spring\": true,\n\t\t\"mage_tower_summer\": true,\n\t\t\"mage_tower_winter\": true\n\t},\n\t\"rare_dungeon\": {\n\t\t\"spire\": true\n\t},\n\t\"rare_village\": {\n\t\t\"fortified_desert_village\": true,\n\t\t\"fortified_village\": true\n\t},\n\t\"regular\": {\n\t\t\"desert_outpost\": true,\n\t\t\"glacial_hut\": true,\n\t\t\"igloo\": true,\n\t\t\"valley_lodge\": true,\n\t\t\"witch_hut\": true\n\t},\n\t\"rubble\": {\n\t\t\"rubble_desert\": true,\n\t\t\"rubble_forest\": true,\n\t\t\"rubble_jungle\": true,\n\t\t\"rubble_mesa\": true,\n\t\t\"rubble_mountain\": true,\n\t\t\"rubble_taiga\": true\n\t},\n\t\"underground\": {\n\t\t\"underground\": {\n\t\t\t\"giant_bee_hive\": true,\n\t\t\t\"mining_outpost\": true,\n\t\t\t\"oak_cabin\": true,\n\t\t\t\"old_refinery\": true,\n\t\t\t\"sunken_tower\": true\n\t\t}\n\t},\n\t\"underground_dungeon\": {\n\t\t\"underground\": {\n\t\t\t\"frosted_dungeon\": true\n\t\t}\n\t}\n}",
+    "dpbackpacks.json": "{\n  \"configVersion\": 4,\n  \"tiers\": {\n    \"leather\": {\n      \"slots\": 3,\n      \"enabled\": true,\n      \"fireResistant\": false,\n      \"defaultColor\": \"#A06540\"\n    },\n    \"iron\": {\n      \"slots\": 7,\n      \"enabled\": true,\n      \"fireResistant\": false,\n      \"defaultColor\": \"#8E9399\"\n    },\n    \"gold\": {\n      \"slots\": 9,\n      \"enabled\": true,\n      \"fireResistant\": false,\n      \"defaultColor\": \"#C89D28\"\n    },\n    \"diamond\": {\n      \"slots\": 18,\n      \"enabled\": true,\n      \"fireResistant\": false,\n      \"defaultColor\": \"#3BB2B8\"\n    },\n    \"netherite\": {\n      \"slots\": 36,\n      \"enabled\": true,\n      \"fireResistant\": true,\n      \"defaultColor\": \"#4A4448\"\n    }\n  },\n  \"allowNestedBackpacks\": false,\n  \"allowShulkerBoxesInside\": false,\n  \"keepEquippedOnDeath\": false,\n  \"allowRightClickEquip\": true,\n  \"allowGroundPlacement\": true\n}",
     "dpclaims.json": "{\n  \"_info\": \"maxSide \\u003d laengste Seite eines Claims in Bloecken (3 bis 512); maxClaims \\u003d Claims pro Spieler. Admin-Bloecke haben keine Grenzen.\",\n  \"maxSide\": 64,\n  \"maxClaims\": 5,\n  \"maxHeight\": 128\n}",
     "dynamic_fps.json": "{}\n",
     "EndRemastered-Fabric/endrem.json": "{\n  \"USE_EYE_OF_ENDER\": false,\n  \"THROW_EYE_OF_ENDER\": false,\n  \"FRAME_HAS_RANDOM_EYE\": false,\n  \"EYE_BREAK_PROBABILITY\": 10,\n  \"IS_CRYPTIC_EYE_OBTAINABLE\": true,\n  \"CAN_REMOVE_EYE\": true\n}",
@@ -2065,7 +2078,8 @@
     "midnightlib.json": "{\n  \"config_screen_list\": \"MODMENU\"\n}",
     "modmenu.json": "{\n  \"sorting\": \"ascending\",\n  \"count_libraries\": true,\n  \"compact_list\": false,\n  \"count_children\": true,\n  \"mods_button_style\": \"icon\",\n  \"game_menu_button_style\": \"icon\",\n  \"count_hidden_mods\": true,\n  \"mod_count_location\": \"title_screen\",\n  \"hide_mod_links\": false,\n  \"show_libraries\": \"with_config\",\n  \"hide_mod_license\": false,\n  \"hide_badges\": false,\n  \"hide_mod_credits\": false,\n  \"easter_eggs\": true,\n  \"random_java_colors\": false,\n  \"translate_names\": true,\n  \"translate_descriptions\": true,\n  \"update_checker\": true,\n  \"button_update_badge\": true,\n  \"update_channel\": \"release\",\n  \"quick_configure\": true,\n  \"modify_title_screen\": true,\n  \"modify_game_menu\": true,\n  \"hide_config_buttons\": false,\n  \"config_mode\": false,\n  \"disable_drag_and_drop\": false,\n  \"hidden_mods\": [],\n  \"hidden_configs\": [],\n  \"disable_update_checker\": []\n}",
     "momentum.json": "{\n  \"configRevision\": 1,\n  \"enabled\": false,\n  \"allowVehiclePresets\": true,\n  \"drivingPreset\": \"BALANCED\",\n  \"brakeKey\": 83,\n  \"driftKey\": 32,\n  \"movement\": {\n    \"enabled\": true,\n    \"coastDecay\": 0.007,\n    \"accelerationScale\": 5.5,\n    \"brakeDecay\": 0.03,\n    \"forwardPedalScale\": 0.75,\n    \"vehiclePedalBalance\": true,\n    \"comfortableSpeedMultiplier\": 1.25\n  },\n  \"steering\": {\n    \"enabled\": true,\n    \"rampRate\": 0.12,\n    \"centerRate\": 0.42,\n    \"understeer\": 0.5,\n    \"understeerCurve\": 3.0\n  },\n  \"camera\": {\n    \"enabled\": true,\n    \"lock\": false,\n    \"pitch\": 10.0,\n    \"steeringTilt\": 5.0,\n    \"steeringTiltLerp\": 0.1,\n    \"reverseFlip\": true,\n    \"reverseFlipLerp\": 0.2,\n    \"brakeZoomFov\": 10.0,\n    \"comfortBrakeZoom\": false,\n    \"brakeZoomInputScale\": 10.0,\n    \"brakeZoomSpring\": 0.02,\n    \"brakeZoomDamping\": 0.9\n  },\n  \"barHud\": {\n    \"enabled\": true,\n    \"compactDashboard\": true,\n    \"reverseReleaseHint\": true,\n    \"x\": 12,\n    \"y\": -1,\n    \"xFraction\": 0.016,\n    \"marginBottom\": 12,\n    \"totalWidth\": 104,\n    \"totalHeight\": 17,\n    \"barWidth\": 5,\n    \"barSpacing\": 2,\n    \"maxSpeedKmh\": 150.0,\n    \"barColor\": -1,\n    \"boostBarColor\": -10191,\n    \"textOffsetX\": 0,\n    \"textOffsetY\": -10,\n    \"textColor\": -1,\n    \"debug\": false,\n    \"debugX\": -1,\n    \"debugY\": 10,\n    \"debugXFraction\": 0.016\n  },\n  \"cruise\": {\n    \"enabled\": true,\n    \"targetStepKmh\": 5.0,\n    \"minActivationKmh\": 8.0,\n    \"maxTargetKmh\": 150.0,\n    \"resumeThrottleBelowTargetKmh\": 1.5,\n    \"cutThrottleBelowTargetKmh\": 0.2,\n    \"impactCancelMinSpeedKmh\": 15.0,\n    \"impactCancelDropKmh\": 8.0,\n    \"activeColor\": -11141121,\n    \"acceleratingColor\": -11141223,\n    \"coastColor\": -4718600\n  },\n  \"arcadeDrift\": {\n    \"slipAngle\": 3.0,\n    \"slipConvergeRate\": 4.0,\n    \"slipDecay\": 0.9,\n    \"slipDecaySpeedRef\": 0.41,\n    \"boost\": 0.04,\n    \"boostDuration\": 44,\n    \"minTicks\": 60,\n    \"boostEnabled\": true,\n    \"brakeEnabled\": true,\n    \"steerThreshold\": 0.1,\n    \"minHoldTicks\": 0,\n    \"autoTriggerTicks\": 8,\n    \"minSpeedKmh\": 45.0,\n    \"cameraEnabled\": true,\n    \"cameraScale\": 10.0,\n    \"cameraLerpIn\": 0.1,\n    \"cameraLerpOut\": 0.1\n  },\n  \"responsiveDrift\": {\n    \"slipAngle\": 45.0,\n    \"slipConvergeRate\": 0.18,\n    \"slipDecay\": 4.4,\n    \"slipDecaySpeedRef\": 0.6,\n    \"boost\": 0.04,\n    \"boostDuration\": 40,\n    \"minTicks\": 60,\n    \"steerSensitivity\": 2.0,\n    \"steerBuildRate\": 0.08,\n    \"steerDecayRate\": 0.118,\n    \"constantAngle\": false,\n    \"minHoldTicks\": 0,\n    \"autoTriggerTicks\": 10,\n    \"steerThreshold\": 0.7,\n    \"minSpeedKmh\": 45.0,\n    \"boostEnabled\": true,\n    \"brakeEnabled\": true,\n    \"cameraEnabled\": true,\n    \"cameraScale\": 1.8,\n    \"cameraLerpIn\": 0.04,\n    \"cameraLerpOut\": 0.25\n  },\n  \"oDrift\": {\n    \"profile\": \"RESPONSIVE\"\n  },\n  \"sound\": {\n    \"enginePitchCeiling\": 120.0\n  }\n}",
-    "options.txt": "version:5023\r\nao:true\r\nbiomeBlendRadius:2\r\nchunkSectionFadeInTime:0.75\r\ncutoutLeaves:true\r\nenableVsync:true\r\nentityDistanceScaling:1.0\r\nentityShadows:true\r\nforceUnicodeFont:false\r\njapaneseGlyphVariants:false\r\nfov:0.25\r\nfovEffectScale:1.0\r\ndarknessEffectScale:1.0\r\nglintSpeed:0.5\r\nglintStrength:0.75\r\npreferredGraphicsBackend:\"opengl\"\r\ngraphicsPreset:\"custom\"\r\nprioritizeChunkUpdates:0\r\nfullscreen:false\r\nexclusiveFullscreen:false\r\nmacFullscreenMenuVisibility:false\r\ngamma:0.5\r\nguiScale:0\r\ndebugGuiScale:0\r\nmaxAnisotropyBit:2\r\ntextureFiltering:0\r\nmaxFps:120\r\nimprovedTransparency:false\r\ninactivityFpsLimit:\"afk\"\r\nmipmapLevels:4\r\nnarrator:0\r\nparticles:0\r\nreducedDebugInfo:false\r\nrenderClouds:\"true\"\r\ncloudRange:128\r\nrenderDistance:12\r\nsimulationDistance:12\r\nscreenEffectScale:1.0\r\nsoundDevice:\"\"\r\nvignette:true\r\nweatherRadius:10\r\nautoJump:false\r\nrotateWithMinecart:false\r\noperatorItemsTab:false\r\nautoSuggestions:true\r\nchatColors:true\r\nchatLinks:true\r\nchatLinksPrompt:true\r\ndiscrete_mouse_scroll:false\r\ninvertXMouse:false\r\ninvertYMouse:false\r\nrealmsNotifications:true\r\nshowSubtitles:false\r\ndirectionalAudio:false\r\nbobView:true\r\ntoggleCrouch:false\r\ntoggleSprint:false\r\ntoggleAttack:false\r\ntoggleUse:false\r\nsprintWindow:7\r\ndarkMojangStudiosBackground:false\r\nhideLightningFlashes:false\r\nhideSplashTexts:false\r\nmouseSensitivity:0.5\r\ndamageTiltStrength:1.0\r\nhighContrast:false\r\nhighContrastBlockOutline:false\r\nnarratorHotkey:true\r\nresourcePacks:[\"vanilla\",\"serilum_mod_translations\",\"dp_shops_generated_assets\",\"dp_shops_generated_data\",\"file/SPBR-22_6.zip\",\"file/SPBR-Farmer\\u0027s Delight_1.2.zip\",\"file/Fluid \\u0026 Foolish 1.0.1.zip\",\"file/FreshAnimations_v1.11.2_26.1+.zip\",\"file/FA+All_Extensions-v1.10.1.zip\",\"punchy:punchy\",\"file/Fusion Block Transitions v1.0.3 for Minecraft 1.20-1.21.8.zip\",\"file/Fusion Connected Blocks v1.1.0 for Minecraft 1.20-26.2.zip\",\"file/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip\"]\r\nincompatibleResourcePacks:[\"file/SPBR-Farmer\\u0027s Delight_1.2.zip\"]\r\nlastServer:\r\nlang:de_de\r\nchatVisibility:0\r\nchatOpacity:1.0\r\nchatLineSpacing:0.0\r\ntextBackgroundOpacity:0.5\r\nbackgroundForChatOnly:true\r\nhideServerAddress:false\r\nadvancedItemTooltips:false\r\npauseOnLostFocus:true\r\noverrideWidth:0\r\noverrideHeight:0\r\nchatHeightFocused:1.0\r\nchatDelay:0.0\r\nchatHeightUnfocused:0.4375\r\nchatScale:1.0\r\nchatWidth:1.0\r\nnotificationDisplayTime:1.0\r\nuseNativeTransport:true\r\nmainHand:\"right\"\r\nattackIndicator:1\r\ntutorialStep:none\r\nmouseWheelSensitivity:1.0\r\nallowCursorChanges:true\r\nquitShortcuts:true\r\nctrlClickEmulatesRightClick:false\r\nglDebugVerbosity:1\r\nskipMultiplayerWarning:true\r\nhideMatchedNames:true\r\njoinedFirstServer:true\r\nsyncChunkWrites:true\r\nshowAutosaveIndicator:true\r\nallowServerListing:true\r\ninGameNotification:false\r\nsharePresence:\"all\"\r\nonlyShowSecureChat:false\r\nsaveChatDrafts:false\r\npanoramaScrollSpeed:1.0\r\ntelemetryOptInExtra:false\r\nonboardAccessibility:false\r\nmenuBackgroundBlurriness:5\r\nstartedCleanly:true\r\nmusicToast:\"never\"\r\nmusicFrequency:\"DEFAULT\"\r\nkey_key.attack:key.mouse.left\r\nkey_key.use:key.mouse.right\r\nkey_key.forward:key.keyboard.w\r\nkey_key.left:key.keyboard.a\r\nkey_key.back:key.keyboard.s\r\nkey_key.right:key.keyboard.d\r\nkey_key.jump:key.keyboard.space\r\nkey_key.sneak:key.keyboard.left.shift\r\nkey_key.sprint:key.keyboard.left.control\r\nkey_key.drop:key.keyboard.q\r\nkey_key.inventory:key.keyboard.e\r\nkey_key.chat:key.keyboard.t\r\nkey_key.playerlist:key.keyboard.tab\r\nkey_key.pickItem:key.mouse.middle\r\nkey_key.command:key.keyboard.slash\r\nkey_key.friends:key.keyboard.o\r\nkey_key.socialInteractions:key.keyboard.p\r\nkey_key.toggleGui:key.keyboard.f1\r\nkey_key.toggleSpectatorShaderEffects:key.keyboard.f4\r\nkey_key.screenshot:key.keyboard.f2\r\nkey_key.togglePerspective:key.keyboard.f5\r\nkey_key.smoothCamera:key.keyboard.unknown\r\nkey_key.fullscreen:key.keyboard.f11\r\nkey_key.spectatorOutlines:key.keyboard.unknown\r\nkey_key.spectatorHotbar:key.mouse.middle\r\nkey_key.swapOffhand:key.keyboard.f\r\nkey_key.saveToolbarActivator:key.keyboard.c\r\nkey_key.loadToolbarActivator:key.keyboard.x\r\nkey_key.advancements:key.keyboard.unknown\r\nkey_key.quickActions:key.keyboard.unknown\r\nkey_key.debug.overlay:key.keyboard.f3\r\nkey_key.debug.modifier:key.keyboard.f3\r\nkey_key.hotbar.1:key.keyboard.1\r\nkey_key.hotbar.2:key.keyboard.2\r\nkey_key.hotbar.3:key.keyboard.3\r\nkey_key.hotbar.4:key.keyboard.4\r\nkey_key.hotbar.5:key.keyboard.5\r\nkey_key.hotbar.6:key.keyboard.6\r\nkey_key.hotbar.7:key.keyboard.7\r\nkey_key.hotbar.8:key.keyboard.8\r\nkey_key.hotbar.9:key.keyboard.9\r\nkey_key.debug.reloadChunk:key.keyboard.a\r\nkey_key.debug.showHitboxes:key.keyboard.b\r\nkey_key.debug.clearChat:key.keyboard.d\r\nkey_key.debug.crash:key.keyboard.c\r\nkey_key.debug.showChunkBorders:key.keyboard.g\r\nkey_key.debug.showAdvancedTooltips:key.keyboard.h\r\nkey_key.debug.copyRecreateCommand:key.keyboard.i\r\nkey_key.debug.spectate:key.keyboard.n\r\nkey_key.debug.switchGameMode:key.keyboard.f4\r\nkey_key.debug.debugOptions:key.keyboard.f6\r\nkey_key.debug.focusPause:key.keyboard.p\r\nkey_key.debug.dumpDynamicTextures:key.keyboard.s\r\nkey_key.debug.reloadResourcePacks:key.keyboard.t\r\nkey_key.debug.profiling:key.keyboard.l\r\nkey_key.debug.copyLocation:key.keyboard.c\r\nkey_key.debug.dumpVersion:key.keyboard.v\r\nkey_key.debug.profilingChart:key.keyboard.1\r\nkey_key.debug.fpsCharts:key.keyboard.2\r\nkey_key.debug.networkCharts:key.keyboard.3\r\nkey_key.debug.lightmapTexture:key.keyboard.4\r\nkey_key.debug.improvedTransparency:key.keyboard.x\r\nkey_create.keyinfo.toolmenu:key.keyboard.left.alt\r\nkey_create.keyinfo.toolbelt:key.keyboard.left.alt\r\nkey_create.keyinfo.rotate_menu:key.keyboard.unknown\r\nkey_key.ponder.ponder:key.keyboard.w\r\nkey_key.dynamic_fps.toggle_forced:key.keyboard.unknown\r\nkey_key.dynamic_fps.toggle_disabled:key.keyboard.unknown\r\nkey_key.automobility.toggle_vehicle_lights:key.keyboard.h\r\nkey_key.automobility.toggle_vehicle_high_beams:key.keyboard.k\r\nkey_key.automobility.toggle_vehicle_left_signal:key.keyboard.left\r\nkey_key.automobility.toggle_vehicle_right_signal:key.keyboard.right\r\nkey_key.automobility.toggle_vehicle_hazards:key.keyboard.down\r\nkey_key.effortlessbuilding.open_radial_menu:key.keyboard.grave.accent\r\nkey_key.effortlessbuilding.open_modifiers_screen:key.keyboard.right.bracket\r\nkey_key.effortlessbuilding.undo.desc:key.keyboard.keypad.7\r\nkey_key.effortlessbuilding.redo.desc:key.keyboard.keypad.8\r\nkey_key.entityculling.toggle:key.keyboard.unknown\r\nkey_key.entityculling.toggleBoxes:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.position_edit.player:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.position_edit.container:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.peek_locked_slots:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.hotbar_swap.modifier:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.hotbar_swap.reset:key.keyboard.unknown\r\nkey_key.journeymap.minimap_preset:key.keyboard.unknown\r\nkey_key.journeymap.toggle_entity_names:key.keyboard.unknown\r\nkey_key.journeymap.toggle_render_waypoints_map:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen.south:key.keyboard.down\r\nkey_key.journeymap.zoom_in:key.keyboard.keypad.add\r\nkey_key.journeymap.fullscreen.north:key.keyboard.up\r\nkey_key.journeymap.fullscreen_waypoints:key.keyboard.n\r\nkey_key.journeymap.toggle_render_waypoints_world:key.keyboard.unknown\r\nkey_key.journeymap.hold_entity_names:key.keyboard.tab\r\nkey_key.journeymap.fullscreen.east:key.keyboard.right\r\nkey_key.journeymap.zoom_out:key.keyboard.keypad.subtract\r\nkey_key.journeymap.create_waypoint:key.keyboard.b\r\nkey_key.journeymap.fullscreen.disable_buttons:key.keyboard.unknown\r\nkey_key.journeymap.minimap_type:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_create_waypoint:key.keyboard.b\r\nkey_key.journeymap.fullscreen.west:key.keyboard.left\r\nkey_key.journeymap.toggle_waypoints:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_chat_position:key.keyboard.c\r\nkey_key.journeymap.map_toggle_alt:key.keyboard.j\r\nkey_key.journeymap.toggle_render_waypoints:key.keyboard.unknown\r\nkey_key.journeymap.minimap_toggle_alt:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_options:key.keyboard.o\r\nkey_key.journeymap.fullscreen_follow_player:key.keyboard.f\r\nkey_key.debug.reloadLanguages:key.keyboard.j\r\nkey_mapfrontiers.key.open_settings:key.keyboard.f8\r\nkey_key.modmenu.open_menu:key.keyboard.unknown\r\nkey_key.punchy.open_main_menu:key.keyboard.unknown\r\nkey_key.punchy.inspect:key.mouse.5\r\nkey_key.reliable_gliders.deploy:key.keyboard.unknown\r\nkey_key.renderscale.options:key.keyboard.unknown\r\nkey_key.simplevoiceanimations.settings:key.keyboard.unknown\r\nkey_key.toms_storage.open_terminal:key.keyboard.g\r\nkey_key.push_to_talk:key.keyboard.unknown\r\nkey_key.whisper:key.keyboard.unknown\r\nkey_key.mute_microphone:key.keyboard.m\r\nkey_key.disable_voice_chat:key.keyboard.unknown\r\nkey_key.hide_icons:key.keyboard.unknown\r\nkey_key.voice_chat:key.keyboard.v\r\nkey_key.voice_chat_settings:key.keyboard.unknown\r\nkey_key.voice_chat_group:key.keyboard.unknown\r\nkey_key.voice_chat_toggle_recording:key.keyboard.unknown\r\nkey_key.voice_chat_adjust_volumes:key.keyboard.unknown\r\nkey_key.wover.story_journal:key.keyboard.unknown\r\nkey_zoomify.key.zoom:key.mouse.4\r\nkey_zoomify.key.zoom.secondary:key.keyboard.unknown\r\nkey_iris.keybind.reload:key.keyboard.unknown\r\nkey_iris.keybind.toggleShaders:key.keyboard.f10\r\nkey_iris.keybind.shaderPackSelection:key.keyboard.unknown\r\nkey_iris.keybind.wireframe:key.keyboard.unknown\r\nkey_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown\r\nkey_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.unknown\r\nkey_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.unknown\r\nkey_key.punchy_moves.camera_toggle_v:key.keyboard.v\r\nkey_key.punchy_moves.camera_editor:key.keyboard.f7\r\nkey_key.punchy_moves.free_camera:key.keyboard.b\r\nkey_key.punchy_moves.emote_menu:key.keyboard.c\r\nkey_key.punchy_moves.emote.hello:key.keyboard.h\r\nkey_key.punchy_moves.emote.hello_b:key.keyboard.j\r\nkey_key.punchy_moves.emote.cool_emote:key.keyboard.k\r\nkey_key.punchy_moves.emote.shuuba_dance:key.keyboard.l\r\nsoundCategory_master:1.0\r\nsoundCategory_music:0.0\r\nsoundCategory_record:1.0\r\nsoundCategory_weather:1.0\r\nsoundCategory_block:1.0\r\nsoundCategory_hostile:1.0\r\nsoundCategory_neutral:1.0\r\nsoundCategory_player:1.0\r\nsoundCategory_ambient:1.0\r\nsoundCategory_voice:1.0\r\nsoundCategory_ui:1.0\r\nmodelPart_cape:true\r\nmodelPart_jacket:true\r\nmodelPart_left_sleeve:true\r\nmodelPart_right_sleeve:true\r\nmodelPart_left_pants_leg:true\r\nmodelPart_right_pants_leg:true\r\nmodelPart_hat:true\r\ndebugifyTelemetry:0\r\n",
+    "music_disc_maker-client.properties": "#Music Disc Maker client settings. showNowPlaying: show \"Now Playing\" when a music disc starts, for every disc and every mod. showAlbumArt: show the album art in custom disc tooltips.\r\n#Thu Dec 03 16:08:08 CET 2026\r\nshowAlbumArt=true\r\nshowNowPlaying=false\r\n",
+    "options.txt": "version:5023\r\nao:true\r\nbiomeBlendRadius:2\r\nchunkSectionFadeInTime:0.75\r\ncutoutLeaves:true\r\nenableVsync:true\r\nentityDistanceScaling:1.0\r\nentityShadows:true\r\nforceUnicodeFont:false\r\njapaneseGlyphVariants:false\r\nfov:0.25\r\nfovEffectScale:1.0\r\ndarknessEffectScale:1.0\r\nglintSpeed:0.5\r\nglintStrength:0.75\r\npreferredGraphicsBackend:\"opengl\"\r\ngraphicsPreset:\"custom\"\r\nprioritizeChunkUpdates:0\r\nfullscreen:false\r\nexclusiveFullscreen:false\r\nmacFullscreenMenuVisibility:false\r\ngamma:0.5\r\nguiScale:0\r\ndebugGuiScale:0\r\nmaxAnisotropyBit:2\r\ntextureFiltering:0\r\nmaxFps:120\r\nimprovedTransparency:false\r\ninactivityFpsLimit:\"afk\"\r\nmipmapLevels:4\r\nnarrator:0\r\nparticles:0\r\nreducedDebugInfo:false\r\nrenderClouds:\"true\"\r\ncloudRange:128\r\nrenderDistance:12\r\nsimulationDistance:12\r\nscreenEffectScale:1.0\r\nsoundDevice:\"\"\r\nvignette:true\r\nweatherRadius:10\r\nautoJump:false\r\nrotateWithMinecart:false\r\noperatorItemsTab:false\r\nautoSuggestions:true\r\nchatColors:true\r\nchatLinks:true\r\nchatLinksPrompt:true\r\ndiscrete_mouse_scroll:false\r\ninvertXMouse:false\r\ninvertYMouse:false\r\nrealmsNotifications:true\r\nshowSubtitles:false\r\ndirectionalAudio:false\r\nbobView:true\r\ntoggleCrouch:false\r\ntoggleSprint:false\r\ntoggleAttack:false\r\ntoggleUse:false\r\nsprintWindow:7\r\ndarkMojangStudiosBackground:false\r\nhideLightningFlashes:false\r\nhideSplashTexts:false\r\nmouseSensitivity:0.5\r\ndamageTiltStrength:1.0\r\nhighContrast:false\r\nhighContrastBlockOutline:false\r\nnarratorHotkey:true\r\nresourcePacks:[\"vanilla\",\"serilum_mod_translations\",\"dp_shops_generated_assets\",\"dp_shops_generated_data\",\"file/SPBR-22_6.zip\",\"file/SPBR-Farmer\\u0027s Delight_1.2.zip\",\"file/Fluid \\u0026 Foolish 1.0.1.zip\",\"file/FreshAnimations_v1.11.2_26.1+.zip\",\"file/FA+All_Extensions-v1.10.1.zip\",\"punchy:punchy\",\"file/Fusion Block Transitions v1.0.3 for Minecraft 1.20-1.21.8.zip\",\"file/Fusion Connected Blocks v1.1.0 for Minecraft 1.20-26.2.zip\",\"file/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip\"]\r\nincompatibleResourcePacks:[\"file/SPBR-Farmer\\u0027s Delight_1.2.zip\"]\r\nlastServer:\r\nlang:de_de\r\nchatVisibility:0\r\nchatOpacity:1.0\r\nchatLineSpacing:0.0\r\ntextBackgroundOpacity:0.5\r\nbackgroundForChatOnly:true\r\nhideServerAddress:false\r\nadvancedItemTooltips:false\r\npauseOnLostFocus:true\r\noverrideWidth:0\r\noverrideHeight:0\r\nchatHeightFocused:1.0\r\nchatDelay:0.0\r\nchatHeightUnfocused:0.4375\r\nchatScale:1.0\r\nchatWidth:1.0\r\nnotificationDisplayTime:1.0\r\nuseNativeTransport:true\r\nmainHand:\"right\"\r\nattackIndicator:1\r\ntutorialStep:none\r\nmouseWheelSensitivity:1.0\r\nallowCursorChanges:true\r\nquitShortcuts:true\r\nctrlClickEmulatesRightClick:false\r\nglDebugVerbosity:1\r\nskipMultiplayerWarning:true\r\nhideMatchedNames:true\r\njoinedFirstServer:true\r\nsyncChunkWrites:true\r\nshowAutosaveIndicator:true\r\nallowServerListing:true\r\ninGameNotification:false\r\nsharePresence:\"all\"\r\nonlyShowSecureChat:false\r\nsaveChatDrafts:false\r\npanoramaScrollSpeed:1.0\r\ntelemetryOptInExtra:false\r\nonboardAccessibility:false\r\nmenuBackgroundBlurriness:5\r\nstartedCleanly:true\r\nmusicToast:\"never\"\r\nmusicFrequency:\"DEFAULT\"\r\nkey_key.attack:key.mouse.left\r\nkey_key.use:key.mouse.right\r\nkey_key.forward:key.keyboard.w\r\nkey_key.left:key.keyboard.a\r\nkey_key.back:key.keyboard.s\r\nkey_key.right:key.keyboard.d\r\nkey_key.jump:key.keyboard.space\r\nkey_key.sneak:key.keyboard.left.shift\r\nkey_key.sprint:key.keyboard.left.control\r\nkey_key.drop:key.keyboard.q\r\nkey_key.inventory:key.keyboard.e\r\nkey_key.chat:key.keyboard.t\r\nkey_key.playerlist:key.keyboard.tab\r\nkey_key.pickItem:key.mouse.middle\r\nkey_key.command:key.keyboard.slash\r\nkey_key.friends:key.keyboard.o\r\nkey_key.socialInteractions:key.keyboard.p\r\nkey_key.toggleGui:key.keyboard.f1\r\nkey_key.toggleSpectatorShaderEffects:key.keyboard.f4\r\nkey_key.screenshot:key.keyboard.f2\r\nkey_key.togglePerspective:key.keyboard.unknown\r\nkey_key.smoothCamera:key.keyboard.unknown\r\nkey_key.fullscreen:key.keyboard.f11\r\nkey_key.spectatorOutlines:key.keyboard.unknown\r\nkey_key.spectatorHotbar:key.mouse.middle\r\nkey_key.swapOffhand:key.keyboard.f\r\nkey_key.saveToolbarActivator:key.keyboard.c\r\nkey_key.loadToolbarActivator:key.keyboard.x\r\nkey_key.advancements:key.keyboard.unknown\r\nkey_key.quickActions:key.keyboard.unknown\r\nkey_key.debug.overlay:key.keyboard.f3\r\nkey_key.debug.modifier:key.keyboard.f3\r\nkey_key.hotbar.1:key.keyboard.1\r\nkey_key.hotbar.2:key.keyboard.2\r\nkey_key.hotbar.3:key.keyboard.3\r\nkey_key.hotbar.4:key.keyboard.4\r\nkey_key.hotbar.5:key.keyboard.5\r\nkey_key.hotbar.6:key.keyboard.6\r\nkey_key.hotbar.7:key.keyboard.7\r\nkey_key.hotbar.8:key.keyboard.8\r\nkey_key.hotbar.9:key.keyboard.9\r\nkey_key.debug.reloadChunk:key.keyboard.a\r\nkey_key.debug.showHitboxes:key.keyboard.b\r\nkey_key.debug.clearChat:key.keyboard.d\r\nkey_key.debug.crash:key.keyboard.c\r\nkey_key.debug.showChunkBorders:key.keyboard.g\r\nkey_key.debug.showAdvancedTooltips:key.keyboard.h\r\nkey_key.debug.copyRecreateCommand:key.keyboard.i\r\nkey_key.debug.spectate:key.keyboard.n\r\nkey_key.debug.switchGameMode:key.keyboard.f4\r\nkey_key.debug.debugOptions:key.keyboard.f6\r\nkey_key.debug.focusPause:key.keyboard.p\r\nkey_key.debug.dumpDynamicTextures:key.keyboard.s\r\nkey_key.debug.reloadResourcePacks:key.keyboard.t\r\nkey_key.debug.profiling:key.keyboard.l\r\nkey_key.debug.copyLocation:key.keyboard.c\r\nkey_key.debug.dumpVersion:key.keyboard.v\r\nkey_key.debug.profilingChart:key.keyboard.1\r\nkey_key.debug.fpsCharts:key.keyboard.2\r\nkey_key.debug.networkCharts:key.keyboard.3\r\nkey_key.debug.lightmapTexture:key.keyboard.4\r\nkey_key.debug.improvedTransparency:key.keyboard.x\r\nkey_create.keyinfo.toolmenu:key.keyboard.left.alt\r\nkey_create.keyinfo.toolbelt:key.keyboard.left.alt\r\nkey_create.keyinfo.rotate_menu:key.keyboard.unknown\r\nkey_key.ponder.ponder:key.keyboard.w\r\nkey_key.dynamic_fps.toggle_forced:key.keyboard.unknown\r\nkey_key.dynamic_fps.toggle_disabled:key.keyboard.unknown\r\nkey_key.automobility.toggle_vehicle_lights:key.keyboard.h\r\nkey_key.automobility.toggle_vehicle_high_beams:key.keyboard.k\r\nkey_key.automobility.toggle_vehicle_left_signal:key.keyboard.left\r\nkey_key.automobility.toggle_vehicle_right_signal:key.keyboard.right\r\nkey_key.automobility.toggle_vehicle_hazards:key.keyboard.down\r\nkey_key.effortlessbuilding.open_radial_menu:key.keyboard.grave.accent\r\nkey_key.effortlessbuilding.open_modifiers_screen:key.keyboard.right.bracket\r\nkey_key.effortlessbuilding.undo.desc:key.keyboard.keypad.7\r\nkey_key.effortlessbuilding.redo.desc:key.keyboard.keypad.8\r\nkey_key.entityculling.toggle:key.keyboard.unknown\r\nkey_key.entityculling.toggleBoxes:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.position_edit.player:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.position_edit.container:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.peek_locked_slots:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.hotbar_swap.modifier:key.keyboard.unknown\r\nkey_inventorymanagement.keybind.hotbar_swap.reset:key.keyboard.unknown\r\nkey_key.journeymap.minimap_preset:key.keyboard.unknown\r\nkey_key.journeymap.toggle_entity_names:key.keyboard.unknown\r\nkey_key.journeymap.toggle_render_waypoints_map:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen.south:key.keyboard.down\r\nkey_key.journeymap.zoom_in:key.keyboard.keypad.add\r\nkey_key.journeymap.fullscreen.north:key.keyboard.up\r\nkey_key.journeymap.fullscreen_waypoints:key.keyboard.n\r\nkey_key.journeymap.toggle_render_waypoints_world:key.keyboard.unknown\r\nkey_key.journeymap.hold_entity_names:key.keyboard.tab\r\nkey_key.journeymap.fullscreen.east:key.keyboard.right\r\nkey_key.journeymap.zoom_out:key.keyboard.keypad.subtract\r\nkey_key.journeymap.create_waypoint:key.keyboard.b\r\nkey_key.journeymap.fullscreen.disable_buttons:key.keyboard.unknown\r\nkey_key.journeymap.minimap_type:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_create_waypoint:key.keyboard.b\r\nkey_key.journeymap.fullscreen.west:key.keyboard.left\r\nkey_key.journeymap.toggle_waypoints:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_chat_position:key.keyboard.c\r\nkey_key.journeymap.map_toggle_alt:key.keyboard.j\r\nkey_key.journeymap.toggle_render_waypoints:key.keyboard.unknown\r\nkey_key.journeymap.minimap_toggle_alt:key.keyboard.unknown\r\nkey_key.journeymap.fullscreen_options:key.keyboard.o\r\nkey_key.journeymap.fullscreen_follow_player:key.keyboard.f\r\nkey_key.debug.reloadLanguages:key.keyboard.unknown\r\nkey_mapfrontiers.key.open_settings:key.keyboard.f8\r\nkey_key.modmenu.open_menu:key.keyboard.unknown\r\nkey_key.punchy.open_main_menu:key.keyboard.unknown\r\nkey_key.punchy.inspect:key.mouse.5\r\nkey_key.reliable_gliders.deploy:key.keyboard.unknown\r\nkey_key.renderscale.options:key.keyboard.unknown\r\nkey_key.simplevoiceanimations.settings:key.keyboard.unknown\r\nkey_key.toms_storage.open_terminal:key.keyboard.g\r\nkey_key.push_to_talk:key.keyboard.unknown\r\nkey_key.whisper:key.keyboard.unknown\r\nkey_key.mute_microphone:key.keyboard.m\r\nkey_key.disable_voice_chat:key.keyboard.unknown\r\nkey_key.hide_icons:key.keyboard.unknown\r\nkey_key.voice_chat:key.keyboard.v\r\nkey_key.voice_chat_settings:key.keyboard.unknown\r\nkey_key.voice_chat_group:key.keyboard.unknown\r\nkey_key.voice_chat_toggle_recording:key.keyboard.unknown\r\nkey_key.voice_chat_adjust_volumes:key.keyboard.unknown\r\nkey_key.wover.story_journal:key.keyboard.unknown\r\nkey_zoomify.key.zoom:key.mouse.4\r\nkey_zoomify.key.zoom.secondary:key.keyboard.unknown\r\nkey_iris.keybind.reload:key.keyboard.unknown\r\nkey_iris.keybind.toggleShaders:key.keyboard.f10\r\nkey_iris.keybind.shaderPackSelection:key.keyboard.unknown\r\nkey_iris.keybind.wireframe:key.keyboard.unknown\r\nkey_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown\r\nkey_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.unknown\r\nkey_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.unknown\r\nkey_key.punchy_moves.camera_toggle_v:key.keyboard.f5\r\nkey_key.punchy_moves.camera_editor:key.keyboard.f7\r\nkey_key.punchy_moves.free_camera:key.keyboard.unknown\r\nkey_key.punchy_moves.emote_menu:key.keyboard.c\r\nkey_key.punchy_moves.emote.hello:key.keyboard.h\r\nkey_key.punchy_moves.emote.hello_b:key.keyboard.unknown\r\nkey_key.punchy_moves.emote.cool_emote:key.keyboard.k\r\nkey_key.punchy_moves.emote.shuuba_dance:key.keyboard.l\r\nsoundCategory_master:1.0\r\nsoundCategory_music:0.0\r\nsoundCategory_record:1.0\r\nsoundCategory_weather:1.0\r\nsoundCategory_block:1.0\r\nsoundCategory_hostile:1.0\r\nsoundCategory_neutral:1.0\r\nsoundCategory_player:1.0\r\nsoundCategory_ambient:1.0\r\nsoundCategory_voice:1.0\r\nsoundCategory_ui:1.0\r\nmodelPart_cape:true\r\nmodelPart_jacket:true\r\nmodelPart_left_sleeve:true\r\nmodelPart_right_sleeve:true\r\nmodelPart_left_pants_leg:true\r\nmodelPart_right_pants_leg:true\r\nmodelPart_hat:true\r\ndebugifyTelemetry:0\r\n",
     "ponder-client.json": "{\n  \"comfyReading\": {\n    \"comment\": \"Slow down a ponder scene whenever there is text on screen.\",\n    \"value\": true\n  },\n  \"editingMode\": {\n    \"comment\": \"Show additional info in the ponder view and reload scene scripts more frequently.\",\n    \"value\": false\n  },\n  \"placementAssist\": {\n    \"comment\": \"Settings for the Placement Assist\",\n    \"indicatorType\": {\n      \"comment\": [\n        \"What indicator should be used when showing where the assisted placement ends up relative to your crosshair\",\n        \"Choose 'NONE' to disable the Indicator altogether\",\n        \"Allowed Values: TEXTURE, TRIANGLE, NONE\"\n      ],\n      \"value\": \"TEXTURE\"\n    },\n    \"indicatorScale\": {\n      \"comment\": [\n        \"Change the size of the Indicator by this multiplier\",\n        \"Default: 1.0\",\n        \"Range: 0.0 ~ 3.4028235E38\"\n      ],\n      \"value\": 1.0\n    }\n  }\n}",
     "punchy_moves/face.json": "{\n  \"faces\": true,\n  \"over_hat\": false,\n  \"on_other_players\": true,\n  \"brows\": true,\n  \"blinking\": true,\n  \"glances\": true,\n  \"blink_seconds\": 3.6,\n  \"daydream_seconds\": 30.0,\n  \"sparkle\": \"off\",\n  \"sparkle_color\": \"#FFFFFF\",\n  \"line_color\": \"auto\",\n  \"glow\": {\n    \"whites\": false,\n    \"pupils\": false,\n    \"brows\": false,\n    \"sparkles\": false\n  },\n  \"glow_effects\": {\n    \"bloom\": false,\n    \"glare\": false,\n    \"trail\": false,\n    \"tracer\": false\n  },\n  \"glow_effect_strengths\": {\n    \"bloom\": 1.0,\n    \"glare\": 1.0,\n    \"trail\": 1.0,\n    \"tracer\": 1.0\n  },\n  \"glow_color\": \"auto\",\n  \"trail_color\": \"auto\",\n  \"eyes_apart\": false,\n  \"right_eye\": {\n    \"glow\": {\n      \"whites\": false,\n      \"pupils\": false,\n      \"brows\": false,\n      \"sparkles\": false\n    },\n    \"glow_effects\": {\n      \"bloom\": false,\n      \"glare\": false,\n      \"trail\": false,\n      \"tracer\": false\n    },\n    \"glow_effect_strengths\": {\n      \"bloom\": 1.0,\n      \"glare\": 1.0,\n      \"trail\": 1.0,\n      \"tracer\": 1.0\n    },\n    \"glow_color\": \"auto\",\n    \"trail_color\": \"auto\"\n  },\n  \"glow_strength\": 1.0,\n  \"glow_pulse\": false,\n  \"glow_night_only\": false,\n  \"lid_colors\": {},\n  \"right_lid_colors\": {},\n  \"hat_layers\": {},\n  \"personality\": \"classic\",\n  \"personalities\": {},\n  \"expression_strength\": 1.0,\n  \"blush\": true,\n  \"blush_color\": \"auto\",\n  \"tired_eyes\": \"rings\",\n  \"ring_color\": \"auto\",\n  \"reactions\": {\n    \"gaze\": true,\n    \"still\": true,\n    \"fidget\": true,\n    \"daydream\": true,\n    \"stride\": true,\n    \"sidestep\": true,\n    \"backpedal\": true,\n    \"kickoff\": true,\n    \"dash\": true,\n    \"marathon\": true,\n    \"skid\": true,\n    \"crouch\": true,\n    \"duck\": true,\n    \"sneak\": true,\n    \"prone\": true,\n    \"tightrope\": true,\n    \"vertigo\": true,\n    \"liftoff\": true,\n    \"leap\": true,\n    \"ascent\": true,\n    \"plunge\": true,\n    \"freefall\": true,\n    \"touchdown\": true,\n    \"stumble\": true,\n    \"thud\": true,\n    \"cannonball\": true,\n    \"splash\": true,\n    \"scald\": true,\n    \"spin\": true,\n    \"float\": true,\n    \"glide\": true,\n    \"boost\": true,\n    \"bank\": true,\n    \"jet\": true,\n    \"hover\": true,\n    \"zoom\": true,\n    \"shimmy\": true,\n    \"scramble\": true,\n    \"descend\": true,\n    \"wade\": true,\n    \"paddle\": true,\n    \"surface\": true,\n    \"dolphin\": true,\n    \"submerged\": true,\n    \"breathless\": true,\n    \"lava\": true,\n    \"drizzle\": true,\n    \"flash\": true,\n    \"mounted\": true,\n    \"sail\": true,\n    \"gallop\": true,\n    \"rail\": true,\n    \"saddle\": true,\n    \"skyride\": true,\n    \"voyage\": true,\n    \"carrying\": true,\n    \"strike\": true,\n    \"smash\": true,\n    \"slam\": true,\n    \"lunge\": true,\n    \"struck\": true,\n    \"blindside\": true,\n    \"wounded\": true,\n    \"fading\": true,\n    \"guard\": true,\n    \"aim\": true,\n    \"load\": true,\n    \"release\": true,\n    \"windup\": true,\n    \"hurl\": true,\n    \"recoil\": true,\n    \"swap\": true,\n    \"equip\": true,\n    \"mine\": true,\n    \"tinker\": true,\n    \"brush\": true,\n    \"ignite\": true,\n    \"shear\": true,\n    \"toss\": true,\n    \"pearl\": true,\n    \"brew\": true,\n    \"scope\": true,\n    \"munch\": true,\n    \"sip\": true,\n    \"toot\": true,\n    \"study\": true,\n    \"chart\": true,\n    \"glow\": true,\n    \"cast\": true,\n    \"nibble\": true,\n    \"reel\": true,\n    \"scorch\": true,\n    \"chill\": true,\n    \"shiver\": true,\n    \"doze\": true,\n    \"dim\": true,\n    \"woozy\": true,\n    \"queasy\": true,\n    \"boosted\": true,\n    \"ghost\": true,\n    \"beacon\": true,\n    \"hungry\": true,\n    \"levelup\": true,\n    \"night\": true,\n    \"hellish\": true,\n    \"void\": true,\n    \"deep\": true,\n    \"frosty\": true,\n    \"swelter\": true,\n    \"bloom\": true,\n    \"eerie\": true,\n    \"cozy\": true,\n    \"jam\": true,\n    \"spooked\": true,\n    \"brace\": true,\n    \"dread\": true,\n    \"noticed\": true,\n    \"adore\": true,\n    \"emote\": true\n  },\n  \"trigger_looks\": {}\n}",
     "punchy_moves/faces/218e5a4f8482d61c0e6d66a48cf487a6e4762fd2.txt": "........\n........\n........\n........\n........\n.bb..bb.\n.ep..pe.\n........\n",
@@ -2080,8 +2094,8 @@
     "roughlyenoughitems/config.json5": "{\n\t\"basics\": {\n\t\t\"favorites\": [],\n\t\t\"hiddenFavorites\": [],\n\t\t\"displayHistory\": [],\n\t\t\"cheating\": true,\n\t\t\"favoritesEnabled\": true,\n\t\t\"reduceMotion\": false,\n\t\t\"keyBindings\": {\n\t\t\t\"useNativeKeybinds\": false,\n\t\t\t\"recipeKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.r\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"usageKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.u\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"hideKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.o\",\n\t\t\t\t\"modifier\": 2\n\t\t\t},\n\t\t\t\"previousPageKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.unknown\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"nextPageKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.unknown\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"focusSearchFieldKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.unknown\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"copyRecipeIdentifierKeybind\": {\n\t\t\t\t\"keyCode\": \"key.mouse.middle\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"favoriteKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.a\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"exportImageKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.f8\",\n\t\t\t\t\"modifier\": 0\n\t\t\t},\n\t\t\t\"previousScreenKeybind\": {\n\t\t\t\t\"keyCode\": \"key.keyboard.backspace\",\n\t\t\t\t\"modifier\": 0\n\t\t\t}\n\t\t},\n\t\t// Declares whether REI is visible.\n\t\t\"overlayVisible\": true,\n\t\t\"cheatingStyle\": \"GRAB\"\n\t},\n\t\"appearance\": {\n\t\t\"recipeScreenType\": \"ORIGINAL\",\n\t\t// Declares the appearance of REI windows.\n\t\t\"theme\": \"LIGHT\",\n\t\t\"layout\": {\n\t\t\t// Declares the position of the search field.\n\t\t\t\"searchFieldLocation\": \"CENTER\",\n\t\t\t// Declares the position of the config button.\n\t\t\t\"configButtonLocation\": \"LOWER\",\n\t\t\t// Declares whether the craftable filter button is enabled.\n\t\t\t\"showCraftableOnlyButton\": true\n\t\t},\n\t\t// Declares the appearance of recipe's border.\n\t\t\"recipeBorder\": \"DEFAULT\",\n\t\t// Declares whether entry panel is scrolled.\n\t\t\"scrollingEntryListWidget\": false,\n\t\t// Declares whether entry panel should be invisible when not searching\n\t\t\"hideEntryPanelIfIdle\": false,\n\t\t\"rainbow\": false,\n\t\t\"horizontalEntriesBoundaries\": 1.0,\n\t\t\"verticalEntriesBoundaries\": 1.0,\n\t\t\"horizontalEntriesBoundariesColumns\": 50,\n\t\t\"verticalEntriesBoundariesRows\": 1000,\n\t\t\"horizontalEntriesBoundariesAlignment\": 1.0,\n\t\t\"verticalEntriesBoundariesAlignment\": 0.5,\n\t\t\"favoritesHorizontalEntriesBoundaries\": 1.0,\n\t\t\"favoritesHorizontalEntriesBoundariesColumns\": 50,\n\t\t\"syntaxHighlightingMode\": \"COLORFUL\",\n\t\t\"isFocusModeZoomed\": false\n\t},\n\t\"functionality\": {\n\t\t\"inputMethod\": null,\n\t\t// Declares whether REI should remove the recipe book.\n\t\t\"disableRecipeBook\": false,\n\t\t// Declares whether mob effects should be on the left side instead of the right side.\n\t\t\"leftSideMobEffects\": false,\n\t\t// Declares whether subsets is enabled.\n\t\t\"isSubsetsEnabled\": false,\n\t\t\"allowInventoryHighlighting\": true,\n\t\t\"inventoryHighlightingDarkenOpacity\": 0.85,\n\t\t\"inventoryHighlightingOpacity\": 1.0,\n\t\t\"itemCheatingMode\": \"REI_LIKE\"\n\t},\n\t\"advanced\": {\n\t\t\"tooltips\": {\n\t\t\t// Declares whether REI should append mod names to entries.\n\t\t\t\"appendModNames\": true,\n\t\t\t// Declares whether favorites tooltip should be displayed.\n\t\t\t\"displayFavoritesTooltip\": false,\n\t\t\t\"displayIMEHints\": true\n\t\t},\n\t\t\"layout\": {\n\t\t\t// The ordering of the items on the entry panel.\n\t\t\t\"entryPanelOrdering\": \"REGISTRY_ASCENDING\",\n\t\t\t// Declares the maximum amount of recipes displayed in a page if possible.\n\t\t\t\"maxRecipesPerPage\": 8,\n\t\t\t// Declares the maximum amount of recipes displayed in a page if possible.\n\t\t\t\"maxRecipesPageHeight\": 300,\n\t\t\t// Declares whether entry rendering time should be debugged.\n\t\t\t\"debugRenderTimeRequired\": false,\n\t\t\t// Merges displays with equal contents under 1 display.\n\t\t\t\"mergeDisplayUnderOne\": true,\n\t\t\t\"favoriteAddWidgetMode\": \"ALWAYS_VISIBLE\"\n\t\t},\n\t\t\"accessibility\": {\n\t\t\t\"entrySize\": 1.5,\n\t\t\t// Declares the position of the entry panel.\n\t\t\t\"displayPanelLocation\": \"RIGHT\",\n\t\t\t// Declares how the scrollbar in composite screen should act.\n\t\t\t\"compositeScrollBarPermanent\": false,\n\t\t\t\"toastDisplayedOnCopyIdentifier\": true,\n\t\t\t// Declares whether REI should use compact tabs for categories.\n\t\t\t\"useCompactTabs\": true,\n\t\t\t// Declares whether REI should use compact tab buttons for categories.\n\t\t\t\"useCompactTabButtons\": false\n\t\t},\n\t\t\"search\": {\n\t\t\t// Declares whether search time should be debugged.\n\t\t\t\"debugSearchTimeRequired\": false,\n\t\t\t// Declares whether REI should search async.\n\t\t\t\"asyncSearch\": true,\n\t\t\t// Declares how many entries should be grouped one async search.\n\t\t\t\"asyncSearchPartitionSize\": 100,\n\t\t\t\"patchAsyncThreadCrash\": true,\n\t\t\t\"tooltipSearch\": \"ALWAYS\",\n\t\t\t\"tagSearch\": \"PREFIX\",\n\t\t\t\"identifierSearch\": \"ALWAYS\",\n\t\t\t\"modSearch\": \"PREFIX\"\n\t\t},\n\t\t\"commands\": {\n\t\t\t// Declares the command used to change gamemode.\n\t\t\t\"gamemodeCommand\": \"/gamemode {gamemode}\",\n\t\t\t// Declares the command used in servers to cheat items.\n\t\t\t\"giveCommand\": \"/give {player_name} {item_identifier}{nbt} {count}\",\n\t\t\t// Declares the command used to change weather.\n\t\t\t\"weatherCommand\": \"/weather {weather}\",\n\t\t\t// Declares the command used to change time.\n\t\t\t\"timeCommand\": \"/time set {time}\"\n\t\t},\n\t\t\"miscellaneous\": {\n\t\t\t// Declares whether arrows in containers should be clickable.\n\t\t\t\"clickableRecipeArrows\": true,\n\t\t\t\"registerRecipesInAnotherThread\": true,\n\t\t\t\"cachingFastEntryRendering\": false,\n\t\t\t\"cachingDisplayLookup\": true,\n\t\t\t// Controls whether REI synthesizes recipe displays from the client's own data packs, for servers that do not sync recipe data. NEVER: off; AUTO: load locally as a fallback until the server syncs displays; ALWAYS: load locally even when the server provides displays.\n\t\t\t\"forceLocalRecipes\": \"AUTO\",\n\t\t\t\"categorySettings\": {\n\t\t\t\t\"filteringQuickCraftCategories\": { },\n\t\t\t\t\"categoryOrdering\": [\n\t\t\t\t\t\"minecraft:plugins/crafting\",\n\t\t\t\t\t\"minecraft:plugins/smelting\",\n\t\t\t\t\t\"minecraft:plugins/smoking\",\n\t\t\t\t\t\"minecraft:plugins/blasting\",\n\t\t\t\t\t\"minecraft:plugins/campfire\",\n\t\t\t\t\t\"minecraft:plugins/stone_cutting\",\n\t\t\t\t\t\"minecraft:plugins/fuel\",\n\t\t\t\t\t\"minecraft:plugins/brewing\",\n\t\t\t\t\t\"minecraft:plugins/composting\",\n\t\t\t\t\t\"minecraft:plugins/stripping\",\n\t\t\t\t\t\"minecraft:plugins/smithing\",\n\t\t\t\t\t\"minecraft:plugins/anvil\",\n\t\t\t\t\t\"minecraft:plugins/beacon_base\",\n\t\t\t\t\t\"minecraft:plugins/beacon_payment\",\n\t\t\t\t\t\"minecraft:plugins/tilling\",\n\t\t\t\t\t\"minecraft:plugins/pathing\",\n\t\t\t\t\t\"minecraft:plugins/waxing\",\n\t\t\t\t\t\"minecraft:plugins/wax_scraping\",\n\t\t\t\t\t\"minecraft:plugins/oxidizing\",\n\t\t\t\t\t\"minecraft:plugins/oxidation_scraping\",\n\t\t\t\t\t\"rechiseled:chiseling\",\n\t\t\t\t\t\"jeitrades:villager_trades\",\n\t\t\t\t\t\"jeitrades:bartering\",\n\t\t\t\t\t\"farmersdelight:plugin/cooking\",\n\t\t\t\t\t\"farmersdelight:plugin/cutting\",\n\t\t\t\t\t\"farmersdelight:plugin/decomposition\",\n\t\t\t\t\t\"create:automatic_brewing\",\n\t\t\t\t\t\"create:automatic_packing\",\n\t\t\t\t\t\"create:automatic_shapeless\",\n\t\t\t\t\t\"create:block_cutting\",\n\t\t\t\t\t\"create:crushing\",\n\t\t\t\t\t\"create:deploying\",\n\t\t\t\t\t\"create:draining\",\n\t\t\t\t\t\"create:fan_blasting\",\n\t\t\t\t\t\"create:fan_haunting\",\n\t\t\t\t\t\"create:fan_smoking\",\n\t\t\t\t\t\"create:fan_washing\",\n\t\t\t\t\t\"create:item_application\",\n\t\t\t\t\t\"create:mechanical_crafting\",\n\t\t\t\t\t\"create:milling\",\n\t\t\t\t\t\"create:mixing\",\n\t\t\t\t\t\"create:mystery_conversion\",\n\t\t\t\t\t\"create:packing\",\n\t\t\t\t\t\"create:pressing\",\n\t\t\t\t\t\"create:sandpaper_polishing\",\n\t\t\t\t\t\"create:sawing\",\n\t\t\t\t\t\"create:sequenced_assembly\",\n\t\t\t\t\t\"create:spout_filling\",\n\t\t\t\t\t\"betterarcheology:identifying\",\n\t\t\t\t\t\"roughlyenoughitems:plugins/information\",\n\t\t\t\t\t\"minecraft:plugins/tag\"\n\t\t\t\t],\n\t\t\t\t\"hiddenCategories\": []\n\t\t\t}\n\t\t},\n\t\t\"filtering\": {\n\t\t\t\"filteredStacks\": [],\n\t\t\t\"shouldFilterDisplays\": true,\n\t\t\t\"filteringRules\": [\n\t\t\t\t\"{id:\\\"roughlyenoughitems:manual\\\",rule:{}}\",\n\t\t\t\t\"{id:\\\"roughlyenoughitems:basic\\\",rule:{}}\",\n\t\t\t\t\"{id:\\\"roughlyenoughitems:hidden_from_recipe_viewers\\\",rule:{}}\"\n\t\t\t]\n\t\t}\n\t}\n}",
     "roughlyenoughitems/favorites.json5": "{\n\t\"favorites\": [],\n\t\"hiddenFavorites\": [],\n\t\"displays\": []\n}",
     "roughlyenoughitems/hints.json": "{\"UUID\":\"0ee14963-596e-4013-a88e-e2a5f7f7a975\",\"shownHints\":[]}",
-    "roughlyenoughitems/pinyin_double.properties": "#Double Pinyin Options\r\n#Thu Dec 03 23:05:42 CET 2026\r\nConverter=sougou\r\n",
-    "roughlyenoughitems/pinyin.properties": "#Pinyin Options\r\n#Thu Dec 03 23:05:42 CET 2026\r\n",
+    "roughlyenoughitems/pinyin_double.properties": "#Double Pinyin Options\r\n#Thu Dec 03 23:48:15 CET 2026\r\nConverter=sougou\r\n",
+    "roughlyenoughitems/pinyin.properties": "#Pinyin Options\r\n#Thu Dec 03 23:48:15 CET 2026\r\n",
     "sereneseasons/fertility.toml": "[general]\r\n\t#Whether crops are affected by seasons.\r\n\tseasonal_crops = true\r\n\t#How crops behave when out of season.\r\n\t#0 = Grow slowly\r\n\t#1 = Can't grow\r\n\t#2 = Break when trying to grow\r\n\tout_of_season_crop_behavior = 0\r\n\t#Maximum height level for out of season crops to have fertility underground.\r\n\tunderground_fertility_level = 48\r\n\t#Whether to include tooltips on crops listing which seasons they're fertile in. Note: This only applies to listed crops.\r\n\tcrop_tooltips = true\r\n",
     "sereneseasons/seasons.toml": "[aesthetic_settings]\r\n\t#Change the foliage colour based on the current season\r\n\tchange_foliage_color = true\r\n\t#Change the grass color based on the current season\r\n\tchange_grass_color = true\r\n\t#Change the birch colour based on the current season\r\n\tchange_birch_color = true\r\n\r\n[dimension_settings]\r\n\t#Seasons will only apply to dimensons listed here\r\n\twhitelisted_dimensions = [\"minecraft:overworld\"]\r\n\r\n[weather_settings]\r\n\t#Change the frequency of rain/snow/storms based on the season\r\n\tchange_weather_frequency = true\r\n\t#Generate ice during the Winter season\r\n\tgenerate_ice = true\r\n\t#Generate snow and ice during the Winter season\r\n\tgenerate_snow_ice = true\r\n\t#Generate snow during the Winter season\r\n\tgenerate_snow = true\r\n\r\n[time_settings]\r\n\t#The starting sub season for new worlds.\r\n\t#0 = Random, 1 - 3 = Early/Mid/Late Spring\r\n\t#4 - 6 = Early/Mid/Late Summer\r\n\t#7 - 9 = Early/Mid/Late Autumn\r\n\t#10 - 12 = Early/Mid/Late Winter\r\n\tstarting_sub_season = 1\r\n\t#The duration of a sub season in days.\r\n\tsub_season_duration = 8\r\n\t#If the season should progress on a server with no players online\r\n\tprogress_season_while_offline = true\r\n\t#The duration of a Minecraft day in ticks.\r\n\t#This only adjusts the internal length of a day used by the season cycle.\r\n\t#It is intended to be used in conjunction with another mod which adjusts the actual length of a Minecraft day.\r\n\tday_duration = 24000\r\n\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 0.0\r\n\tmax_rain_time = 36000\r\n\tmin_rain_time = 12000\r\n\tseason = \"EARLY_WINTER\"\r\n\tmelt_rolls = 0\r\n\tmax_thunder_time = -1\r\n\tbiome_temp_adjustment = -0.8\r\n\tmin_thunder_time = -1\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 6.25\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"EARLY_SPRING\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = -0.25\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 6.25\r\n\tmax_rain_time = 180000\r\n\tmin_rain_time = 12000\r\n\tseason = \"LATE_AUTUMN\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = -0.25\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 8.33\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"MID_SPRING\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 25.0\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"LATE_SUMMER\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 0.0\r\n\tmax_rain_time = 36000\r\n\tmin_rain_time = 12000\r\n\tseason = \"MID_WINTER\"\r\n\tmelt_rolls = 0\r\n\tmax_thunder_time = -1\r\n\tbiome_temp_adjustment = -0.8\r\n\tmin_thunder_time = -1\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 12.5\r\n\tmax_rain_time = 180000\r\n\tmin_rain_time = 12000\r\n\tseason = \"EARLY_AUTUMN\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 12.5\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"LATE_SPRING\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 0.0\r\n\tmax_rain_time = 36000\r\n\tmin_rain_time = 12000\r\n\tseason = \"LATE_WINTER\"\r\n\tmelt_rolls = 0\r\n\tmax_thunder_time = -1\r\n\tbiome_temp_adjustment = -0.8\r\n\tmin_thunder_time = -1\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 8.33\r\n\tmax_rain_time = 180000\r\n\tmin_rain_time = 12000\r\n\tseason = \"MID_AUTUMN\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 25.0\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"EARLY_SUMMER\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n#melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)\r\n#melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)\r\n#melt_rolls should be 0 if blocks should not melt in that season.\r\n#biome_temp_adjustment is the amount to adjust the biome temperature by from -10.0 to 10.0.\r\n#min_rain_time is the minimum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.\r\n#min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n#max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.\r\n[[season_properties]]\r\n\tmelt_percent = 25.0\r\n\tmax_rain_time = 96000\r\n\tmin_rain_time = 12000\r\n\tseason = \"MID_SUMMER\"\r\n\tmelt_rolls = 1\r\n\tmax_thunder_time = 180000\r\n\tbiome_temp_adjustment = 0.0\r\n\tmin_thunder_time = 12000\r\n",
     "serilum/collective.json": "{\n\t\"//\": \"These settings are easier to change in-game! Mod List -> Collective -> Config\",\n\t\"disabledSerilumMods\": {\n\t\t\"//\": \"The Serilum mods that are turned off, picked from the ones installed. A mod's own 'Enable' setting follows this list, and the other way round. Takes effect after a restart.\",\n\t\t\"value\": \"\"\n\t},\n\t\"enableUpdateChecker\": {\n\t\t\"//\": \"Whether Collective should show a message in the console if a dependent mod has an update available. Update checks are optional and async.\",\n\t\t\"value\": true\n\t},\n\t\"transferItemsBetweenReplacedEntities\": {\n\t\t\"//\": \"When enabled, transfer the held items and armour from replaced entities by any of the Entity Spawn mods which depend on Collective.\",\n\t\t\"value\": true\n\t},\n\t\"findABlockCheckAroundEntitiesDelayMs\": {\n\t\t\"//\": \"The delay of the is-there-a-block-around-check around entities in ms. Used in mods which depends on a specific blockstate in the world. Increasing this number can increase TPS if needed. min: 0, max: 3,600,000\",\n\t\t\"value\": 30000\n\t},\n\t\"enablePatronPets\": {\n\t\t\"//\": \"Enables pets for Patrons. Will be added in a future release.\",\n\t\t\"value\": true\n\t},\n\t\"commandsAskForConfirmation\": {\n\t\t\"//\": \"Whether commands of Serilum's mods that overwrite or change a lot at once first ask you to click [Confirm].\",\n\t\t\"value\": true\n\t},\n\t\"downloadNonEnglishTranslations\": {\n\t\t\"//\": \"Whether Collective should attempt to download translations if the client language is set to something other than English. Uses files from https://github.com/Serilum/.translations, downloaded via https://translations.serilum.com/. Hosted via CloudFlare Pages.\",\n\t\t\"value\": true\n\t},\n\t\"pushTranslationResourcePack\": {\n\t\t\"//\": \"On a server, sends connecting players without Collective a resource pack so custom item names from server-side Serilum mods show up in their own language. Off by default; without it they see the server language instead (see serverLanguage).\",\n\t\t\"value\": false\n\t},\n\t\"requireTranslationResourcePack\": {\n\t\t\"//\": \"Marks the resource pack as required, so an accidental decline only kicks the player and asks again next join instead of being remembered for good. Turn off to make it optional.\",\n\t\t\"value\": true\n\t},\n\t\"serverLanguage\": {\n\t\t\"//\": \"The language Serilum mod text shows in for players without Collective who aren't sent the resource pack. Uses locale codes like en_us or de_de.\",\n\t\t\"value\": \"en_us\"\n\t},\n\t\"itemNameTranslationMode\": {\n\t\t\"//\": \"How custom item names show for players without Collective when the resource pack is off. 'auto' copies the first player to join and remembers it; 'server' always uses the server language; 'client' uses each player's own language, but those without Collective then see raw keys. options: auto, server, client\",\n\t\t\"value\": \"auto\"\n\t},\n\t\"configScreenGuiScale\": {\n\t\t\"//\": \"The GUI scale of the config screens of Serilum's mods, also set with the button next to the ? on those screens. 0 uses the game's own GUI scale. min: 0, max: 10\",\n\t\t\"value\": 0\n\t},\n\t\"updateMinecraftWindowTitleInDevMode\": {\n\t\t\"//\": \"Used in my local development flow. Has no effect in production, only when ran from an IDE with Collective installed.\",\n\t\t\"value\": false\n\t}\n}",
@@ -2126,6 +2140,595 @@
     "wover/story.json": "{\n  \"create_version\": \"26.302.1\",\n  \"story\": {\n    \"lost_body_response\": \"respawn\",\n    \"dimension_reset_default\": \"respawn\",\n    \"relationship_popup_on_meeting\": false,\n    \"feeling_particles\": true\n  },\n  \"modify_version\": \"26.302.1\"\n}",
     "yacl.json5": "{\n\t// Show the flashing colour picker hint (auto disables after first use)\n\tshowColorPickerIndicator: true,\n\t// Load .webp and .gif during Minecraft resource reload instead of on-demand (can decrease startup time)\n\tpreloadComplexImageFormats: false\n}",
     "zoomify.json": "{\n  \"initialZoom\": 4,\n  \"zoomInTime\": 1.0,\n  \"zoomOutTime\": 0.5,\n  \"zoomInTransition\": \"ease_out_exp\",\n  \"zoomOutTransition\": \"ease_out_exp\",\n  \"affectHandFov\": true,\n  \"retainZoomSteps\": false,\n  \"scrollZoom\": true,\n  \"scrollStepCount\": 10,\n  \"zoomPerStep\": 150,\n  \"scrollZoomSmoothness\": 70,\n  \"zoomKeyBehaviour\": \"hold\",\n  \"_keybindScrolling\": false,\n  \"relativeSensitivity\": 100,\n  \"relativeViewBobbing\": true,\n  \"cinematicCamera\": 0,\n  \"spyglassBehaviour\": \"combine\",\n  \"spyglassOverlayVisibility\": \"holding\",\n  \"spyglassSoundBehaviour\": \"with_overlay\",\n  \"secondaryZoomAmount\": 4,\n  \"secondaryZoomInTime\": 10.0,\n  \"secondaryZoomOutTime\": 1.0,\n  \"secondaryHideHUDOnZoom\": true,\n  \"_firstLaunch\": false\n}"
+  },
+  "controls": {
+    "keys": {
+      "key.attack": {
+        "value": "key.mouse.left",
+        "force": false
+      },
+      "key.use": {
+        "value": "key.mouse.right",
+        "force": false
+      },
+      "key.forward": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.left": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.back": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.right": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.jump": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.sneak": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.sprint": {
+        "value": "key.keyboard.left.control",
+        "force": false
+      },
+      "key.drop": {
+        "value": "key.keyboard.q",
+        "force": false
+      },
+      "key.inventory": {
+        "value": "key.keyboard.e",
+        "force": false
+      },
+      "key.chat": {
+        "value": "key.keyboard.t",
+        "force": false
+      },
+      "key.playerlist": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.pickItem": {
+        "value": "key.mouse.middle",
+        "force": false
+      },
+      "key.command": {
+        "value": "key.keyboard.slash",
+        "force": false
+      },
+      "key.friends": {
+        "value": "key.keyboard.o",
+        "force": false
+      },
+      "key.socialInteractions": {
+        "value": "key.keyboard.p",
+        "force": false
+      },
+      "key.toggleGui": {
+        "value": "key.keyboard.f1",
+        "force": false
+      },
+      "key.toggleSpectatorShaderEffects": {
+        "value": "key.keyboard.f4",
+        "force": false
+      },
+      "key.screenshot": {
+        "value": "key.keyboard.f2",
+        "force": false
+      },
+      "key.togglePerspective": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.smoothCamera": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.fullscreen": {
+        "value": "key.keyboard.f11",
+        "force": false
+      },
+      "key.spectatorOutlines": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.spectatorHotbar": {
+        "value": "key.mouse.middle",
+        "force": false
+      },
+      "key.swapOffhand": {
+        "value": "key.keyboard.f",
+        "force": false
+      },
+      "key.saveToolbarActivator": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.loadToolbarActivator": {
+        "value": "key.keyboard.x",
+        "force": false
+      },
+      "key.advancements": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.quickActions": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.debug.overlay": {
+        "value": "key.keyboard.f3",
+        "force": false
+      },
+      "key.debug.modifier": {
+        "value": "key.keyboard.f3",
+        "force": false
+      },
+      "key.hotbar.1": {
+        "value": "key.keyboard.1",
+        "force": false
+      },
+      "key.hotbar.2": {
+        "value": "key.keyboard.2",
+        "force": false
+      },
+      "key.hotbar.3": {
+        "value": "key.keyboard.3",
+        "force": false
+      },
+      "key.hotbar.4": {
+        "value": "key.keyboard.4",
+        "force": false
+      },
+      "key.hotbar.5": {
+        "value": "key.keyboard.5",
+        "force": false
+      },
+      "key.hotbar.6": {
+        "value": "key.keyboard.6",
+        "force": false
+      },
+      "key.hotbar.7": {
+        "value": "key.keyboard.7",
+        "force": false
+      },
+      "key.hotbar.8": {
+        "value": "key.keyboard.8",
+        "force": false
+      },
+      "key.hotbar.9": {
+        "value": "key.keyboard.9",
+        "force": false
+      },
+      "key.debug.reloadChunk": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.debug.showHitboxes": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.debug.clearChat": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.debug.crash": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.debug.showChunkBorders": {
+        "value": "key.keyboard.g",
+        "force": false
+      },
+      "key.debug.showAdvancedTooltips": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.debug.copyRecreateCommand": {
+        "value": "key.keyboard.i",
+        "force": false
+      },
+      "key.debug.spectate": {
+        "value": "key.keyboard.n",
+        "force": false
+      },
+      "key.debug.switchGameMode": {
+        "value": "key.keyboard.f4",
+        "force": false
+      },
+      "key.debug.debugOptions": {
+        "value": "key.keyboard.f6",
+        "force": false
+      },
+      "key.debug.focusPause": {
+        "value": "key.keyboard.p",
+        "force": false
+      },
+      "key.debug.dumpDynamicTextures": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.debug.reloadResourcePacks": {
+        "value": "key.keyboard.t",
+        "force": false
+      },
+      "key.debug.profiling": {
+        "value": "key.keyboard.l",
+        "force": false
+      },
+      "key.debug.copyLocation": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.debug.dumpVersion": {
+        "value": "key.keyboard.v",
+        "force": false
+      },
+      "key.debug.profilingChart": {
+        "value": "key.keyboard.1",
+        "force": false
+      },
+      "key.debug.fpsCharts": {
+        "value": "key.keyboard.2",
+        "force": false
+      },
+      "key.debug.networkCharts": {
+        "value": "key.keyboard.3",
+        "force": false
+      },
+      "key.debug.lightmapTexture": {
+        "value": "key.keyboard.4",
+        "force": false
+      },
+      "key.debug.improvedTransparency": {
+        "value": "key.keyboard.x",
+        "force": false
+      },
+      "create.keyinfo.toolmenu": {
+        "value": "key.keyboard.left.alt",
+        "force": false
+      },
+      "create.keyinfo.toolbelt": {
+        "value": "key.keyboard.left.alt",
+        "force": false
+      },
+      "create.keyinfo.rotate_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.ponder.ponder": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dynamic_fps.toggle_forced": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.dynamic_fps.toggle_disabled": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_lights": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_high_beams": {
+        "value": "key.keyboard.k",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_left_signal": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_right_signal": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.automobility.toggle_vehicle_hazards": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.effortlessbuilding.open_radial_menu": {
+        "value": "key.keyboard.grave.accent",
+        "force": false
+      },
+      "key.effortlessbuilding.open_modifiers_screen": {
+        "value": "key.keyboard.right.bracket",
+        "force": false
+      },
+      "key.effortlessbuilding.undo.desc": {
+        "value": "key.keyboard.keypad.7",
+        "force": false
+      },
+      "key.effortlessbuilding.redo.desc": {
+        "value": "key.keyboard.keypad.8",
+        "force": false
+      },
+      "key.entityculling.toggle": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.entityculling.toggleBoxes": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.position_edit.player": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.position_edit.container": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.peek_locked_slots": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.hotbar_swap.modifier": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "inventorymanagement.keybind.hotbar_swap.reset": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_preset": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.toggle_entity_names": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints_map": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen.south": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.journeymap.zoom_in": {
+        "value": "key.keyboard.keypad.add",
+        "force": false
+      },
+      "key.journeymap.fullscreen.north": {
+        "value": "key.keyboard.up",
+        "force": false
+      },
+      "key.journeymap.fullscreen_waypoints": {
+        "value": "key.keyboard.n",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints_world": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.hold_entity_names": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.journeymap.fullscreen.east": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.journeymap.zoom_out": {
+        "value": "key.keyboard.keypad.subtract",
+        "force": false
+      },
+      "key.journeymap.create_waypoint": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.journeymap.fullscreen.disable_buttons": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_type": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_create_waypoint": {
+        "value": "key.keyboard.b",
+        "force": false
+      },
+      "key.journeymap.fullscreen.west": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.journeymap.toggle_waypoints": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_chat_position": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.journeymap.map_toggle_alt": {
+        "value": "key.keyboard.j",
+        "force": false
+      },
+      "key.journeymap.toggle_render_waypoints": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.minimap_toggle_alt": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.journeymap.fullscreen_options": {
+        "value": "key.keyboard.o",
+        "force": false
+      },
+      "key.journeymap.fullscreen_follow_player": {
+        "value": "key.keyboard.f",
+        "force": false
+      },
+      "key.debug.reloadLanguages": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "mapfrontiers.key.open_settings": {
+        "value": "key.keyboard.f8",
+        "force": false
+      },
+      "key.modmenu.open_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.open_main_menu": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.inspect": {
+        "value": "key.mouse.5",
+        "force": false
+      },
+      "key.reliable_gliders.deploy": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.renderscale.options": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.simplevoiceanimations.settings": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.toms_storage.open_terminal": {
+        "value": "key.keyboard.g",
+        "force": false
+      },
+      "key.push_to_talk": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.whisper": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.mute_microphone": {
+        "value": "key.keyboard.m",
+        "force": false
+      },
+      "key.disable_voice_chat": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.hide_icons": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat": {
+        "value": "key.keyboard.v",
+        "force": false
+      },
+      "key.voice_chat_settings": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_group": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_toggle_recording": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.voice_chat_adjust_volumes": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.wover.story_journal": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "zoomify.key.zoom": {
+        "value": "key.mouse.4",
+        "force": false
+      },
+      "zoomify.key.zoom.secondary": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.reload": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.toggleShaders": {
+        "value": "key.keyboard.f10",
+        "force": false
+      },
+      "iris.keybind.shaderPackSelection": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "iris.keybind.wireframe": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "lambdynlights.key.toggle_fps_dynamic_lighting": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.triggerable.punchy_sword_inspect_rework": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy.triggerable.punchy_sword_inspect_old": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.camera_toggle_v": {
+        "value": "key.keyboard.f5",
+        "force": false
+      },
+      "key.punchy_moves.camera_editor": {
+        "value": "key.keyboard.f7",
+        "force": false
+      },
+      "key.punchy_moves.free_camera": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.emote_menu": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.punchy_moves.emote.hello": {
+        "value": "key.keyboard.h",
+        "force": false
+      },
+      "key.punchy_moves.emote.hello_b": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "key.punchy_moves.emote.cool_emote": {
+        "value": "key.keyboard.k",
+        "force": false
+      },
+      "key.punchy_moves.emote.shuuba_dance": {
+        "value": "key.keyboard.l",
+        "force": false
+      },
+      "momentum:driftKey": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "momentum:brakeKey": {
+        "value": "key.keyboard.s",
+        "force": false
+      }
+    },
+    "optionsVersion": "5023"
   },
   "mods": [
     {
@@ -5150,7 +5753,8 @@
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796337493753
+      "addedAt": 1796337493753,
+      "required": true
     },
     {
       "slug": "custom-automobility",
@@ -5185,7 +5789,8 @@
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796337508630
+      "addedAt": 1796337508630,
+      "required": true
     },
     {
       "slug": "custom-dproadworks",
@@ -5331,7 +5936,8 @@
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796337227620
+      "addedAt": 1796337227620,
+      "required": true
     }
   ],
   "resourcepacks": [
@@ -5506,594 +6112,5 @@
       "addedAt": 1794589226293
     }
   ],
-  "defaultShader": "photon_v1.4.zip",
-  "controls": {
-    "keys": {
-      "key.attack": {
-        "value": "key.mouse.left",
-        "force": false
-      },
-      "key.use": {
-        "value": "key.mouse.right",
-        "force": false
-      },
-      "key.forward": {
-        "value": "key.keyboard.w",
-        "force": false
-      },
-      "key.left": {
-        "value": "key.keyboard.a",
-        "force": false
-      },
-      "key.back": {
-        "value": "key.keyboard.s",
-        "force": false
-      },
-      "key.right": {
-        "value": "key.keyboard.d",
-        "force": false
-      },
-      "key.jump": {
-        "value": "key.keyboard.space",
-        "force": false
-      },
-      "key.sneak": {
-        "value": "key.keyboard.left.shift",
-        "force": false
-      },
-      "key.sprint": {
-        "value": "key.keyboard.left.control",
-        "force": false
-      },
-      "key.drop": {
-        "value": "key.keyboard.q",
-        "force": false
-      },
-      "key.inventory": {
-        "value": "key.keyboard.e",
-        "force": false
-      },
-      "key.chat": {
-        "value": "key.keyboard.t",
-        "force": false
-      },
-      "key.playerlist": {
-        "value": "key.keyboard.tab",
-        "force": false
-      },
-      "key.pickItem": {
-        "value": "key.mouse.middle",
-        "force": false
-      },
-      "key.command": {
-        "value": "key.keyboard.slash",
-        "force": false
-      },
-      "key.friends": {
-        "value": "key.keyboard.o",
-        "force": false
-      },
-      "key.socialInteractions": {
-        "value": "key.keyboard.p",
-        "force": false
-      },
-      "key.toggleGui": {
-        "value": "key.keyboard.f1",
-        "force": false
-      },
-      "key.toggleSpectatorShaderEffects": {
-        "value": "key.keyboard.f4",
-        "force": false
-      },
-      "key.screenshot": {
-        "value": "key.keyboard.f2",
-        "force": false
-      },
-      "key.togglePerspective": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.smoothCamera": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.fullscreen": {
-        "value": "key.keyboard.f11",
-        "force": false
-      },
-      "key.spectatorOutlines": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.spectatorHotbar": {
-        "value": "key.mouse.middle",
-        "force": false
-      },
-      "key.swapOffhand": {
-        "value": "key.keyboard.f",
-        "force": false
-      },
-      "key.saveToolbarActivator": {
-        "value": "key.keyboard.c",
-        "force": false
-      },
-      "key.loadToolbarActivator": {
-        "value": "key.keyboard.x",
-        "force": false
-      },
-      "key.advancements": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.quickActions": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.debug.overlay": {
-        "value": "key.keyboard.f3",
-        "force": false
-      },
-      "key.debug.modifier": {
-        "value": "key.keyboard.f3",
-        "force": false
-      },
-      "key.hotbar.1": {
-        "value": "key.keyboard.1",
-        "force": false
-      },
-      "key.hotbar.2": {
-        "value": "key.keyboard.2",
-        "force": false
-      },
-      "key.hotbar.3": {
-        "value": "key.keyboard.3",
-        "force": false
-      },
-      "key.hotbar.4": {
-        "value": "key.keyboard.4",
-        "force": false
-      },
-      "key.hotbar.5": {
-        "value": "key.keyboard.5",
-        "force": false
-      },
-      "key.hotbar.6": {
-        "value": "key.keyboard.6",
-        "force": false
-      },
-      "key.hotbar.7": {
-        "value": "key.keyboard.7",
-        "force": false
-      },
-      "key.hotbar.8": {
-        "value": "key.keyboard.8",
-        "force": false
-      },
-      "key.hotbar.9": {
-        "value": "key.keyboard.9",
-        "force": false
-      },
-      "key.debug.reloadChunk": {
-        "value": "key.keyboard.a",
-        "force": false
-      },
-      "key.debug.showHitboxes": {
-        "value": "key.keyboard.b",
-        "force": false
-      },
-      "key.debug.clearChat": {
-        "value": "key.keyboard.d",
-        "force": false
-      },
-      "key.debug.crash": {
-        "value": "key.keyboard.c",
-        "force": false
-      },
-      "key.debug.showChunkBorders": {
-        "value": "key.keyboard.g",
-        "force": false
-      },
-      "key.debug.showAdvancedTooltips": {
-        "value": "key.keyboard.h",
-        "force": false
-      },
-      "key.debug.copyRecreateCommand": {
-        "value": "key.keyboard.i",
-        "force": false
-      },
-      "key.debug.spectate": {
-        "value": "key.keyboard.n",
-        "force": false
-      },
-      "key.debug.switchGameMode": {
-        "value": "key.keyboard.f4",
-        "force": false
-      },
-      "key.debug.debugOptions": {
-        "value": "key.keyboard.f6",
-        "force": false
-      },
-      "key.debug.focusPause": {
-        "value": "key.keyboard.p",
-        "force": false
-      },
-      "key.debug.dumpDynamicTextures": {
-        "value": "key.keyboard.s",
-        "force": false
-      },
-      "key.debug.reloadResourcePacks": {
-        "value": "key.keyboard.t",
-        "force": false
-      },
-      "key.debug.profiling": {
-        "value": "key.keyboard.l",
-        "force": false
-      },
-      "key.debug.copyLocation": {
-        "value": "key.keyboard.c",
-        "force": false
-      },
-      "key.debug.dumpVersion": {
-        "value": "key.keyboard.v",
-        "force": false
-      },
-      "key.debug.profilingChart": {
-        "value": "key.keyboard.1",
-        "force": false
-      },
-      "key.debug.fpsCharts": {
-        "value": "key.keyboard.2",
-        "force": false
-      },
-      "key.debug.networkCharts": {
-        "value": "key.keyboard.3",
-        "force": false
-      },
-      "key.debug.lightmapTexture": {
-        "value": "key.keyboard.4",
-        "force": false
-      },
-      "key.debug.improvedTransparency": {
-        "value": "key.keyboard.x",
-        "force": false
-      },
-      "create.keyinfo.toolmenu": {
-        "value": "key.keyboard.left.alt",
-        "force": false
-      },
-      "create.keyinfo.toolbelt": {
-        "value": "key.keyboard.left.alt",
-        "force": false
-      },
-      "create.keyinfo.rotate_menu": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.ponder.ponder": {
-        "value": "key.keyboard.w",
-        "force": false
-      },
-      "key.dynamic_fps.toggle_forced": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.dynamic_fps.toggle_disabled": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.automobility.toggle_vehicle_lights": {
-        "value": "key.keyboard.h",
-        "force": false
-      },
-      "key.automobility.toggle_vehicle_high_beams": {
-        "value": "key.keyboard.k",
-        "force": false
-      },
-      "key.automobility.toggle_vehicle_left_signal": {
-        "value": "key.keyboard.left",
-        "force": false
-      },
-      "key.automobility.toggle_vehicle_right_signal": {
-        "value": "key.keyboard.right",
-        "force": false
-      },
-      "key.automobility.toggle_vehicle_hazards": {
-        "value": "key.keyboard.down",
-        "force": false
-      },
-      "key.effortlessbuilding.open_radial_menu": {
-        "value": "key.keyboard.grave.accent",
-        "force": false
-      },
-      "key.effortlessbuilding.open_modifiers_screen": {
-        "value": "key.keyboard.right.bracket",
-        "force": false
-      },
-      "key.effortlessbuilding.undo.desc": {
-        "value": "key.keyboard.keypad.7",
-        "force": false
-      },
-      "key.effortlessbuilding.redo.desc": {
-        "value": "key.keyboard.keypad.8",
-        "force": false
-      },
-      "key.entityculling.toggle": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.entityculling.toggleBoxes": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "inventorymanagement.keybind.position_edit.player": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "inventorymanagement.keybind.position_edit.container": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "inventorymanagement.keybind.peek_locked_slots": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "inventorymanagement.keybind.hotbar_swap.modifier": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "inventorymanagement.keybind.hotbar_swap.reset": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.minimap_preset": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.toggle_entity_names": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.toggle_render_waypoints_map": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.fullscreen.south": {
-        "value": "key.keyboard.down",
-        "force": false
-      },
-      "key.journeymap.zoom_in": {
-        "value": "key.keyboard.keypad.add",
-        "force": false
-      },
-      "key.journeymap.fullscreen.north": {
-        "value": "key.keyboard.up",
-        "force": false
-      },
-      "key.journeymap.fullscreen_waypoints": {
-        "value": "key.keyboard.n",
-        "force": false
-      },
-      "key.journeymap.toggle_render_waypoints_world": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.hold_entity_names": {
-        "value": "key.keyboard.tab",
-        "force": false
-      },
-      "key.journeymap.fullscreen.east": {
-        "value": "key.keyboard.right",
-        "force": false
-      },
-      "key.journeymap.zoom_out": {
-        "value": "key.keyboard.keypad.subtract",
-        "force": false
-      },
-      "key.journeymap.create_waypoint": {
-        "value": "key.keyboard.b",
-        "force": false
-      },
-      "key.journeymap.fullscreen.disable_buttons": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.minimap_type": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.fullscreen_create_waypoint": {
-        "value": "key.keyboard.b",
-        "force": false
-      },
-      "key.journeymap.fullscreen.west": {
-        "value": "key.keyboard.left",
-        "force": false
-      },
-      "key.journeymap.toggle_waypoints": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.fullscreen_chat_position": {
-        "value": "key.keyboard.c",
-        "force": false
-      },
-      "key.journeymap.map_toggle_alt": {
-        "value": "key.keyboard.j",
-        "force": false
-      },
-      "key.journeymap.toggle_render_waypoints": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.minimap_toggle_alt": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.journeymap.fullscreen_options": {
-        "value": "key.keyboard.o",
-        "force": false
-      },
-      "key.journeymap.fullscreen_follow_player": {
-        "value": "key.keyboard.f",
-        "force": false
-      },
-      "key.debug.reloadLanguages": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "mapfrontiers.key.open_settings": {
-        "value": "key.keyboard.f8",
-        "force": false
-      },
-      "key.modmenu.open_menu": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy.open_main_menu": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy.inspect": {
-        "value": "key.mouse.5",
-        "force": false
-      },
-      "key.reliable_gliders.deploy": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.renderscale.options": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.simplevoiceanimations.settings": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.toms_storage.open_terminal": {
-        "value": "key.keyboard.g",
-        "force": false
-      },
-      "key.push_to_talk": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.whisper": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.mute_microphone": {
-        "value": "key.keyboard.m",
-        "force": false
-      },
-      "key.disable_voice_chat": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.hide_icons": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.voice_chat": {
-        "value": "key.keyboard.v",
-        "force": false
-      },
-      "key.voice_chat_settings": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.voice_chat_group": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.voice_chat_toggle_recording": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.voice_chat_adjust_volumes": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.wover.story_journal": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "zoomify.key.zoom": {
-        "value": "key.mouse.4",
-        "force": false
-      },
-      "zoomify.key.zoom.secondary": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "iris.keybind.reload": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "iris.keybind.toggleShaders": {
-        "value": "key.keyboard.f10",
-        "force": false
-      },
-      "iris.keybind.shaderPackSelection": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "iris.keybind.wireframe": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "lambdynlights.key.toggle_fps_dynamic_lighting": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy.triggerable.punchy_sword_inspect_rework": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy.triggerable.punchy_sword_inspect_old": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy_moves.camera_toggle_v": {
-        "value": "key.keyboard.f5",
-        "force": false
-      },
-      "key.punchy_moves.camera_editor": {
-        "value": "key.keyboard.f7",
-        "force": false
-      },
-      "key.punchy_moves.free_camera": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy_moves.emote_menu": {
-        "value": "key.keyboard.c",
-        "force": false
-      },
-      "key.punchy_moves.emote.hello": {
-        "value": "key.keyboard.h",
-        "force": false
-      },
-      "key.punchy_moves.emote.hello_b": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
-      "key.punchy_moves.emote.cool_emote": {
-        "value": "key.keyboard.k",
-        "force": false
-      },
-      "key.punchy_moves.emote.shuuba_dance": {
-        "value": "key.keyboard.l",
-        "force": false
-      },
-      "momentum:driftKey": {
-        "value": "key.keyboard.space",
-        "force": false
-      },
-      "momentum:brakeKey": {
-        "value": "key.keyboard.s",
-        "force": false
-      }
-    },
-    "optionsVersion": "5023"
-  }
+  "defaultShader": "photon_v1.4.zip"
 }
