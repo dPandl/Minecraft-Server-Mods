@@ -8,10 +8,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.43",
-  "publishedAt": "2026-12-04T16:44:53.762Z",
+  "modpackVersion": "0.0.44",
+  "publishedAt": "2026-12-04T17:37:53.655Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.44",
+      "date": "4.12.2026",
+      "title": "Server-Update v0.0.44",
+      "changelog": "",
+      "publishedAt": "2026-12-04T17:37:53.635Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPRoadworks",
+            "fromVersion": "0.0.88",
+            "toVersion": "0.0.91"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.43",
       "date": "4.12.2026",
@@ -6109,16 +6127,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dproadworks",
-      "versionId": "custom-47f634aa8ef7",
-      "versionNumber": "0.0.88",
-      "filename": "dproadworks-0.0.88.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dproadworks-0.0.88.jar",
-      "sha1": "47f634aa8ef78dd95eecb7969fdc0d9933106fe2",
-      "size": 552128,
+      "versionId": "custom-b4c18571a7e7",
+      "versionNumber": "0.0.91",
+      "filename": "dproadworks-0.0.91.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dproadworks-0.0.91.jar",
+      "sha1": "b4c18571a7e7bc005e40513ba7deebd023feba28",
+      "size": 872655,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796402546455,
+      "addedAt": 1796405851431,
       "required": true
     },
     {
