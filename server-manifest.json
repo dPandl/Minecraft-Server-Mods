@@ -8,10 +8,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.41",
-  "publishedAt": "2026-12-04T00:41:09.984Z",
+  "modpackVersion": "0.0.42",
+  "publishedAt": "2026-12-04T15:26:56.038Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.42",
+      "date": "4.12.2026",
+      "title": "Server-Update v0.0.42",
+      "changelog": "",
+      "publishedAt": "2026-12-04T15:26:55.976Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPAutomobility",
+            "fromVersion": "1.0.2+26.3-fabric",
+            "toVersion": "1.0.4"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.41",
       "date": "4.12.2026",
@@ -5762,16 +5780,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:automobility",
-      "versionId": "custom-79ce50ca5fb8",
-      "versionNumber": "1.0.2+26.3-fabric",
-      "filename": "dPAutomobility-1.0.2+26.3-fabric.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dPAutomobility-1.0.2%2B26.3-fabric.jar",
-      "sha1": "79ce50ca5fb8477a83e93bc55c4a7109509ff89d",
-      "size": 2577545,
+      "versionId": "custom-5f7487d4d4e0",
+      "versionNumber": "1.0.4",
+      "filename": "dPAutomobility-1.0.4.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dPAutomobility-1.0.4.jar",
+      "sha1": "5f7487d4d4e00aa38e5169b72e631d38ed58b2f9",
+      "size": 2567728,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796328837077,
+      "addedAt": 1796397882963,
       "required": true
     },
     {
