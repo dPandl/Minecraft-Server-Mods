@@ -6558,5 +6558,32 @@
       "addedAt": 1794589226293
     }
   ],
-  "defaultShader": "photon_v1.4.zip"
+  "defaultShader": "photon_v1.4.zip",
+  "graphics": {
+    "optionsVersion": "5023",
+    "tabs": {
+      "voxy": {
+        "values": {
+          "voxy.enabled": true,
+          "voxy.enable_rendering": true,
+          "voxy.section_render_distance": 256,
+          "voxy.sub_division_size": 64,
+          "voxy.fog_mode": "\"FOG_AND_FADE\"",
+          "voxy.ssao_mode": "\"AUTO\"",
+          "voxy.dont_use_sodium_builder_threads": false,
+          "voxy.ingest_enabled": true,
+          "vss.receive": true,
+          "vss.distance_chunks": 0,
+          "voxygen.enabled": true,
+          "voxygen.radius": 100,
+          "voxygen.horizonEnabled": true,
+          "voxygen.detailDistance": 256,
+          "voxygen.horizonDistanceK": 40,
+          "voxygen.horizonDetail": 100
+        },
+        "always": false,
+        "stamp": "2026-12-05T00:58:02.170Z"
+      }
+    }
+  }
 }
