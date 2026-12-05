@@ -8,10 +8,27 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.50",
-  "publishedAt": "2026-12-05T01:39:58.660Z",
+  "modpackVersion": "0.0.51",
+  "publishedAt": "2026-12-05T02:00:20.227Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.51",
+      "date": "5.12.2026",
+      "title": "Server-Update v0.0.51",
+      "changelog": "",
+      "publishedAt": "2026-12-05T02:00:20.169Z",
+      "modChanges": {
+        "added": [
+          {
+            "name": "Set World Spawn Point",
+            "version": "26.3.0-4.1-fabric+forge+neo"
+          }
+        ],
+        "updated": [],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.50",
       "date": "5.12.2026",
@@ -6480,6 +6497,24 @@
       "autoDependency": false,
       "dependencies": [],
       "addedAt": 1796434349904
+    },
+    {
+      "projectId": "EL8fq1gi",
+      "slug": "set-world-spawn-point",
+      "name": "Set World Spawn Point",
+      "versionId": "Eb6FNA46",
+      "versionNumber": "26.3.0-4.1-fabric+forge+neo",
+      "filename": "setworldspawnpoint-26.3.0-4.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EL8fq1gi/versions/Eb6FNA46/setworldspawnpoint-26.3.0-4.1.jar",
+      "sha1": "9336ced8b479bc42a6d8d40c437daa50264a320a",
+      "size": 42964,
+      "autoDependency": false,
+      "dependencies": [
+        "e0M1UDsY"
+      ],
+      "iconUrl": "https://cdn.modrinth.com/data/EL8fq1gi/fe135fdbe4fce5cf7d526a4f5485992e69d716e5_96.webp",
+      "side": "server",
+      "addedAt": 1796435964894
     }
   ],
   "resourcepacks": [
