@@ -3071,7 +3071,7 @@
         "force": false
       },
       "controlify:change_perspective": {
-        "value": "controlify:button/back",
+        "value": "empty",
         "force": false
       },
       "controlify:swap_hands": {
@@ -3268,6 +3268,458 @@
       },
       "controlify:gui_secondary_navi_right": {
         "value": "controlify:axis/right_stick_right",
+        "force": false
+      },
+      "controlify:toggle_hud_visibility": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:show_player_list": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:gyro_button": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_1": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_2": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_3": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_4": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_5": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_6": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_7": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_8": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_slot_9": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_load_radial": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_save_radial": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:hotbar_item_select_radial": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:drop_stack": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:pick_block_nbt": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:take_screenshot": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_radial": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:toggle_debug_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:toggle_debug_menu_fps": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:toggle_debug_menu_prof": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:toggle_debug_menu_net": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:toggle_debug_menu_chart": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:game_mode_switcher": {
+        "value": "empty",
+        "force": false
+      },
+      "voicechat:ptt_hold": {
+        "value": "empty",
+        "force": false
+      },
+      "voicechat:ptt_toggle": {
+        "value": "empty",
+        "force": false
+      },
+      "voicechat:mute_microphone": {
+        "value": "empty",
+        "force": false
+      },
+      "journeymap:radial_menu_open_map": {
+        "value": "controlify:button/back",
+        "force": false
+      },
+      "controlify:debug_reload_chunks": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_toggle_chunk_borders": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_toggle_advanced_tooltips": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_toggle_entity_hitboxes": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_reload_resource_packs": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_clear_chat": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify:debug_start_stop_profiling": {
+        "value": "empty",
+        "force": false
+      },
+      "voicechat:whisper_hold": {
+        "value": "empty",
+        "force": false
+      },
+      "voicechat:whisper_toggle": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:create.keyinfo.toolmenu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:create.keyinfo.toolbelt": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:create.keyinfo.rotate_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.ponder.ponder": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.dynamic_fps.toggle_forced": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.dynamic_fps.toggle_disabled": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.automobility.toggle_vehicle_lights": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.automobility.toggle_vehicle_high_beams": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.automobility.toggle_vehicle_left_signal": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.automobility.toggle_vehicle_right_signal": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.automobility.toggle_vehicle_hazards": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.effortlessbuilding.open_radial_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.effortlessbuilding.open_modifiers_screen": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.effortlessbuilding.undo.desc": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.effortlessbuilding.redo.desc": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.entityculling.toggle": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.entityculling.toggleboxes": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:inventorymanagement.keybind.position_edit.player": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:inventorymanagement.keybind.position_edit.container": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:inventorymanagement.keybind.peek_locked_slots": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:inventorymanagement.keybind.hotbar_swap.modifier": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:inventorymanagement.keybind.hotbar_swap.reset": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.minimap_preset": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.toggle_entity_names": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.toggle_render_waypoints_map": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen.south": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.zoom_in": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen.north": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen_waypoints": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.toggle_render_waypoints_world": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.hold_entity_names": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen.east": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.zoom_out": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.create_waypoint": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen.disable_buttons": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.minimap_type": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen_create_waypoint": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen.west": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.toggle_waypoints": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen_chat_position": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.map_toggle_alt": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.toggle_render_waypoints": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.minimap_toggle_alt": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen_options": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.journeymap.fullscreen_follow_player": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.debug.reloadlanguages": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:mapfrontiers.key.open_settings": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.modmenu.open_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy.open_main_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy.inspect": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.reliable_gliders.deploy": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.renderscale.options": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.simplevoiceanimations.settings": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.toms_storage.open_terminal": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.disable_voice_chat": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.hide_icons": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.voice_chat": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.voice_chat_settings": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.voice_chat_group": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.voice_chat_toggle_recording": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.voice_chat_adjust_volumes": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.wover.story_journal": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:zoomify.key.zoom": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:zoomify.key.zoom.secondary": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:iris.keybind.reload": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:iris.keybind.toggleshaders": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:iris.keybind.shaderpackselection": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:iris.keybind.wireframe": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:lambdynlights.key.toggle_fps_dynamic_lighting": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.camera_toggle_v": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.camera_editor": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.free_camera": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.emote_menu": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.emote.hello": {
+        "value": "empty",
+        "force": false
+      },
+      "controlify_modded:key.punchy_moves.emote.hello_b": {
+        "value": "empty",
         "force": false
       }
     }
