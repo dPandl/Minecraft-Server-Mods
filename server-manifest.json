@@ -3735,6 +3735,12 @@
         "value": "empty",
         "force": false
       }
+    },
+    "radial": {
+      "menu": {
+        "value": "[\"controlify:toggle_hud_visibility\",\"dppunchyfix:toggle_camera\",\"dppunchyfix:emote/hello\",\"dppunchyfix:emote/hello_b\",\"dppunchyfix:emote/cool_emote\",\"dppunchyfix:emote/shuuba_dance\",\"dppunchyfix:punchy/inspect\",\"voicechat:mute_microphone\",\"controlify:show_player_list\",\"controlify_modded:iris.keybind.toggleshaders\",\"controlify_modded:key.voice_chat\",\"controlify:drop_stack\",\"controlify:take_screenshot\",\"controlify:pick_block_nbt\",\"controlify:debug_reload_chunks\",\"controlify:debug_toggle_advanced_tooltips\"]",
+        "force": false
+      }
     }
   },
   "packPreset": {
