@@ -8,10 +8,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.56",
-  "publishedAt": "2026-12-06T06:28:00.786Z",
+  "modpackVersion": "0.0.57",
+  "publishedAt": "2026-12-06T18:15:32.355Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.57",
+      "date": "6.12.2026",
+      "title": "Server-Update v0.0.57",
+      "changelog": "",
+      "publishedAt": "2026-12-06T18:15:32.323Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "DP Arcade",
+            "fromVersion": "0.9.73",
+            "toVersion": "0.9.76"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.56",
       "date": "6.12.2026",
@@ -7063,16 +7081,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dparcade",
-      "versionId": "custom-dc8cbe64c748",
-      "versionNumber": "0.9.73",
-      "filename": "dparcade-0.9.73.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dparcade-0.9.73.jar",
-      "sha1": "dc8cbe64c74808ac3b9e3aeab77a86d49f21f696",
-      "size": 19722407,
+      "versionId": "custom-c05e2ac044c6",
+      "versionNumber": "0.9.76",
+      "filename": "dparcade-0.9.76.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dparcade-0.9.76.jar",
+      "sha1": "c05e2ac044c66d1d38cf39600194d36742eb2e8a",
+      "size": 19725371,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796536483450
+      "addedAt": 1796580909309
     }
   ],
   "resourcepacks": [
