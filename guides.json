@@ -6,7 +6,7 @@
     "iconUrl": "",
     "summary": "Autos bauen, tunen und fahren sowie Straßenschilder, Bodenmarkierungen, Leitplanken und Ampelanlagen",
     "createdAt": 1795880080066,
-    "updatedAt": 1796328685412,
+    "updatedAt": 1796420095907,
     "chapters": [
       {
         "id": "chap-1795880080066-0",
@@ -29,7 +29,7 @@
       {
         "id": "chap-1795880080066-2",
         "title": "3. Fahren & Steuerung",
-        "content": "## Einsteigen und losfahren\n\nRechtsklicke das Auto, um dich auf den Fahrersitz zu setzen. Mit einem **Beifahrersitz** als Anbau können weitere Spieler mitfahren.\n\n### Steuerung\n\n- **W**: Gas geben (der Motor startet beim Gasgeben)\n- **S**: Bremsen und Rückwärtsfahren\n- **A / D**: Lenken\n- **Leertaste**: Driften\n- **Hupe** und **Kamera wechseln** haben eigene Tasten\n\nAlle Tasten findest du in den Minecraft-Einstellungen unter **Steuerung** in den Kategorien *Automobility* und *Automobility: Fahrzeug*. Dort kannst du sie ändern.\n\n### Tasten für Licht und Blinker\n\n- **J**: Scheinwerfer durchschalten (Standlicht, Abblendlicht, Fernlicht, Automatik)\n- **Pfeil links** / **Pfeil rechts**: Blinker\n- **U**: Warnblinker\n- *Scheinwerfer ein/aus* ist nicht belegt. Lege dir bei Bedarf selbst eine Taste fest.\n\n### Controller\n\nMit einem Gamepad (über den Mod Controlify) stehen Gas, Bremse, Driften, Lenken, Hupe, Licht, Blinker und Kamera ebenfalls bereit.\n\n### Anzeige\n\nBeim Fahren zeigt eine kleine Anzeige den Zustand von Licht und Blinkern sowie das Tempo in km/h.",
+        "content": "## Einsteigen und losfahren\n\nRechtsklicke das Auto, um dich auf den Fahrersitz zu setzen. Mit einem **Beifahrersitz** als Anbau können weitere Spieler mitfahren.\n\n### Steuerung\n\n- {{taste:key.forward|automobility:accelerate_automobile}}: Gas geben (der Motor startet beim Gasgeben)\n- {{taste:key.back|automobility:brake_automobile}}: Bremsen und Rückwärtsfahren\n- {{taste:key.left|automobility:steer_left_automobile}} / {{taste:key.right|automobility:steer_right_automobile}}: Lenken\n- {{taste:key.jump|automobility:drift_automobile}}: Driften\n- **Hupe** und **Kamera wechseln** haben eigene Tasten\n\nAlle Tasten findest du in den Minecraft-Einstellungen unter **Steuerung** in den Kategorien *Automobility* und *Automobility: Fahrzeug*. Dort kannst du sie ändern.\n\n### Tasten für Licht und Blinker\n\n- {{taste:key.automobility.toggle_vehicle_lights|-}}: Scheinwerfer ein- und ausschalten\n- {{taste:key.automobility.toggle_vehicle_high_beams}}: Scheinwerfer durchschalten\n- {{taste:key.automobility.toggle_vehicle_left_signal}} / {{taste:key.automobility.toggle_vehicle_right_signal}}: Blinker\n- {{taste:key.automobility.toggle_vehicle_hazards}}: Warnblinker\n\n### Controller\n\nMit einem Gamepad (über den Mod Controlify) stehen Gas, Bremse, Driften, Lenken, Hupe, Licht, Blinker und Kamera ebenfalls bereit.\n\n### Anzeige\n\nBeim Fahren zeigt eine kleine Anzeige den Zustand von Licht und Blinkern sowie das Tempo in km/h.",
         "images": [],
         "modSlug": "custom-automobility",
         "modName": "dPAutomobility",
@@ -38,7 +38,7 @@
       {
         "id": "chap-1795880080066-3",
         "title": "4. Fahrzeug-Einstellungen & Licht",
-        "content": "## Licht\n\nDie Scheinwerfer haben mehrere Stufen:\n\n- **Aus**: Scheinwerfer sind abgeschaltet\n- **Standlicht**: weißes Licht vorn, rote Rückleuchten, keine Lichtstrahlen\n- **Abblendlicht**: breiter, kürzerer Strahl für normales Fahren\n- **Fernlicht**: langer Strahl für dunkle, leere Straßen\n- **Automatik**: das Abblendlicht folgt der Dunkelheit der Umgebung, Fernlicht schaltest du selbst ein\n\nMit der Taste **J** gehst du die Stufen der Reihe nach durch. Aus *Aus* startest du beim Standlicht. Das Licht wirft auch ohne Shader einen Lichtkegel auf die Straße.\n\n## Blinker\n\n- Pfeil links und rechts schalten die Blinker, **U** den Warnblinker.\n- Der Blinker klickt hörbar (Untertitel *Blinker klickt*).\n\n## Motor\n\nDer Motor startet, sobald du nach dem Einsteigen Gas gibst. Je nach Einstellung des Autos kann er auch nur manuell gestartet werden. Wenn niemand mehr im Auto sitzt, läuft er nach einer Weile aus und das Licht kann sich mit ausschalten.\n\n## Haube\n\nDie Haube öffnest du von außen: **schleichen** und mit **leerer Hand** vorn am Auto rechtsklicken. Sie lässt sich nur öffnen, wenn das Auto steht und der Motor aus ist.",
+        "content": "## Licht\n\nDie Scheinwerfer haben mehrere Stufen:\n\n- **Aus**: Scheinwerfer sind abgeschaltet\n- **Standlicht**: weißes Licht vorn, rote Rückleuchten, keine Lichtstrahlen\n- **Abblendlicht**: breiter, kürzerer Strahl für normales Fahren\n- **Fernlicht**: langer Strahl für dunkle, leere Straßen\n- **Automatik**: das Abblendlicht folgt der Dunkelheit der Umgebung, Fernlicht schaltest du selbst ein\n\nMit {{taste:key.automobility.toggle_vehicle_high_beams}} gehst du die Stufen der Reihe nach durch, mit {{taste:key.automobility.toggle_vehicle_lights|-}} schaltest du das Licht ein und aus. Das Licht wirft auch ohne Shader einen Lichtkegel auf die Straße.\n\n## Blinker\n\n- {{taste:key.automobility.toggle_vehicle_left_signal}} und {{taste:key.automobility.toggle_vehicle_right_signal}} schalten die Blinker, {{taste:key.automobility.toggle_vehicle_hazards}} den Warnblinker.\n- Der Blinker klickt hörbar (Untertitel *Blinker klickt*).\n\n## Motor\n\nDer Motor startet, sobald du nach dem Einsteigen Gas gibst. Je nach Einstellung des Autos kann er auch nur manuell gestartet werden. Wenn niemand mehr im Auto sitzt, läuft er nach einer Weile aus und das Licht kann sich mit ausschalten.\n\n## Haube\n\nDie Haube öffnest du von außen: **schleichen** und mit **leerer Hand** vorn am Auto rechtsklicken. Sie lässt sich nur öffnen, wenn das Auto steht und der Motor aus ist.",
         "images": [],
         "modSlug": "custom-automobility",
         "modName": "dPAutomobility",
@@ -261,12 +261,12 @@
     "iconUrl": "https://cdn.modrinth.com/data/dKvj0eNn/64c34f8fa0f260fd73e62722f96a3cacfdb278bd_96.webp",
     "summary": "Kinetische Energie, Zahnräder, Wasserräder, Windmühlen, Förderbänder und das Ponder-System",
     "createdAt": 1796266281667,
-    "updatedAt": 1796328685412,
+    "updatedAt": 1796420095907,
     "chapters": [
       {
         "id": "create-fly-chap-0",
         "title": "1. Einstieg & Das Ponder-System",
-        "content": "## Was ist Create?\n\n**Create** bringt mechanische Technik und Automatisierung ins Spiel. Statt abstrakter Stromkabel arbeitet Create mit **kinetischer Energie** – jedes Zahnrad, jede Welle und jedes Förderband bewegt sich sichtbar in der Welt.\n\n### Dein wichtigstes Werkzeug: Ponder (`W`)\n\nCreate besitzt das beste eingebaute Lern-System in Minecraft:\n\n1. Fahre im Inventar oder in **REI** mit der Maus über **irgendeinen Create-Block**.\n2. Halte die Taste **`W`** gedrückt (**Nachdenken / Ponder**).\n3. Es öffnet sich eine animierte 3D-Szene, die dir Schritt für Schritt zeigt, wie dieser Block funktioniert und wie er angeschlossen wird.\n\n> Tipp: Falls du bei sehr großen Fabriken **Iris-Shader** nutzt und die Framerate sinkt, hilft es, die Shader beim Bauen vorübergehend auszuschalten.",
+        "content": "## Was ist Create?\n\n**Create** bringt mechanische Technik und Automatisierung ins Spiel. Statt abstrakter Stromkabel arbeitet Create mit **kinetischer Energie** – jedes Zahnrad, jede Welle und jedes Förderband bewegt sich sichtbar in der Welt.\n\n### Dein wichtigstes Werkzeug: Ponder\n\nCreate besitzt das beste eingebaute Lern-System in Minecraft:\n\n1. Fahre im Inventar oder in **REI** mit der Maus über **irgendeinen Create-Block**.\n2. Halte {{taste:key.ponder.ponder}} gedrückt (**Nachdenken / Ponder**).\n3. Es öffnet sich eine animierte 3D-Szene, die dir Schritt für Schritt zeigt, wie dieser Block funktioniert und wie er angeschlossen wird.\n\n> Tipp: Falls du bei sehr großen Fabriken **Iris-Shader** nutzt und die Framerate sinkt, hilft es, die Shader beim Bauen vorübergehend auszuschalten.",
         "images": []
       },
       {
@@ -290,12 +290,12 @@
     "iconUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
     "summary": "3D-Sprachchat direkt im Spiel, Sprachgruppen, realistische Akustik und Mund-Animationen",
     "createdAt": 1796266281667,
-    "updatedAt": 1796328685412,
+    "updatedAt": 1796420095907,
     "chapters": [
       {
         "id": "simple-voice-chat-chap-0",
         "title": "1. Simple Voice Chat: Einrichtung & Steuerung",
-        "content": "## Sprachchat direkt im Spiel\n\nMit **Simple Voice Chat** unterhältst du dich direkt in Minecraft mit anderen Spielern – ganz ohne separates Programm. Durch den 3D-Raumklang hörst du genau, aus welcher Richtung und Entfernung jemand spricht.\n\n### Einrichtung beim ersten Start\n\n1. Drücke **`V`**, um das Voice-Chat-Menü zu öffnen.\n2. Wähle in den **Einstellungen** dein Mikrofon und dein Ausgabegerät (Kopfhörer/Lautsprecher).\n3. Aktiviere kurz den **Mikrofontest**, um deine Lautstärke und Empfindlichkeit sauber einzustellen.\n\n### Wichtige Tasten\n\n- **`V`**: Voice-Chat-Menü öffnen\n- **`M`**: Mikrofon stummschalten / freigeben\n- **`Feststelltaste (Caps Lock)`**: Push-to-Talk (falls aktiviert)\n- **Flüstern** (Taste in der Steuerung belegbar): Verringert die Hörweite, damit nur Spieler ganz in deiner Nähe dich hören.",
+        "content": "## Sprachchat direkt im Spiel\n\nMit **Simple Voice Chat** unterhältst du dich direkt in Minecraft mit anderen Spielern – ganz ohne separates Programm. Durch den 3D-Raumklang hörst du genau, aus welcher Richtung und Entfernung jemand spricht.\n\n### Einrichtung beim ersten Start\n\n1. Drücke {{taste:key.voice_chat}}, um das Voice-Chat-Menü zu öffnen.\n2. Wähle in den **Einstellungen** dein Mikrofon und dein Ausgabegerät (Kopfhörer/Lautsprecher).\n3. Aktiviere kurz den **Mikrofontest**, um deine Lautstärke und Empfindlichkeit sauber einzustellen.\n\n### Wichtige Tasten\n\n- {{taste:key.voice_chat}}: Voice-Chat-Menü öffnen\n- {{taste:key.mute_microphone}}: Mikrofon stummschalten / freigeben\n- **`Feststelltaste (Caps Lock)`**: Push-to-Talk (falls aktiviert)\n- **Flüstern** {{taste:key.whisper}}: Verringert die Hörweite, damit nur Spieler ganz in deiner Nähe dich hören.",
         "images": [],
         "modSlug": "simple-voice-chat",
         "modName": "Simple Voice Chat",
@@ -304,7 +304,7 @@
       {
         "id": "simple-voice-chat-chap-1",
         "title": "2. Enhanced Groups: Sprachgruppen",
-        "content": "## Sprachgruppen für große Distanzen\n\nWenn du mit Freunden zusammen spielst, ihr aber weit voneinander entfernt seid, erstellt über **`V`** eine **Gruppe** (erweitert durch *Simple Voice Chat Enhanced Groups*):\n\n- **Normal**: Ihr hört euch unabhängig von der Entfernung in der Gruppe und zusätzlich weiterhin Spieler in der Umgebung.\n- **Offen**: Andere Spieler in deiner Nähe können euer Gruppengespräch mithören (gut für Läden oder Events).\n- **Isoliert**: Ihr hört ausschließlich eure Gruppenmitglieder.",
+        "content": "## Sprachgruppen für große Distanzen\n\nWenn du mit Freunden zusammen spielst, ihr aber weit voneinander entfernt seid, erstellt über {{taste:key.voice_chat}} eine **Gruppe** (erweitert durch *Simple Voice Chat Enhanced Groups*):\n\n- **Normal**: Ihr hört euch unabhängig von der Entfernung in der Gruppe und zusätzlich weiterhin Spieler in der Umgebung.\n- **Offen**: Andere Spieler in deiner Nähe können euer Gruppengespräch mithören (gut für Läden oder Events).\n- **Isoliert**: Ihr hört ausschließlich eure Gruppenmitglieder.",
         "images": [],
         "modSlug": "enhanced-groups",
         "modName": "Simple Voice Chat Enhanced Groups",
@@ -331,7 +331,7 @@
       {
         "id": "simple-voice-chat-chap-4",
         "title": "5. Voice Chat Interaction (Stimme & Sculk)",
-        "content": "## Deine Stimme beeinflusst die Welt\n\nMit **Voice Chat Interaction** reagieren **Sculk-Sensoren** in der Tiefe auch auf deine echte Stimme im Voice Chat!\n\n- Wenn du in der Nähe von Sculk sprichst, löst deine Stimme Vibrationen aus.\n- **Tipp:** Nutze **Flüstern** oder schalte dein Mikrofon mit **`M`** stumm, wenn du dich in der Tiefe besonders leise bewegen willst.",
+        "content": "## Deine Stimme beeinflusst die Welt\n\nMit **Voice Chat Interaction** reagieren **Sculk-Sensoren** in der Tiefe auch auf deine echte Stimme im Voice Chat!\n\n- Wenn du in der Nähe von Sculk sprichst, löst deine Stimme Vibrationen aus.\n- **Tipp:** Nutze **Flüstern** oder schalte dein Mikrofon mit {{taste:key.mute_microphone}} stumm, wenn du dich in der Tiefe besonders leise bewegen willst.",
         "images": [],
         "modSlug": "voice-chat-interaction",
         "modName": "Voice Chat Interaction",
@@ -516,12 +516,12 @@
     "iconUrl": "https://cdn.modrinth.com/data/DYtfQEYj/b603078cd4d70db57569070826f466cd7540fd56_96.webp",
     "summary": "Schneller bauen mit Linien, Wänden, Kreisen, Spiegel-Symmetrie und Rückgängig-Funktion",
     "createdAt": 1796266281667,
-    "updatedAt": 1796328685412,
+    "updatedAt": 1796420095907,
     "chapters": [
       {
         "id": "effortless-building-chap-0",
         "title": "1. Baumodi, Symmetrie & Werkzeuge",
-        "content": "## Große Bauwerke deutlich entspannter errichten\n\n**Effortless Building** unterstützt dich beim Bauen mit praktischen Formen, Spiegelachsen und einer Rückgängig-Funktion – funktioniert natürlich auch im Überlebensmodus mit den Blöcken aus deinem Inventar.\n\n### Steuerung & Radialmenü\n\n- Öffne das **Radialmenü** über die festgelegte Taste (schau am besten direkt unter *Optionen → Steuerung → Tastenbelegung → Effortless Building* nach, welche Taste bei dir belegt ist, und belege dort bei Bedarf auch *Rückgängig* / *Wiederholen* und *Modifikator-Einstellungen*).\n- Über das Radialmenü wechselst du blitzschnell zwischen **Einzeln** (größere Reichweite), **Linie**, **Wand**, **Boden**, **Diagonale Linie/Wand**, **Schräger Boden**, **Würfel**, **Kreis**, **Zylinder**, **Kugel**, **Pyramide**, **Kegel** und **Kuppel**.\n- Um wieder ganz normal zu bauen, wähle im Radialmenü einfach **Deaktiviert**.\n\n### Symmetrie, Zufalls-Werkzeug & Undo\n\n- **Spiegeln & Array (Modifikator-Einstellungen):** Setze einen Spiegelpunkt in die Mitte deines Bauwerks – alles, was du auf einer Seite baust, wird in Echtzeit auf der anderen Seite mitgebaut!\n- **Zufallsgenerator-Werkzeug:** Befülle es per *Umschalt + Rechtsklick* mit verschiedenen Blöcken (z. B. Stein, Bruchstein, bemooster Bruchstein) und stelle die Wahrscheinlichkeiten ein, um lebendige Wände oder Wege zu platzieren.\n- **Rückgängig / Wiederholen:** Falsch platziert? Mit der Rückgängig-Taste machst du den letzten Bauzug komplett rückgängig.",
+        "content": "## Große Bauwerke deutlich entspannter errichten\n\n**Effortless Building** unterstützt dich beim Bauen mit praktischen Formen, Spiegelachsen und einer Rückgängig-Funktion – funktioniert natürlich auch im Überlebensmodus mit den Blöcken aus deinem Inventar.\n\n### Steuerung & Radialmenü\n\n- Öffne das **Radialmenü** mit {{taste:key.effortlessbuilding.open_radial_menu}}, die **Modifikator-Einstellungen** mit {{taste:key.effortlessbuilding.open_modifiers_screen}}.\n- Über das Radialmenü wechselst du blitzschnell zwischen **Einzeln** (größere Reichweite), **Linie**, **Wand**, **Boden**, **Diagonale Linie/Wand**, **Schräger Boden**, **Würfel**, **Kreis**, **Zylinder**, **Kugel**, **Pyramide**, **Kegel** und **Kuppel**.\n- Um wieder ganz normal zu bauen, wähle im Radialmenü einfach **Deaktiviert**.\n\n### Symmetrie, Zufalls-Werkzeug & Undo\n\n- **Spiegeln & Array (Modifikator-Einstellungen):** Setze einen Spiegelpunkt in die Mitte deines Bauwerks – alles, was du auf einer Seite baust, wird in Echtzeit auf der anderen Seite mitgebaut!\n- **Zufallsgenerator-Werkzeug:** Befülle es per *Umschalt + Rechtsklick* mit verschiedenen Blöcken (z. B. Stein, Bruchstein, bemooster Bruchstein) und stelle die Wahrscheinlichkeiten ein, um lebendige Wände oder Wege zu platzieren.\n- **Rückgängig / Wiederholen:** Falsch platziert? Mit {{taste:key.effortlessbuilding.undo.desc}} machst du den letzten Bauzug komplett rückgängig, mit {{taste:key.effortlessbuilding.redo.desc}} stellst du ihn wieder her.",
         "images": []
       }
     ]
@@ -857,7 +857,7 @@
     "iconUrl": "",
     "summary": "Alle kleineren Anpassungen, Komfort-Funktionen, QoL-Tweaks, Tasten und Effekte",
     "createdAt": 1796266281667,
-    "updatedAt": 1796328685413,
+    "updatedAt": 1796420095907,
     "chapters": [
       {
         "id": "gameplay-anpassungen-chap-0",
@@ -1123,7 +1123,7 @@
       {
         "id": "gameplay-anpassungen-chap-29",
         "title": "Karte: JourneyMap (Minimap & Weltkarte)",
-        "content": "## Orientierung und Wegpunkte\n\n- Minimap oben rechts und große Weltkarte (Standardtaste **`J`**).\n- Mit **`B`** setzt du eigene Wegpunkte.\n- Aktivierte **Waystones** werden auf unserem Server automatisch als Wegpunkt eingetragen.",
+        "content": "## Orientierung und Wegpunkte\n\n- Minimap oben rechts und große Weltkarte ({{taste:key.journeymap.map_toggle_alt}}).\n- Mit {{taste:key.journeymap.create_waypoint}} setzt du eigene Wegpunkte.\n- Aktivierte **Waystones** werden auf unserem Server automatisch als Wegpunkt eingetragen.",
         "images": [],
         "modSlug": "journeymap",
         "modName": "JourneyMap",
@@ -1150,7 +1150,7 @@
       {
         "id": "gameplay-anpassungen-chap-32",
         "title": "Sicht: Zoomify (Stufenloser Zoom)",
-        "content": "## Heranzoomen in die Ferne\n\n- Mit **Zoomify** kannst du jederzeit stufenlos heranzoomen, um Gebäude oder Landschaften in der Ferne genauer anzuschauen.\n- Während des Zoomens kannst du zusätzlich mit dem Mausrad feinjustieren (Taste standardmäßig **`C`**, anpassbar in den Steuerungsoptionen).",
+        "content": "## Heranzoomen in die Ferne\n\n- Mit **Zoomify** kannst du jederzeit stufenlos heranzoomen, um Gebäude oder Landschaften in der Ferne genauer anzuschauen.\n- Während des Zoomens kannst du zusätzlich mit dem Mausrad feinjustieren (Taste: {{taste:zoomify.key.zoom}}).",
         "images": [],
         "modSlug": "zoomify",
         "modName": "Zoomify (Zoom)",
@@ -1359,6 +1359,111 @@
         "id": "custom-dpbackpacks-chap-1",
         "title": "2. Anziehen, Aufstellen & Färben",
         "content": "## So nutzt du deinen Rucksack\n\n- **Anziehen (Rechtsklick):** Mit einem **Rechtsklick** ziehst du den Rucksack an – er erscheint als **3D-Modell auf deinem Rücken** und erweitert direkt deinen verfügbaren Platz im Inventar.\n- **Aufstellen (Umschalt + Rechtsklick):** Mit **Umschalt + Rechtsklick** auf einen Block stellst du deinen Rucksack wie eine kleine Kiste dekorativ auf dem Boden ab, um ihn zu öffnen oder mit Freunden zu teilen.\n- **Übersicht im Tooltip:** Im Tooltip siehst du auf einen Blick die aktuelle Auslastung (*Belegt: X / Y Slots*) und eine Vorschau der enthaltenen Items.\n\n### Färben & Entfärben\n\n- Kombiniere jeden Rucksack in der Werkbank mit einem beliebigen **Farbstoff**, um ihn nach deinem Geschmack einzufärben.\n- Mit dem Entfärben-Rezept setzt du die Farbe wieder auf den Standard-Look zurück.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "custom-dpgambling",
+    "modSlug": "custom-dpgambling",
+    "title": "dPGambling (Casino)",
+    "iconUrl": "",
+    "summary": "Einarmiger Bandit, Greifautomat, Kartentische mit Geber, Chips an der Casino-Kasse und eigene Kartendecks",
+    "createdAt": 1796571200461,
+    "updatedAt": 1796571200461,
+    "chapters": [
+      {
+        "id": "custom-dpgambling-chap-0",
+        "title": "1. Geld, Chips & Casino-Kasse",
+        "content": "## Willkommen im Casino\n\n**dPGambling** bringt Spielautomaten, einen Greifautomaten und viele Kartentische auf den Server. Gespielt wird mit deinem **dreamPay-Konto** – eröffne also zuerst ein Konto am **ATM**.\n\n### Casino-Kasse\n\nAn manchen Tischen spielt man mit **Chips** (Chip 5, Chip 25, Chip 100). Die bekommst du an der **Casino-Kasse** – mit **Bargeld** oder vom **Konto**. Übrige Chips tauschst du dort wieder zurück.\n\n**Rezept:** oben **3× Eisengitter**, Mitte **Schwarzeichenbretter – Goldbarren – Schwarzeichenbretter**, unten **3× Schwarzeichenbretter**.\n\n> Gewinne gehen **sofort aufs Konto**. Spiel nur mit Geld, das du übrig hast!",
+        "images": []
+      },
+      {
+        "id": "custom-dpgambling-chap-1",
+        "title": "2. Einarmiger Bandit & Greifautomat",
+        "content": "## Einarmiger Bandit\n\n**Rezept:** oben **3× Goldblock**, Mitte **Diamant – Redstoneblock – Hebel**, unten **Eisenblock – Diamant – Eisenblock**.\n\nKlick auf **Drehen** – **drei gleiche Symbole** gewinnen.\n\n## Greifautomat\n\n**Rezept:** oben **Eisenblock – Redstoneblock – Eisenblock**, Mitte **Glas – Diamant – Glas**, unten **Diamant – Trichter – Diamant**.\n\nSteuere den Greifer mit den Bewegungstasten und greif zu. Gut zielen erhöht die Chance – aber Preise können auch **abrutschen**! Ein normaler Rechtsklick startet direkt.\n\n## Eigener Automat\n\nStellst du selbst einen auf, legst du in den **Einstellungen** fest:\n\n- **Preis** pro Dreh/Versuch und den **höchsten Gewinn**\n- **Dein Anteil** (Bandit 0–55 %) – so viel bleibt auf Dauer bei dir. Unfaire Einstellungen lassen sich nicht speichern.\n- Den Greifautomaten **befüllst** du mit bis zu 9 Preisen.\n- Du selbst testest **gratis** (Testdreh, es wird kein Geld bewegt).\n\n> Dein Automat sperrt sich, wenn du nicht genug Geld auf dem Konto hast, um den Hauptgewinn zu zahlen. Unter **Hilfe** wird der Anteil mit Beispiel erklärt.",
+        "images": []
+      },
+      {
+        "id": "custom-dpgambling-chap-2",
+        "title": "3. Kartentische",
+        "content": "## Die Tische\n\nJeder Tisch wird gleich gebaut: oben **Goldblock – Smaragdblock – Goldblock**, Mitte **3× Wolle**, unten **2× Schwarzeichenbretter**. Die **Wollfarbe** bestimmt das Spiel:\n\n- **Grün – Bilderpoker:** Besseres Blatt als der Geber. Einmal beliebige Karten tauschen.\n- **Braun – Poker:** Wie Bilderpoker, mit echten Pokerhänden (Paar bis Straight Flush).\n- **Blau – Luigi-Jack:** Näher an 21 als der Geber, aber nicht drüber.\n- **Rot – Thrilling Cards:** Ist deine verdeckte Karte höher als die offene des Gebers?\n- **Schwarz – Glückssterne:** Wähl von zwei verdeckten Karten die mit mehr Sternen.\n- **Türkis – Gedächtnistraining:** Alle Paare finden, beim dritten Fehler ist alles weg.\n- **Lila – Meister-Gedächtnis:** Zwei Paare blitzen kurz auf – merken! Fünf Fehler erlaubt.\n- **Gelb – Gleich und Gleich:** Zwei gleiche Bilder anklicken, die sich berühren (auch schräg). Nur wer alle 50 wegräumt, gewinnt.\n- **Hellblau – Rekord-Tisch:** Gleich und Gleich **kostenlos** – wie viele schaffst du? Mit Bestenliste.\n- **Hellgrün – Pilz-Roulette:** Münzen auf Felder, Linien oder Kreuzungen setzen, dann den Geber anklicken.\n\n### So spielst du\n\n1. **Setz dich auf den Stuhl** am Tisch (Schleichen = aufstehen).\n2. Klick auf den **Geldstapel**, um den Einsatz zu erhöhen.\n3. Klick auf den **Geber** (Villager), um loszulegen.\n\n> Luigi-Jack und Roulette gibt es auch als **großen Tisch** für mehrere Spieler gleichzeitig.\n\n### Zu zweit\n\nAn den meisten Tischen kannst du dein **Gegenüber herausfordern**. Der Gewinner bekommt den Einsatz des anderen. Annehmen: den Geber anklicken.\n\n### Luigi\n\nAn manchen Tagen gibt **Luigi** an einem Tisch die Karten aus. Wer bei ihm gewinnt, schaltet das **Mario-Kartenset** frei.",
+        "images": []
+      },
+      {
+        "id": "custom-dpgambling-chap-3",
+        "title": "4. Kartensets & eigene Decks",
+        "content": "## Kartensets\n\nMit **/dpgambling sets** siehst du deine Kartensets und wählst eins aus. Neue Sets schaltest du über **Erfolge** frei oder **kaufst** sie von anderen Spielern.\n\n## Eigenes Deck gestalten\n\n**Kartenwerkbank – Rezept:** oben **3× Papier**, Mitte **Werkbank**, unten **3× Schwarzeichenbretter**.\n\nAn der Kartenwerkbank hast du zwei Wege:\n\n- **Karten-Editor:** Ebenen, Stift, Radierer, Füllen, Text und Bilder – direkt im Spiel. Mit **Auf alle Karten** legst du ein Motiv auf alle 52 Spielkarten.\n- **Vorlage laden**, am PC bemalen und als **PNG (13 × 5 Karten, max. 10 MB)** wieder hochladen.\n\nDanach legst du einen **Preis** fest – andere Spieler können dein Set kaufen, und du bekommst das Geld.\n\n## Für Admins\n\n- **/dpgambling sets eigene an|aus** – eigene Decks erlauben oder abschalten\n- **/dpgambling luigi** – Luigi-Chance ansehen; **chance**, **jetzt**, **weg**, **kalender** zum Steuern\n- **Admin-Varianten** (Bandit, Greifautomat, Tische) kann nur ein Operator setzen und abbauen.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "custom-dparcade",
+    "modSlug": "custom-dparcade",
+    "title": "dPArcade (Spielautomaten)",
+    "iconUrl": "",
+    "summary": "Eigene Arcade-Automaten mit NES, SNES, Game Boy, GBA, Mega Drive und PICO-8 bauen, spielen, vermieten und per Linkkabel verbinden",
+    "createdAt": 1796571200461,
+    "updatedAt": 1796571200461,
+    "chapters": [
+      {
+        "id": "custom-dparcade-chap-0",
+        "title": "1. Arcade-Werkbank & Automat bauen",
+        "content": "## Retro-Spiele in Minecraft\n\nMit **dPArcade** stellst du echte Spielautomaten auf, an denen du alte Konsolenspiele spielst.\n\n### Rezept: Arcade-Werkbank\n\n- oben: **Goldbarren – Diamant – Goldbarren**\n- Mitte: **Eisenblock – Werkbank – Eisenblock**\n- unten: **Eisenblock – Redstone – Eisenblock**\n\n### Automat bauen\n\n1. Öffne die Arcade-Werkbank mit **Rechtsklick**.\n2. Wähl die Konsole: **NES, SNES, Game Boy, Game Boy Advance, Mega Drive** oder **PICO-8**.\n3. Lade mit **Spiel hochladen** deine Spieldatei (ROM) hoch.\n4. Optional: **Titelbild** und **Logo** (leuchtet oben am Automaten) vom PC oder per Link.\n5. **Automat bauen** – dafür brauchst du: 3× Eisenblock, 7× Goldbarren, 3× Diamant, 4× Glasscheibe, 16× Redstone, 2× Komparator.\n\n> **Lama Run** ist als Spiel immer dabei – auch ohne eigene Datei.",
+        "images": []
+      },
+      {
+        "id": "custom-dparcade-chap-1",
+        "title": "2. Spielen & Steuerung",
+        "content": "## Losspielen\n\n- **Rechtsklick** auf den Automaten startet das Spiel.\n- Mit dem **Mausrad** (am Controller **LT/RT**) wechselst du die Ansicht.\n- Über das **Menü** kannst du weiterspielen, **weggehen** (das Spiel läuft weiter) oder das Spiel beenden.\n- Spielt schon jemand, steht der Automat auf **Besetzt**.\n\n### Tasten\n\nDie Tasten jeder Konsole stellst du unter **Optionen > Steuerung** in den Gruppen **DP Arcade: …** ein. An jedem Automaten kannst du zusätzlich eine **eigene Belegung** speichern (bis zu drei Tasten pro Knopf).\n\n**Controller** (über Controlify) werden unterstützt – in den Einstellungen wählst du, ob die Knöpfe **wie an der Konsole** oder **wie am Controller beschriftet** belegt sind.\n\n### Einstellungen (Mod-Menü)\n\n- Spielen **auf einer Oberfläche** oder **am Automaten in der Welt**\n- **Abstand** am Automaten, **Bildfilter**\n- Spiele anderer **live** sehen (aus / nur Bild / Bild und Ton)\n- Melodien freier Automaten (aus / leise / normal)",
+        "images": []
+      },
+      {
+        "id": "custom-dparcade-chap-2",
+        "title": "3. Eigener Automat: Preis & Spielstände",
+        "content": "## Geld verdienen mit deinem Automaten\n\nAls Besitzer öffnest du die Einstellungen **Dein Automat**:\n\n- **Andere spielen kostenlos** – oder du legst einen **Preis für andere** fest.\n- **Spielzeit:** wie viele Minuten es für den Preis gibt (**0 = unbegrenzt**). Bei unbegrenzt wählst du, ob man **einmal** oder **bei jedem Hinsetzen** zahlt.\n- **Du selbst spielst immer kostenlos.**\n- Bezahlt wird vom **Bankkonto** (dreamPay) – du und die Spieler brauchen also ein Konto.\n\n> Die Zeit läuft nur, **während** gespielt wird. Ist sie vorbei, kann man **zahlen und weiterspielen**.\n\n### Spielstände\n\n- **Jeder seinen eigenen** oder **gemeinsam am Automaten**.\n- Spielstände kannst du **exportieren** und **importieren**.\n- Lautstärke und **Melodie im Leerlauf** stellst du hier ebenfalls ein.",
+        "images": []
+      },
+      {
+        "id": "custom-dparcade-chap-3",
+        "title": "4. Zu zweit: Linkkabel",
+        "content": "## Gemeinsam spielen\n\n### Rezept: Linkkabel\n\nSenkrecht: **Eisenbarren – Redstone – Eisenbarren**\n\n### Verbinden\n\n1. Klick mit dem Linkkabel den **ersten** Automaten an.\n2. Dann den **zweiten** – fertig, die Automaten sind verbunden.\n\n**Regeln:**\n\n- Nur **eigene** Automaten lassen sich verbinden.\n- Das Kabel reicht **3 Blöcke** weit.\n- Beide brauchen **dieselbe Konsole** – bei NES, SNES und Mega Drive auch **dasselbe Spiel**.\n- Mit **Linkkabel entfernen** in den Einstellungen ziehst du es wieder ab.\n\nSteigt ein zweiter Spieler ein, bekommst du eine Meldung. Läuft die Zeit von Spieler 1 ab, wartet Spieler 2, ob weitergezahlt wird.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "custom-dpclaims",
+    "modSlug": "custom-dpclaims",
+    "title": "dPClaims (Grundstücke)",
+    "iconUrl": "",
+    "summary": "Grundstück abstecken, Rechte vergeben, Upgrades kaufen, Parzellen vermieten und mit dem Heimkehr-Stein nach Hause",
+    "createdAt": 1796571200461,
+    "updatedAt": 1796571200461,
+    "chapters": [
+      {
+        "id": "custom-dpclaims-chap-0",
+        "title": "1. Claim-Werkbank & Bereich abstecken",
+        "content": "## Dein eigenes Grundstück\n\nMit **dPClaims** schützt du dein Zuhause. Alles läuft über die **Claim-Werkbank**.\n\n### Rezept (Werkbank)\n\n- oben: **3× Leine**\n- Mitte: **Holzbretter – Werkbank – Holzbretter**\n- unten: **3× Holzbretter**\n\n### So steckst du den Bereich ab\n\n1. Stell die Claim-Werkbank **mitten in deinem Grundstück** auf.\n2. Öffne sie mit **Rechtsklick** und drück **Werkzeug nehmen** – du bekommst das **Absteckseil**.\n3. Klick mit dem Seil **zwei gegenüberliegende Ecken** an. Die Werkbank muss **zwischen** den Ecken stehen, die Höhe wird automatisch angelegt.\n4. Leg das Seil zurück auf die Werkbank (**Werkzeug abgeben**) und drück **Bereich bestätigen**.\n\n> Tipp: Die Ecken kannst du im Reiter **Bereich** auch als Koordinaten eintippen und mit **Koordinaten übernehmen** setzen.\n\n### Grenzen\n\n- Jede Seite: **mindestens 3**, höchstens **64 Blöcke** (Server-Einstellung).\n- Pro Spieler gibt es **5 Claims**. Für einen neuen musst du eine alte Werkbank abbauen.\n- Claims dürfen sich **nicht überschneiden**.",
+        "images": []
+      },
+      {
+        "id": "custom-dpclaims-chap-1",
+        "title": "2. Rechte: Wer darf was?",
+        "content": "## Freunde eintragen\n\nIm Reiter **Rechte** klickst du auf einen **Spielerkopf**, um ihn hinzuzufügen. Für jeden (oder für **Alle Spieler**) stellst du einzeln ein:\n\n- **Abbau** – Blöcke abbauen, Tiere, Rahmen und Rüstungsständer beschädigen\n- **Bauen** – Blöcke setzen und verändern\n- **Nutzen** – Knöpfe, Hebel, Aufzüge, Betten, Werkbänke\n- **Kisten** – Kisten, Öfen, Trichter öffnen\n- **Shops** – Regale, Kassen und Automaten von dreamPay benutzen\n- **NPCs** – mit NPCs und Dorfbewohnern reden und handeln\n- **Fahren** – Loren, Boote und Autos benutzen\n\n> Wichtig: **Türen darf immer jeder öffnen.** Und ist ein Recht **grau gesperrt**, fehlt dir noch das passende Schutz-Upgrade – bis dahin darf das jeder.\n\nAls Besitzer darfst du sowieso alles. Unter **Ich selbst** stellst du ein, welche Wirkungen (Licht, Heilung …) für dich gelten sollen.",
+        "images": []
+      },
+      {
+        "id": "custom-dpclaims-chap-2",
+        "title": "3. Upgrades",
+        "content": "## Schutz & Extras kaufen\n\nIm Reiter **Upgrades** baust du Schutz ein. Die Gegenstände müssen in deinem Inventar sein. Gekaufte Upgrades kannst du jederzeit **an/aus** schalten.\n\n### Schutz\n\n- **Bau-Schutz:** 8× Eisenblock, 6× Diamant, 8× Obsidian\n- **Kisten-Schutz:** 32× Eisenbarren, 8× Goldbarren, 4× Diamant\n- **NPC-Schutz:** 12× Smaragd, 16× Goldbarren, 2× Diamant\n- **Zerstörungsschutz** (Creeper, TNT, Wither, Mobs): 12× Diamant, 24× Obsidian, 32× Schwarzpulver, 1× Netheritbarren\n- **Feuerschutz:** 16× Obsidian, 8× Magmablock, 8× Lohenrute\n- **Keine Monster:** 1× Totem der Unsterblichkeit, 16× Lohenrute, 4× Diamantblock\n\n### Komfort\n\n- **Items behalten** beim Tod im Claim: 2× Totem, 2× Netheritbarren, 8× Diamant\n- **Wohlfühl-Aura** (Heilung, kein Hunger): 8× Goldener Apfel, 16× Goldene Karotte\n- **Helligkeit** (Nachtsicht): 16× Glowstone, 8× Seelaterne, 16× Goldene Karotte\n- **Wasseratmung:** 1× Herz des Meeres, 2× Nautilusschale, 16× Prismarinkristalle\n- **Flug** (nur im Claim): 1× Elytra, 4× Shulkerschale, 4× Netheritbarren, 32× Feuerwerksrakete\n- **Schneller Wuchs:** 8× Knochenblock, 16× Smaragd\n\n> Für Items, Aura, Licht, Atmen und Fliegen legst du im Reiter **Rechte** fest, **für wen** sie gelten.",
+        "images": []
+      },
+      {
+        "id": "custom-dpclaims-chap-3",
+        "title": "4. Heimkehr-Stein, Parzellen & Logo",
+        "content": "## Nach Hause kommen\n\nIm Reiter **Upgrades** kannst du herstellen:\n\n- **Heimkehr-Stein** (einmalig): 2× Enderperle, 4× Goldbarren\n- **Heimkehr-Kristall** (wiederverwendbar): 4× Heimkehr-Stein, 8× Diamantblock\n\nBenutze den Stein und **bleib ein paar Sekunden still stehen** – dann wirst du zu deiner Werkbank gebracht. Bewegst du dich, wird abgebrochen.\n\n## Parzellen vermieten\n\nIm Reiter **Parzellen** teilst du deinen Claim in kleinere Stücke (bis zu 40):\n\n1. Seil nehmen und **zwei Ecken im Claim** anklicken.\n2. Namen eingeben und **Parzelle anlegen**.\n3. Parzelle wählen und einen **Spielerkopf** anklicken – schon ist sie vermietet.\n\n## Logo\n\nIm Reiter **Logo** lädst du ein Bild hoch. Es wird **oben eingeblendet**, wenn jemand deinen Bereich betritt. Ziehen verschiebt, das Mausrad vergrößert.\n\n> Claims werden auch auf der **3D-Webkarte** angezeigt.",
         "images": []
       }
     ]
