@@ -8,10 +8,33 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "0.0.57",
-  "publishedAt": "2026-12-06T18:15:32.355Z",
+  "modpackVersion": "0.0.58",
+  "publishedAt": "2026-12-07T04:05:39.073Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "0.0.58",
+      "date": "7.12.2026",
+      "title": "Server-Update v0.0.58",
+      "changelog": "",
+      "publishedAt": "2026-12-07T04:05:39.047Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dreamPay",
+            "fromVersion": "0.46.1",
+            "toVersion": "0.46.2"
+          },
+          {
+            "name": "DP Arcade",
+            "fromVersion": "0.9.76",
+            "toVersion": "0.9.83"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "0.0.57",
       "date": "6.12.2026",
@@ -6790,16 +6813,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dp_shops",
-      "versionId": "custom-f2b54c7a9202",
-      "versionNumber": "0.46.1",
-      "filename": "dreampay-0.46.1.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.46.1.jar",
-      "sha1": "f2b54c7a9202f7c16c3260140fe3c97a5ce7f039",
-      "size": 2441841,
+      "versionId": "custom-8d7f82f5b7bb",
+      "versionNumber": "0.46.2",
+      "filename": "dreampay-0.46.2.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.46.2.jar",
+      "sha1": "8d7f82f5b7bb5f79d4c066f259a5d99158c7a550",
+      "size": 2441946,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796531653328,
+      "addedAt": 1796616252113,
       "required": true
     },
     {
@@ -7081,16 +7104,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dparcade",
-      "versionId": "custom-c05e2ac044c6",
-      "versionNumber": "0.9.76",
-      "filename": "dparcade-0.9.76.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dparcade-0.9.76.jar",
-      "sha1": "c05e2ac044c66d1d38cf39600194d36742eb2e8a",
-      "size": 19725371,
+      "versionId": "custom-f7416c4b884a",
+      "versionNumber": "0.9.83",
+      "filename": "dparcade-0.9.83.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dparcade-0.9.83.jar",
+      "sha1": "f7416c4b884a8124b87e7d8e82ed2c1b0928a854",
+      "size": 19737444,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1796580909309
+      "addedAt": 1796616083034
     }
   ],
   "resourcepacks": [
