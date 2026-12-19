@@ -3483,15 +3483,15 @@
         "force": false
       },
       "iris.keybind.reload": {
-        "value": "key.keyboard.unknown",
+        "value": "key.keyboard.r",
         "force": false
       },
       "iris.keybind.toggleShaders": {
-        "value": "key.keyboard.f10",
+        "value": "key.keyboard.k",
         "force": false
       },
       "iris.keybind.shaderPackSelection": {
-        "value": "key.keyboard.unknown",
+        "value": "key.keyboard.i",
         "force": false
       },
       "iris.keybind.wireframe": {
@@ -3511,7 +3511,7 @@
         "force": false
       },
       "key.punchy_moves.camera_toggle_v": {
-        "value": "key.keyboard.f5",
+        "value": "key.keyboard.v",
         "force": false
       },
       "key.punchy_moves.camera_editor": {
@@ -3519,7 +3519,7 @@
         "force": false
       },
       "key.punchy_moves.free_camera": {
-        "value": "key.keyboard.unknown",
+        "value": "key.keyboard.b",
         "force": false
       },
       "key.punchy_moves.emote_menu": {
@@ -3548,6 +3548,378 @@
       },
       "momentum:brakeKey": {
         "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.lama_run.8": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.dparcade.nes.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.nes.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.nes.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.nes.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.nes.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.nes.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.nes.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.nes.2": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.dparcade.snes.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.snes.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.snes.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.snes.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.snes.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.snes.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.snes.9": {
+        "value": "key.keyboard.up",
+        "force": false
+      },
+      "key.dparcade.snes.1": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.dparcade.snes.v2.10": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.dparcade.snes.v2.11": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.dparcade.snes.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.snes.2": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.dparcade.gameboy.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.gameboy.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.gameboy.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.gameboy.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.gameboy.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.gameboy.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.gameboy.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.gameboy.2": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.dparcade.gba.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.gba.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.gba.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.gba.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.gba.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.gba.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.gba.v2.10": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.dparcade.gba.v2.11": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.dparcade.gba.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.megadrive.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.megadrive.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.megadrive.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.megadrive.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.megadrive.1": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.dparcade.megadrive.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.megadrive.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.megadrive.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.0": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.pico8.v2.8": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.nds.4": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.nds.5": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.nds.6": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.nds.7": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.nds.8": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.nds.0": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.nds.9": {
+        "value": "key.keyboard.up",
+        "force": false
+      },
+      "key.dparcade.nds.1": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.dparcade.nds.v2.10": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.dparcade.nds.v2.11": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.dparcade.nds.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.dparcade.nds.2": {
+        "value": "key.keyboard.tab",
+        "force": false
+      },
+      "key.dparcade.nds.12": {
+        "value": "key.keyboard.f",
+        "force": false
+      },
+      "key.dparcade.nds.13": {
+        "value": "key.keyboard.q",
+        "force": false
+      },
+      "key.dparcade.nds.14": {
+        "value": "key.keyboard.c",
+        "force": false
+      },
+      "key.dparcade.nds.15": {
+        "value": "key.keyboard.v",
+        "force": false
+      },
+      "key.dparcade.n64.16": {
+        "value": "key.keyboard.w",
+        "force": false
+      },
+      "key.dparcade.n64.17": {
+        "value": "key.keyboard.s",
+        "force": false
+      },
+      "key.dparcade.n64.18": {
+        "value": "key.keyboard.a",
+        "force": false
+      },
+      "key.dparcade.n64.19": {
+        "value": "key.keyboard.d",
+        "force": false
+      },
+      "key.dparcade.n64.20": {
+        "value": "key.keyboard.left.alt",
+        "force": false
+      },
+      "key.dparcade.n64.0": {
+        "value": "key.keyboard.e",
+        "force": false
+      },
+      "key.dparcade.n64.1": {
+        "value": "key.keyboard.q",
+        "force": false
+      },
+      "key.dparcade.n64.12": {
+        "value": "key.keyboard.left.control",
+        "force": false
+      },
+      "key.dparcade.n64.2": {
+        "value": "key.keyboard.left.shift",
+        "force": false
+      },
+      "key.dparcade.n64.13": {
+        "value": "key.keyboard.space",
+        "force": false
+      },
+      "key.dparcade.n64.9": {
+        "value": "key.keyboard.keypad.8",
+        "force": false
+      },
+      "key.dparcade.n64.9.alt": {
+        "value": "key.keyboard.i",
+        "force": false
+      },
+      "key.dparcade.n64.8": {
+        "value": "key.keyboard.keypad.2",
+        "force": false
+      },
+      "key.dparcade.n64.8.alt": {
+        "value": "key.keyboard.k",
+        "force": false
+      },
+      "key.dparcade.n64.10": {
+        "value": "key.keyboard.keypad.4",
+        "force": false
+      },
+      "key.dparcade.n64.10.alt": {
+        "value": "key.keyboard.j",
+        "force": false
+      },
+      "key.dparcade.n64.11": {
+        "value": "key.keyboard.keypad.6",
+        "force": false
+      },
+      "key.dparcade.n64.11.alt": {
+        "value": "key.keyboard.l",
+        "force": false
+      },
+      "key.dparcade.n64.4": {
+        "value": "key.keyboard.up",
+        "force": false
+      },
+      "key.dparcade.n64.5": {
+        "value": "key.keyboard.down",
+        "force": false
+      },
+      "key.dparcade.n64.6": {
+        "value": "key.keyboard.left",
+        "force": false
+      },
+      "key.dparcade.n64.7": {
+        "value": "key.keyboard.right",
+        "force": false
+      },
+      "key.dparcade.n64.3": {
+        "value": "key.keyboard.enter",
+        "force": false
+      },
+      "key.journeymap.minimap_hold": {
+        "value": "key.keyboard.unknown",
+        "force": false
+      },
+      "rechiseled.keys.open_chisel": {
+        "value": "key.keyboard.n",
         "force": false
       }
     },
