@@ -4090,7 +4090,7 @@
         "force": false
       },
       "controlify:sneak": {
-        "value": "controlify:button/right_stick",
+        "value": "empty",
         "force": false
       },
       "controlify:attack": {
@@ -4234,7 +4234,7 @@
         "force": false
       },
       "controlify:vmouse_lclick": {
-        "value": "controlify:button/south",
+        "value": "[\"controlify:button/south\",\"controlify:button/touchpad_1\"]",
         "force": false
       },
       "controlify:vmouse_rclick": {
@@ -4294,19 +4294,19 @@
         "force": false
       },
       "controlify:gui_navi_up": {
-        "value": "controlify:axis/left_stick_up",
+        "value": "[\"controlify:axis/left_stick_up\",\"controlify:button/dpad_up\"]",
         "force": false
       },
       "controlify:gui_navi_down": {
-        "value": "controlify:axis/left_stick_down",
+        "value": "[\"controlify:axis/left_stick_down\",\"controlify:button/dpad_down\"]",
         "force": false
       },
       "controlify:gui_navi_left": {
-        "value": "controlify:axis/left_stick_left",
+        "value": "[\"controlify:axis/left_stick_left\",\"controlify:button/dpad_left\"]",
         "force": false
       },
       "controlify:gui_navi_right": {
-        "value": "controlify:axis/left_stick_right",
+        "value": "[\"controlify:axis/left_stick_right\",\"controlify:button/dpad_right\"]",
         "force": false
       },
       "controlify:gui_secondary_navi_up": {
@@ -4780,7 +4780,7 @@
     },
     "radial": {
       "menu": {
-        "value": "[\"controlify:toggle_hud_visibility\",\"controlify:change_perspective\",\"controlify:drop_stack\",\"controlify:open_chat\",\"controlify:swap_hands\",\"controlify:pick_block\",\"controlify:take_screenshot\",\"controlify:show_player_list\",\"controlify:toggle_debug_menu\",\"controlify:toggle_debug_menu_fps\",\"controlify:toggle_debug_menu_net\",\"controlify:toggle_debug_menu_prof\",\"controlify:debug_reload_chunks\",\"controlify:debug_toggle_chunk_borders\",\"controlify:debug_toggle_advanced_tooltips\",\"controlify:debug_toggle_entity_hitboxes\",\"controlify:debug_reload_resource_packs\",\"controlify:debug_clear_chat\",\"controlify:debug_start_stop_profiling\"]",
+        "value": "[\"controlify:toggle_hud_visibility\",\"dppunchyfix:toggle_camera\",\"dppunchyfix:emote/hello\",\"dppunchyfix:emote/hello_b\",\"dppunchyfix:emote/cool_emote\",\"dppunchyfix:emote/shuuba_dance\",\"dppunchyfix:punchy/inspect\",\"voicechat:mute_microphone\",\"controlify:show_player_list\",\"controlify_modded:iris.keybind.toggleshaders\",\"controlify_modded:key.voice_chat\",\"controlify:drop_stack\",\"controlify:take_screenshot\",\"controlify:pick_block_nbt\",\"controlify:debug_reload_chunks\",\"controlify:debug_toggle_advanced_tooltips\"]",
         "force": false
       }
     }
