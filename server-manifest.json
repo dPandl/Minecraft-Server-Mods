@@ -9,10 +9,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.1",
-  "publishedAt": "2026-12-20T14:47:09.085Z",
+  "modpackVersion": "1.0.2",
+  "publishedAt": "2026-12-20T14:55:34.681Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.2",
+      "date": "20.12.2026",
+      "title": "Server-Update v1.0.2",
+      "changelog": "",
+      "publishedAt": "2026-12-20T14:55:34.632Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPSeasons",
+            "fromVersion": "0.7.19",
+            "toVersion": "0.7.20"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.1",
       "date": "20.12.2026",
@@ -9153,16 +9171,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dpseasons",
-      "versionId": "custom-b7e7fa6241bf",
-      "versionNumber": "0.7.19",
-      "filename": "dpseasons-0.7.19.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpseasons-0.7.19.jar",
-      "sha1": "b7e7fa6241bf159540572074a3145940e9b41942",
-      "size": 269083,
+      "versionId": "custom-6c8eac930b9c",
+      "versionNumber": "0.7.20",
+      "filename": "dpseasons-0.7.20.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpseasons-0.7.20.jar",
+      "sha1": "6c8eac930b9cb8267f765e74203826eac541f58a",
+      "size": 270200,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1797773754243
+      "addedAt": 1797778479664
     },
     {
       "projectId": "p19vrgc2",
