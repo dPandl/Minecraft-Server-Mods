@@ -9,10 +9,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.3",
-  "publishedAt": "2026-12-20T18:10:58.301Z",
+  "modpackVersion": "1.0.4",
+  "publishedAt": "2026-12-20T18:49:08.264Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.4",
+      "date": "20.12.2026",
+      "title": "Server-Update v1.0.4",
+      "changelog": "",
+      "publishedAt": "2026-12-20T18:49:08.191Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPFixes",
+            "fromVersion": "1.0.7",
+            "toVersion": "1.0.8"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.3",
       "date": "20.12.2026",
@@ -9085,16 +9103,16 @@
       "iconUrl": null,
       "side": "client",
       "projectId": "custom:dppunchyfix",
-      "versionId": "custom-bf339176e9ed",
-      "versionNumber": "1.0.7",
-      "filename": "dppunchyfix-1.0.7.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dppunchyfix-1.0.7.jar",
-      "sha1": "bf339176e9edb5d36d6b4b8ea88cc64a2a798fc6",
-      "size": 36350,
+      "versionId": "custom-1fde99386944",
+      "versionNumber": "1.0.8",
+      "filename": "dppunchyfix-1.0.8.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dppunchyfix-1.0.8.jar",
+      "sha1": "1fde99386944ca6de56ca4f5d8b70c5d00f02ff2",
+      "size": 37801,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1797773754350
+      "addedAt": 1797792510656
     },
     {
       "slug": "custom-dparcade",
