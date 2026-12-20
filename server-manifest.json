@@ -3271,7 +3271,7 @@
         "force": false
       },
       "key.effortlessbuilding.redo.desc": {
-        "value": "key.keyboard.keypad.8",
+        "value": "key.keyboard.unknown",
         "force": false
       },
       "key.entityculling.toggle": {
@@ -3519,7 +3519,7 @@
         "force": false
       },
       "key.punchy_moves.free_camera": {
-        "value": "key.keyboard.b",
+        "value": "key.keyboard.unknown",
         "force": false
       },
       "key.punchy_moves.emote_menu": {
@@ -3535,11 +3535,11 @@
         "force": false
       },
       "key.punchy_moves.emote.cool_emote": {
-        "value": "key.keyboard.k",
+        "value": "key.keyboard.unknown",
         "force": false
       },
       "key.punchy_moves.emote.shuuba_dance": {
-        "value": "key.keyboard.l",
+        "value": "key.keyboard.unknown",
         "force": false
       },
       "momentum:driftKey": {
