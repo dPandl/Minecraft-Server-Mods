@@ -3511,7 +3511,7 @@
         "force": false
       },
       "key.punchy_moves.camera_toggle_v": {
-        "value": "key.keyboard.v",
+        "value": "key.keyboard.f5",
         "force": false
       },
       "key.punchy_moves.camera_editor": {
@@ -4317,10 +4317,6 @@
         "value": "empty",
         "force": false
       },
-      "journeymap:radial_menu_open_map": {
-        "value": "controlify:button/back",
-        "force": false
-      },
       "controlify:debug_reload_chunks": {
         "value": "empty",
         "force": false
@@ -4655,6 +4651,10 @@
       },
       "controlify_modded:key.punchy_moves.emote.hello_b": {
         "value": "empty",
+        "force": false
+      },
+      "journeymap:radial_menu_open_map": {
+        "value": "controlify:button/back",
         "force": false
       }
     },
