@@ -9,10 +9,58 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.5",
-  "publishedAt": "2026-12-20T20:38:54.550Z",
+  "modpackVersion": "1.0.6",
+  "publishedAt": "2026-12-21T19:05:10.124Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.6",
+      "date": "21.12.2026",
+      "title": "Server-Update v1.0.6",
+      "changelog": "",
+      "publishedAt": "2026-12-21T19:05:10.057Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "Collective",
+            "fromVersion": "26.3.0-9.5-fabric+forge+neo",
+            "toVersion": "26.3.0-9.7-fabric+forge+neo"
+          },
+          {
+            "name": "Just Player Heads",
+            "fromVersion": "26.3.0-4.5-fabric+forge+neo",
+            "toVersion": "26.3.0-4.6-fabric+forge+neo"
+          },
+          {
+            "name": "Zombie Horse Spawn",
+            "fromVersion": "26.3.0-5.6-fabric+forge+neo",
+            "toVersion": "26.3.0-5.7-fabric+forge+neo"
+          },
+          {
+            "name": "Snowballs Freeze Mobs",
+            "fromVersion": "26.3.0-4.1-fabric+forge+neo",
+            "toVersion": "26.3.0-4.2-fabric+forge+neo"
+          },
+          {
+            "name": "Wool Tweaks",
+            "fromVersion": "26.3.0-4.1-fabric+forge+neo",
+            "toVersion": "26.3.0-4.2-fabric+forge+neo"
+          },
+          {
+            "name": "Bottle Your Xp",
+            "fromVersion": "26.3.0-3.6-fabric+forge+neo",
+            "toVersion": "26.3.0-3.7-fabric+forge+neo"
+          },
+          {
+            "name": "dPFixes",
+            "fromVersion": "1.0.8",
+            "toVersion": "1.0.13"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.5",
       "date": "20.12.2026",
@@ -7135,17 +7183,17 @@
       "projectId": "e0M1UDsY",
       "slug": "collective",
       "name": "Collective",
-      "versionId": "B77v6Gxj",
-      "versionNumber": "26.3.0-9.5-fabric+forge+neo",
-      "filename": "collective-26.3.0-9.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/e0M1UDsY/versions/B77v6Gxj/collective-26.3.0-9.5.jar",
-      "sha1": "42fa28363d81047ff0de7f50dc6d4181ade06b76",
-      "size": 1835535,
+      "versionId": "CWNvOkjf",
+      "versionNumber": "26.3.0-9.7-fabric+forge+neo",
+      "filename": "collective-26.3.0-9.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/e0M1UDsY/versions/CWNvOkjf/collective-26.3.0-9.7.jar",
+      "sha1": "c6b2eb4a3121c61042d4a8da13e4e2697832ba2c",
+      "size": 1837419,
       "autoDependency": true,
       "dependencies": [],
       "iconUrl": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
       "side": "both",
-      "addedAt": 1797772871256,
+      "addedAt": 1797879813051,
       "required": true
     },
     {
@@ -7225,22 +7273,22 @@
       "required": true
     },
     {
+      "projectId": "YdVBZMNR",
       "slug": "just-player-heads",
       "name": "Just Player Heads",
-      "iconUrl": "https://cdn.modrinth.com/data/YdVBZMNR/a73dd2c85fe93e1f4bdfbb5ef08249299784031e_96.webp",
-      "side": "server",
-      "projectId": "YdVBZMNR",
-      "versionId": "6OLPhNHu",
-      "versionNumber": "26.3.0-4.5-fabric+forge+neo",
-      "filename": "justplayerheads-26.3.0-4.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/YdVBZMNR/versions/6OLPhNHu/justplayerheads-26.3.0-4.5.jar",
-      "sha1": "c40887db05ea920360d0555deba6c30e5a1220b8",
-      "size": 46877,
+      "versionId": "A5163Zfw",
+      "versionNumber": "26.3.0-4.6-fabric+forge+neo",
+      "filename": "justplayerheads-26.3.0-4.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/YdVBZMNR/versions/A5163Zfw/justplayerheads-26.3.0-4.6.jar",
+      "sha1": "dda09f097ccd0e84a41dc6734b5ba4ca847fe38d",
+      "size": 52140,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794348989077,
+      "iconUrl": "https://cdn.modrinth.com/data/YdVBZMNR/a73dd2c85fe93e1f4bdfbb5ef08249299784031e_96.webp",
+      "side": "server",
+      "addedAt": 1797879813407,
       "required": true
     },
     {
@@ -7282,22 +7330,22 @@
       "required": true
     },
     {
+      "projectId": "owDBGfRd",
       "slug": "zombie-horse-spawn",
       "name": "Zombie Horse Spawn",
-      "iconUrl": "https://cdn.modrinth.com/data/owDBGfRd/d78c8cbacb6bde5cfac9d65431b459216ead5071_96.webp",
-      "side": "server",
-      "projectId": "owDBGfRd",
-      "versionId": "pNIh8B6h",
-      "versionNumber": "26.3.0-5.6-fabric+forge+neo",
-      "filename": "zombiehorsespawn-26.3.0-5.6.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/owDBGfRd/versions/pNIh8B6h/zombiehorsespawn-26.3.0-5.6.jar",
-      "sha1": "6213ad9ca758a9cd886bace9f2284270e7de6f6c",
-      "size": 53572,
+      "versionId": "1iqfPwU7",
+      "versionNumber": "26.3.0-5.7-fabric+forge+neo",
+      "filename": "zombiehorsespawn-26.3.0-5.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/owDBGfRd/versions/1iqfPwU7/zombiehorsespawn-26.3.0-5.7.jar",
+      "sha1": "68215630bda762bab4b83541ade4e829a28980b9",
+      "size": 46374,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794349033510,
+      "iconUrl": "https://cdn.modrinth.com/data/owDBGfRd/d78c8cbacb6bde5cfac9d65431b459216ead5071_96.webp",
+      "side": "server",
+      "addedAt": 1797879813669,
       "required": true
     },
     {
@@ -7377,22 +7425,22 @@
       "required": true
     },
     {
+      "projectId": "ETKe9DNz",
       "slug": "snowballs-freeze-mobs",
       "name": "Snowballs Freeze Mobs",
-      "iconUrl": "https://cdn.modrinth.com/data/ETKe9DNz/2bd8b13e3f8da2ff17f531ca7a9516c750f6c75b_96.webp",
-      "side": "server",
-      "projectId": "ETKe9DNz",
-      "versionId": "yRlZyA2r",
-      "versionNumber": "26.3.0-4.1-fabric+forge+neo",
-      "filename": "snowballsfreezemobs-26.3.0-4.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ETKe9DNz/versions/yRlZyA2r/snowballsfreezemobs-26.3.0-4.1.jar",
-      "sha1": "b50aed005a523347ba9850c987377c27caffa9a0",
-      "size": 40338,
+      "versionId": "QJySqxbP",
+      "versionNumber": "26.3.0-4.2-fabric+forge+neo",
+      "filename": "snowballsfreezemobs-26.3.0-4.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ETKe9DNz/versions/QJySqxbP/snowballsfreezemobs-26.3.0-4.2.jar",
+      "sha1": "13817e2573a85a32431ba15b8dec68615f979c58",
+      "size": 40337,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794349079692,
+      "iconUrl": "https://cdn.modrinth.com/data/ETKe9DNz/2bd8b13e3f8da2ff17f531ca7a9516c750f6c75b_96.webp",
+      "side": "server",
+      "addedAt": 1797879813947,
       "required": true
     },
     {
@@ -7491,41 +7539,41 @@
       "required": true
     },
     {
+      "projectId": "lqQsKUma",
       "slug": "wool-tweaks",
       "name": "Wool Tweaks",
-      "iconUrl": "https://cdn.modrinth.com/data/lqQsKUma/0f45c713121b7ae655977ec2566f954d7e570dbd_96.webp",
-      "side": "server",
-      "projectId": "lqQsKUma",
-      "versionId": "IsPTj1vQ",
-      "versionNumber": "26.3.0-4.1-fabric+forge+neo",
-      "filename": "wooltweaks-26.3.0-4.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/lqQsKUma/versions/IsPTj1vQ/wooltweaks-26.3.0-4.1.jar",
-      "sha1": "9e1dd0810ea0043247a73c9d36f6f526b12af0d4",
-      "size": 47969,
+      "versionId": "nMxlF1sQ",
+      "versionNumber": "26.3.0-4.2-fabric+forge+neo",
+      "filename": "wooltweaks-26.3.0-4.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lqQsKUma/versions/nMxlF1sQ/wooltweaks-26.3.0-4.2.jar",
+      "sha1": "c53aacdbb4647a2c9e34a4af06052d2e479038b2",
+      "size": 48221,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794349232768,
+      "iconUrl": "https://cdn.modrinth.com/data/lqQsKUma/0f45c713121b7ae655977ec2566f954d7e570dbd_96.webp",
+      "side": "server",
+      "addedAt": 1797879814337,
       "required": true
     },
     {
+      "projectId": "bG2afBot",
       "slug": "bottle-your-xp",
       "name": "Bottle Your Xp",
-      "iconUrl": "https://cdn.modrinth.com/data/bG2afBot/2d76f4be03173eb4b3761e2da4c0e6456d8ad239_96.webp",
-      "side": "server",
-      "projectId": "bG2afBot",
-      "versionId": "4XcpMWY3",
-      "versionNumber": "26.3.0-3.6-fabric+forge+neo",
-      "filename": "bottleyourxp-26.3.0-3.6.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/bG2afBot/versions/4XcpMWY3/bottleyourxp-26.3.0-3.6.jar",
-      "sha1": "315a52ce3b54be5f8873c877608588982e533512",
-      "size": 39647,
+      "versionId": "4KfsgnpW",
+      "versionNumber": "26.3.0-3.7-fabric+forge+neo",
+      "filename": "bottleyourxp-26.3.0-3.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bG2afBot/versions/4KfsgnpW/bottleyourxp-26.3.0-3.7.jar",
+      "sha1": "a56f676dd765674a82703f3b36485a5da726b6ed",
+      "size": 40125,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794349243078,
+      "iconUrl": "https://cdn.modrinth.com/data/bG2afBot/2d76f4be03173eb4b3761e2da4c0e6456d8ad239_96.webp",
+      "side": "server",
+      "addedAt": 1797879814756,
       "required": true
     },
     {
@@ -8280,7 +8328,7 @@
       "iconUrl": "https://cdn.modrinth.com/data/fxxUqruK/2a4159b1ff6ecba43bf895d6abee6f724a0e03c0_96.webp",
       "side": "client",
       "addedAt": 1796839527219,
-      "required": true,
+      "required": false,
       "disabled": false
     },
     {
@@ -9126,16 +9174,16 @@
       "iconUrl": null,
       "side": "client",
       "projectId": "custom:dppunchyfix",
-      "versionId": "custom-1fde99386944",
-      "versionNumber": "1.0.8",
-      "filename": "dppunchyfix-1.0.8.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dppunchyfix-1.0.8.jar",
-      "sha1": "1fde99386944ca6de56ca4f5d8b70c5d00f02ff2",
-      "size": 37801,
+      "versionId": "custom-04f5300ae9cd",
+      "versionNumber": "1.0.13",
+      "filename": "dpfixes-1.0.13.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpfixes-1.0.13.jar",
+      "sha1": "04f5300ae9cd84cd83e3178014b0cdd6f086f8d5",
+      "size": 48126,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1797792510656
+      "addedAt": 1797879833111
     },
     {
       "slug": "custom-dparcade",
