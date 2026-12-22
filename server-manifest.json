@@ -9,10 +9,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.7",
-  "publishedAt": "2026-12-21T21:50:17.010Z",
+  "modpackVersion": "1.0.8",
+  "publishedAt": "2026-12-22T00:25:57.602Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.8",
+      "date": "22.12.2026",
+      "title": "Server-Update v1.0.8",
+      "changelog": "",
+      "publishedAt": "2026-12-22T00:25:57.530Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPBackpacks",
+            "fromVersion": "1.0.14",
+            "toVersion": "1.0.18"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.7",
       "date": "21.12.2026",
@@ -9107,16 +9125,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dpbackpacks",
-      "versionId": "custom-4ea80c042da5",
-      "versionNumber": "1.0.14",
-      "filename": "dpbackpacks-1.0.14.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpbackpacks-1.0.14.jar",
-      "sha1": "4ea80c042da5ba172540df8ed47728fdc1c5cea8",
-      "size": 117503,
+      "versionId": "custom-4b22bc873774",
+      "versionNumber": "1.0.18",
+      "filename": "dpbackpacks-1.0.18.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpbackpacks-1.0.18.jar",
+      "sha1": "4b22bc87377417f6de4d11a1f5e2b9947abdff69",
+      "size": 118808,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1797887922323,
+      "addedAt": 1797899119678,
       "required": true
     },
     {
