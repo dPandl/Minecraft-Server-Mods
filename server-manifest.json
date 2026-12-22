@@ -9,10 +9,33 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.8",
-  "publishedAt": "2026-12-22T00:25:57.602Z",
+  "modpackVersion": "1.0.9",
+  "publishedAt": "2026-12-22T14:56:18.677Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.9",
+      "date": "22.12.2026",
+      "title": "Server-Update v1.0.9",
+      "changelog": "",
+      "publishedAt": "2026-12-22T14:56:18.657Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "Double Doors",
+            "fromVersion": "26.3.0-7.5-fabric+forge+neo",
+            "toVersion": "26.3.0-7.6-fabric+forge+neo"
+          },
+          {
+            "name": "Grass Seeds",
+            "fromVersion": "26.3.0-3.5-fabric+forge+neo",
+            "toVersion": "26.3.0-3.6-fabric+forge+neo"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.8",
       "date": "22.12.2026",
@@ -7296,22 +7319,22 @@
       "required": true
     },
     {
+      "projectId": "JrvR9OHr",
       "slug": "double-doors",
       "name": "Double Doors",
-      "iconUrl": "https://cdn.modrinth.com/data/JrvR9OHr/bf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp",
-      "side": "server",
-      "projectId": "JrvR9OHr",
-      "versionId": "KicqUZ57",
-      "versionNumber": "26.3.0-7.5-fabric+forge+neo",
-      "filename": "doubledoors-26.3.0-7.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/JrvR9OHr/versions/KicqUZ57/doubledoors-26.3.0-7.5.jar",
-      "sha1": "6db35c1bf0f721fdd2efb98986de2987eb85dbf0",
-      "size": 71619,
+      "versionId": "g6GmbB9v",
+      "versionNumber": "26.3.0-7.6-fabric+forge+neo",
+      "filename": "doubledoors-26.3.0-7.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/JrvR9OHr/versions/g6GmbB9v/doubledoors-26.3.0-7.6.jar",
+      "sha1": "a9ef2d3850d9016d5e86cf98e45670afc402faae",
+      "size": 71480,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794348949657,
+      "iconUrl": "https://cdn.modrinth.com/data/JrvR9OHr/bf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp",
+      "side": "server",
+      "addedAt": 1797951346343,
       "required": true
     },
     {
@@ -7391,22 +7414,22 @@
       "required": true
     },
     {
+      "projectId": "Y6d4uRJn",
       "slug": "grass-seeds",
       "name": "Grass Seeds",
-      "iconUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/2adca83ef0059dd8d0a0267404cc329f809f13db_96.webp",
-      "side": "server",
-      "projectId": "Y6d4uRJn",
-      "versionId": "Iyr2sbHo",
-      "versionNumber": "26.3.0-3.5-fabric+forge+neo",
-      "filename": "grassseeds-26.3.0-3.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/versions/Iyr2sbHo/grassseeds-26.3.0-3.5.jar",
-      "sha1": "9eae11d91174db96c943937bd0820f5f6ca66752",
-      "size": 35118,
+      "versionId": "3LNBUOZY",
+      "versionNumber": "26.3.0-3.6-fabric+forge+neo",
+      "filename": "grassseeds-26.3.0-3.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/versions/3LNBUOZY/grassseeds-26.3.0-3.6.jar",
+      "sha1": "d7014020cd5edcfe87453e065d1a7fb5b9d15533",
+      "size": 38980,
       "autoDependency": false,
       "dependencies": [
         "e0M1UDsY"
       ],
-      "addedAt": 1794349039435,
+      "iconUrl": "https://cdn.modrinth.com/data/Y6d4uRJn/2adca83ef0059dd8d0a0267404cc329f809f13db_96.webp",
+      "side": "server",
+      "addedAt": 1797951346619,
       "required": true
     },
     {
