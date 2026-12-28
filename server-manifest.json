@@ -3608,10 +3608,6 @@
         "value": "key.keyboard.unknown",
         "force": false
       },
-      "key.smoothCamera": {
-        "value": "key.keyboard.unknown",
-        "force": false
-      },
       "key.fullscreen": {
         "value": "key.keyboard.f11",
         "force": false
@@ -4069,7 +4065,7 @@
         "force": false
       },
       "key.punchy_moves.camera_toggle_v": {
-        "value": "key.keyboard.f5",
+        "value": "key.keyboard.unknown",
         "force": false
       },
       "key.punchy_moves.camera_editor": {
@@ -4478,6 +4474,10 @@
       },
       "rechiseled.keys.open_chisel": {
         "value": "key.keyboard.n",
+        "force": false
+      },
+      "key.smoothCamera": {
+        "value": "key.keyboard.f5",
         "force": false
       }
     },
