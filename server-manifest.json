@@ -3605,7 +3605,7 @@
         "force": false
       },
       "key.togglePerspective": {
-        "value": "key.keyboard.unknown",
+        "value": "key.keyboard.f5",
         "force": false
       },
       "key.fullscreen": {
@@ -4477,7 +4477,7 @@
         "force": false
       },
       "key.smoothCamera": {
-        "value": "key.keyboard.f5",
+        "value": "key.keyboard.unknown",
         "force": false
       }
     },
