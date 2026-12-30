@@ -9,10 +9,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.13",
-  "publishedAt": "2026-12-30T14:53:26.072Z",
+  "modpackVersion": "1.0.14",
+  "publishedAt": "2026-12-30T15:11:01.000Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.14",
+      "date": "30.12.2026",
+      "title": "Server-Update v1.0.14",
+      "changelog": "",
+      "publishedAt": "2026-12-30T15:11:00.967Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPStreet",
+            "fromVersion": "1.0.166",
+            "toVersion": "1.0.167"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.13",
       "date": "30.12.2026",
@@ -8864,16 +8882,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dpstreet",
-      "versionId": "custom-928ef3b17aae",
-      "versionNumber": "1.0.166",
-      "filename": "dPStreet-1.0.166.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dPStreet-1.0.166.jar",
-      "sha1": "928ef3b17aae3a90a4f1936fa691d77afbb5ca8c",
-      "size": 26167389,
+      "versionId": "custom-73de816937d0",
+      "versionNumber": "1.0.167",
+      "filename": "dPStreet-1.0.167.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dPStreet-1.0.167.jar",
+      "sha1": "73de816937d042190b106165d6ab9f49ac22db22",
+      "size": 26317374,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1798642009609
+      "addedAt": 1798643410924
     },
     {
       "projectId": "BgNRHReB",
