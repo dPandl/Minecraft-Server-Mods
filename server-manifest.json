@@ -4607,6 +4607,20 @@
           "value": "MODERN",
           "force": false
         }
+      },
+      "wheels": {
+        "main": {
+          "value": [
+            "key.pickItem",
+            "key.swapOffhand",
+            "key.chat",
+            "key.advancements",
+            "key.socialInteractions",
+            "key.screenshot",
+            "key.voice_chat"
+          ],
+          "force": false
+        }
       }
     }
   },
