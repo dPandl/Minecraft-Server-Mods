@@ -4600,7 +4600,15 @@
         "force": false
       }
     },
-    "optionsVersion": "5023"
+    "optionsVersion": "5023",
+    "dpcontroller": {
+      "layout": {
+        "preset": {
+          "value": "MODERN",
+          "force": false
+        }
+      }
+    }
   },
   "packPreset": {
     "name": "dreamPlaza Default",
