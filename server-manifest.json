@@ -9,10 +9,33 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.15",
-  "publishedAt": "2027-01-01T10:21:03.934Z",
+  "modpackVersion": "1.0.16",
+  "publishedAt": "2027-01-01T16:35:11.896Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.16",
+      "date": "1.1.2027",
+      "title": "Server-Update v1.0.16",
+      "changelog": "",
+      "publishedAt": "2027-01-01T16:35:11.866Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dreamPay",
+            "fromVersion": "0.46.20",
+            "toVersion": "0.46.21"
+          },
+          {
+            "name": "dPSeasons",
+            "fromVersion": "0.7.53",
+            "toVersion": "0.7.54"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.15",
       "date": "1.1.2027",
@@ -8578,16 +8601,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dp_shops",
-      "versionId": "custom-d31dc2aa9df1",
-      "versionNumber": "0.46.20",
-      "filename": "dreampay-0.46.20.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.46.20.jar",
-      "sha1": "d31dc2aa9df1e6ae1b57231b80a67c8af8371953",
-      "size": 2742978,
+      "versionId": "custom-d2f5a0474ecc",
+      "versionNumber": "0.46.21",
+      "filename": "dreampay-0.46.21.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dreampay-0.46.21.jar",
+      "sha1": "d2f5a0474ecc109487a583383824ee610f28d9eb",
+      "size": 2808880,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1798798014945,
+      "addedAt": 1798821279829,
       "required": true
     },
     {
@@ -8852,16 +8875,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dpseasons",
-      "versionId": "custom-665f9d63261b",
-      "versionNumber": "0.7.53",
-      "filename": "dpseasons-0.7.53.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpseasons-0.7.53.jar",
-      "sha1": "665f9d63261b30098d173c49f5896abaa15aecfe",
-      "size": 440766,
+      "versionId": "custom-4b203aa8ae3c",
+      "versionNumber": "0.7.54",
+      "filename": "dpseasons-0.7.54.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpseasons-0.7.54.jar",
+      "sha1": "4b203aa8ae3c5cc38ac083d6b734e39ded13e86e",
+      "size": 453082,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1798798014877,
+      "addedAt": 1798821279832,
       "required": true
     },
     {
