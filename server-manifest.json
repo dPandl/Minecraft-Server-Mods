@@ -9,10 +9,28 @@
   "gameVersion": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
-  "modpackVersion": "1.0.16",
-  "publishedAt": "2027-01-01T16:35:11.896Z",
+  "modpackVersion": "1.0.17",
+  "publishedAt": "2027-01-02T15:30:48.047Z",
   "changelog": "",
   "changelogHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2.1.2027",
+      "title": "Server-Update v1.0.17",
+      "changelog": "",
+      "publishedAt": "2027-01-02T15:30:48.016Z",
+      "modChanges": {
+        "added": [],
+        "updated": [
+          {
+            "name": "dPMusic",
+            "fromVersion": "0.7.25",
+            "toVersion": "0.7.27"
+          }
+        ],
+        "removed": []
+      }
+    },
     {
       "version": "1.0.16",
       "date": "1.1.2027",
@@ -8947,16 +8965,16 @@
       "iconUrl": null,
       "side": "both",
       "projectId": "custom:dpmusic",
-      "versionId": "custom-78d4938b2d73",
-      "versionNumber": "0.7.25",
-      "filename": "dpmusic-0.7.25.jar",
-      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpmusic-0.7.25.jar",
-      "sha1": "78d4938b2d7392286368dc6d6172fab874fc8897",
-      "size": 2483087,
+      "versionId": "custom-ed4e854db9e6",
+      "versionNumber": "0.7.27",
+      "filename": "dpmusic-0.7.27.jar",
+      "downloadUrl": "https://raw.githubusercontent.com/dPandl/Minecraft-Server-Mods/main/custom-mods/dpmusic-0.7.27.jar",
+      "sha1": "ed4e854db9e6808125cfb192a88742d898e9d8f3",
+      "size": 2595219,
       "custom": true,
       "autoDependency": false,
       "dependencies": [],
-      "addedAt": 1798798014872,
+      "addedAt": 1798903816527,
       "required": true
     },
     {
